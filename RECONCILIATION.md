@@ -27,3 +27,10 @@ W-396（なぎ『古代』）を取り込み、第1ラウンド3件がそろっ�
 - 統合時の接続1件: W-397 が「W-396 の ID 確定後に接続」としていた ROMAN_IMPERIAL_ARCH→ROMANESQUE［系譜］を、帝政ローマ様式の確定に伴い接続した（出所は W-396/W-397 と明記）。
 - 人物ノードは本ラウンドでは追加なし。イクティノス／カリクラテス／アポロドロスは設計者の記録はあるが確かな生年が置けないため保留（活動年を生年に代入しない、という提案側の規律を採用）。古代の師弟は記録が確認できず0件。
 - エジプト→ギリシャの直接系譜は引かない（提案どおり）。技法→技法の線（アーチ→ヴォールト→ドーム）も未決種別の規律に従い引いていない。
+
+## §4 ガイドのストーリーを新設（2026-12-15）
+
+様式と人の地図では STORIES が空で、検証（非空必須）に触れて「ガイドのデータが地図と一致しません」と表示されていた（ゆうや指摘）。実データの鎖から3本を新設し、validateStories 通過を確認。
+- S1『失われたコンクリート』: ROMAN_CONCRETE→PANTHEON→ROMAN_IMPERIAL_ARCH
+- S2『ゴシックの誕生』: RIB_VAULT→SAINT_DENIS_CHOIR→GOTHIC→CHARTRES_CATHEDRAL
+- S3『絵が窓になった日』: BRUNELLESCHI→LINEAR_PERSPECTIVE→HOLY_TRINITY_MASACCIO→RENAISSANCE_PAINTING
