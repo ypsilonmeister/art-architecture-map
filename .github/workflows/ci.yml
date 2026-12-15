@@ -68,8 +68,6 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Unit tests
-
       - name: JS syntax (ESM)
         run: |
           for f in *.js; do
