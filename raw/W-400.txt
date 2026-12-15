@@ -1,0 +1,556 @@
+﻿W-400 関連地図 第2ラウンド（かなめ・自由テーマ）
+テーマ：新古典主義からキュビスムへ ― 絵画の近代（1760〜1908）。既存地図はバロック（1600）で絵画が止まり、近代は材料・構造（建築・土木）だけが進んでいるため、その空白を埋める。
+切り口：記録のあるアトリエの師弟の鎖を骨にする。ヴィアン→ダヴィッド→アングル→レーマン→スーラ（新古典主義の教室から点描が生まれる）、ゲラン→ジェリコー／ドラクロワ（ロマン主義）、グレール→モネ／ルノワール（印象派）。
+集計：ノード31（様式6・技法2・人物15・作品8）、エッジ39（師弟8・制作8・発明2・確立8・帰属8・系譜2・可能にした2・実現1）、エポック候補3、保留8。
+注意：年・師弟関係は一般的な美術史の記述（各館・事典の通説）に基づく。一次文献（入門記録・特許原本）との照合はしていない。wiki 列は未調査。既存ノードとの直接の線は無い（理由は保留欄）。
+1. ノード一覧
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	NEOCLASSICISM_PAINTING
+	新古典主義絵画（様式）
+	Neoclassical painting
+	絵画
+	1760
+	推定
+	ロココの装飾性を退け、古代の主題・明確な輪郭・静的な構図で道徳的な場面を描いた様式。
+	A style that rejected Rococo ornament for antique subjects, firm outlines and still compositions with a moral message.
+	ROMANTICISM_PAINTING
+	ロマン主義絵画（様式）
+	Romantic painting
+	絵画
+	1800
+	推定
+	理性より感情・劇的な出来事・色彩の力を重んじた19世紀前半の様式。
+	An early-19th-century style that valued emotion, dramatic events and the force of colour over reason.
+	REALISM_PAINTING
+	写実主義（レアリスム）（様式）
+	Realism (painting)
+	絵画
+	1848
+	推定
+	理想化をやめ、同時代の普通の人々と生活をありのままに大画面で描いた様式。
+	A style that dropped idealisation and painted ordinary contemporary people and life as they were, at large scale.
+	IMPRESSIONISM
+	印象派（様式）
+	Impressionism
+	絵画
+	1874
+	確定
+	屋外の光と大気の移ろいを、明るい色の素早い筆触で捉えた様式。年は第1回グループ展。
+	A style that caught changing outdoor light and atmosphere with quick strokes of bright colour. The year is the first group exhibition.
+	NEO_IMPRESSIONISM
+	新印象派（様式）
+	Neo-Impressionism
+	絵画
+	1886
+	推定
+	印象派の色彩を、色彩理論にもとづく小さな色点の並置で体系化した様式。名は批評家フェネオンが1886年に与えた。
+	A style that systematised Impressionist colour through small juxtaposed dots based on colour theory. Named by the critic Fénéon in 1886.
+	CUBISM
+	キュビスム（様式）
+	Cubism
+	絵画
+	1907
+	推定
+	対象を幾何学的な面に分解し、複数の視点を一枚の画面に組み合わせた様式。線遠近法の「一つの窓」を手放した。
+	A style that broke subjects into geometric planes and combined several viewpoints in one picture, giving up the single window of linear perspective.
+	PAINT_TUBE
+	折りたたみ式金属絵具チューブ（技法）
+	Collapsible metal paint tube
+	絵画
+	1841
+	確定
+	錫の押し出しチューブに油絵具を詰め、乾かさずに持ち運べるようにした発明。屋外制作を手軽にした。
+	A squeezable tin tube that kept oil paint from drying and made it portable, making outdoor painting easy.
+	POINTILLISM
+	点描・色彩分割（技法）
+	Pointillism / divisionism
+	絵画
+	1884
+	推定
+	絵具を混ぜずに純色の小さな点を並べ、見る人の目の中で色を混ぜる描法。年は《グランド・ジャット島》の着手。
+	A method of placing small dots of pure colour side by side so that they mix in the viewer's eye. The year is when the Grande Jatte was begun.
+	VIEN
+	ジョゼフ＝マリー・ヴィアン（人物）
+	Joseph-Marie Vien
+	絵画
+	1716
+	確定
+	古代風の主題を早くから描いたフランスの画家。ダヴィッドの師。
+	French painter who took up antique subjects early. Teacher of David.
+	DAVID
+	ジャック＝ルイ・ダヴィッド（人物）
+	Jacques-Louis David
+	絵画
+	1748
+	確定
+	新古典主義絵画の中心人物。大きなアトリエで多くの弟子を育てた。
+	Central figure of Neoclassical painting, who trained many pupils in a large studio.
+	INGRES
+	ジャン＝オーギュスト＝ドミニク・アングル（人物）
+	Jean-Auguste-Dominique Ingres
+	絵画
+	1780
+	確定
+	ダヴィッドの弟子。線の美しさを守り、19世紀アカデミーの柱となった。
+	Pupil of David who defended the beauty of line and became a pillar of the 19th-century Academy.
+	GUERIN
+	ピエール＝ナルシス・ゲラン（人物）
+	Pierre-Narcisse Guérin
+	絵画
+	1774
+	確定
+	新古典主義の画家。そのアトリエからジェリコーとドラクロワが出た。
+	Neoclassical painter whose studio produced both Géricault and Delacroix.
+	GERICAULT
+	テオドール・ジェリコー（人物）
+	Théodore Géricault
+	絵画
+	1791
+	確定
+	ゲランの弟子。実際の遭難事件を巨大画面に描き、ロマン主義の口火を切った。
+	Pupil of Guérin who painted a real shipwreck on a huge canvas and opened Romanticism.
+	DELACROIX
+	ウジェーヌ・ドラクロワ（人物）
+	Eugène Delacroix
+	絵画
+	1798
+	確定
+	ゲランの弟子。激しい色彩と動きでロマン主義絵画を代表した。
+	Pupil of Guérin who led Romantic painting with intense colour and movement.
+	COURBET
+	ギュスターヴ・クールベ（人物）
+	Gustave Courbet
+	絵画
+	1819
+	確定
+	1855年に自ら「レアリスム館」を開き、写実主義を掲げた画家。
+	Painter who opened his own Pavilion of Realism in 1855 and proclaimed Realism.
+	GLEYRE
+	シャルル・グレール（人物）
+	Charles Gleyre
+	絵画
+	1806
+	確定
+	パリで画塾を営んだスイス出身の画家。モネ、ルノワール、シスレー、バジールが学んだ。
+	Swiss-born painter who ran a teaching studio in Paris where Monet, Renoir, Sisley and Bazille studied.
+	MONET
+	クロード・モネ（人物）
+	Claude Monet
+	絵画
+	1840
+	確定
+	グレールの画塾出身。《印象・日の出》が「印象派」の名の由来になった。
+	Studied in Gleyre's studio. His Impression, Sunrise gave Impressionism its name.
+	RENOIR
+	ピエール＝オーギュスト・ルノワール（人物）
+	Pierre-Auguste Renoir
+	絵画
+	1841
+	確定
+	グレールの画塾でモネと出会った印象派の画家。
+	Impressionist painter who met Monet in Gleyre's studio.
+	LEHMANN
+	アンリ・レーマン（人物）
+	Henri Lehmann
+	絵画
+	1814
+	確定
+	アングルの弟子で、エコール・デ・ボザールの教授。スーラの師。
+	Pupil of Ingres and professor at the École des Beaux-Arts. Teacher of Seurat.
+	SEURAT
+	ジョルジュ・スーラ（人物）
+	Georges Seurat
+	絵画
+	1859
+	確定
+	アカデミーの教室で学んだのち、色彩理論から点描を組み立て新印象派を開いた。
+	After academic training he built pointillism from colour theory and founded Neo-Impressionism.
+	PICASSO
+	パブロ・ピカソ（人物）
+	Pablo Picasso
+	絵画
+	1881
+	確定
+	スペイン出身の画家。ブラックとともにキュビスムを確立した。
+	Spanish-born painter who established Cubism together with Braque.
+	BRAQUE
+	ジョルジュ・ブラック（人物）
+	Georges Braque
+	絵画
+	1882
+	確定
+	フランスの画家。ピカソとともにキュビスムを確立した。
+	French painter who established Cubism together with Picasso.
+	JOHN_GOFFE_RAND
+	ジョン・ゴフ・ランド（人物）
+	John Goffe Rand
+	絵画
+	1801
+	確定
+	ロンドンで活動した米国の肖像画家。1841年に金属製絵具チューブの特許を得た。
+	American portrait painter working in London who patented the metal paint tube in 1841.
+	OATH_OF_HORATII
+	ホラティウス兄弟の誓い（作品）
+	Oath of the Horatii
+	絵画
+	1784
+	確定
+	ダヴィッドの代表作。古代ローマの誓いの場面を厳格な構図で描き、新古典主義の旗印となった。
+	David's key work, showing an ancient Roman oath in a severe composition; the banner of Neoclassicism.
+	RAFT_OF_MEDUSA
+	メデューズ号の筏（作品）
+	The Raft of the Medusa
+	絵画
+	1819
+	確定
+	1816年の実際の遭難を描いたジェリコーの大作。
+	Géricault's huge painting of a real shipwreck of 1816.
+	LIBERTY_LEADING
+	民衆を導く自由の女神（作品）
+	Liberty Leading the People
+	絵画
+	1830
+	確定
+	1830年の七月革命を描いたドラクロワの作。
+	Delacroix's painting of the July Revolution of 1830.
+	BURIAL_AT_ORNANS
+	オルナンの埋葬（作品）
+	A Burial at Ornans
+	絵画
+	1850
+	確定
+	村の葬儀を歴史画の大きさで描いたクールベの作。1849〜50年制作。
+	Courbet's village funeral painted at the scale of history painting, 1849–50.
+	IMPRESSION_SUNRISE
+	印象・日の出（作品）
+	Impression, Sunrise
+	絵画
+	1872
+	確定
+	ル・アーヴルの港の朝を描いたモネの作。1874年の展覧会評で「印象派」の名が生まれた。
+	Monet's view of Le Havre harbour at dawn. A review of the 1874 exhibition coined the name Impressionism from it.
+	GRANDE_JATTE
+	グランド・ジャット島の日曜日の午後（作品）
+	A Sunday Afternoon on the Island of La Grande Jatte
+	絵画
+	1886
+	確定
+	点描で描かれたスーラの大作。1884〜86年制作、1886年の第8回印象派展で発表。
+	Seurat's large pointillist painting, made 1884–86 and shown at the eighth Impressionist exhibition in 1886.
+	DEMOISELLES
+	アヴィニョンの娘たち（作品）
+	Les Demoiselles d'Avignon
+	絵画
+	1907
+	確定
+	人体を鋭い面に分解したピカソの作。キュビスムの出発点とされる。
+	Picasso's painting that broke figures into sharp planes; regarded as the starting point of Cubism.
+	HOUSES_AT_ESTAQUE
+	レスタックの家々（作品）
+	Houses at L'Estaque
+	絵画
+	1908
+	確定
+	家並みを立方体の集まりとして描いたブラックの作。批評家ヴォークセルの「キューブ」評の対象となった。
+	Braque's painting of houses as a cluster of cubes, the target of the critic Vauxcelles's remark about "cubes".
+	2. エッジ一覧
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係年
+	年確度
+	VIEN
+	DAVID
+	師弟
+	ダヴィッドはヴィアンのもとで学び、ローマ留学にも同行した
+	David studied under Vien and went to Rome with him
+	1766
+	推定
+	DAVID
+	INGRES
+	師弟
+	アングルは1797年にダヴィッドのアトリエに入った
+	Ingres entered David's studio in 1797
+	1797
+	確定
+	GUERIN
+	GERICAULT
+	師弟
+	ジェリコーは1810年にゲランのアトリエに入った
+	Géricault entered Guérin's studio in 1810
+	1810
+	確定
+	GUERIN
+	DELACROIX
+	師弟
+	ドラクロワは1815年にゲランのアトリエに入った
+	Delacroix entered Guérin's studio in 1815
+	1815
+	確定
+	INGRES
+	LEHMANN
+	師弟
+	レーマンはパリでアングルのアトリエに学んだ
+	Lehmann studied in Ingres's studio in Paris
+	1831
+	推定
+	LEHMANN
+	SEURAT
+	師弟
+	スーラは1878年にエコール・デ・ボザールのレーマンの教室に入った
+	Seurat joined Lehmann's class at the École des Beaux-Arts in 1878
+	1878
+	確定
+	GLEYRE
+	MONET
+	師弟
+	モネは1862年にグレールの画塾に入った
+	Monet joined Gleyre's studio in 1862
+	1862
+	確定
+	GLEYRE
+	RENOIR
+	師弟
+	ルノワールは1862年にグレールの画塾に入った
+	Renoir joined Gleyre's studio in 1862
+	1862
+	確定
+	DAVID
+	OATH_OF_HORATII
+	制作
+	ダヴィッド作
+	Painted by David
+	1784
+	確定
+	GERICAULT
+	RAFT_OF_MEDUSA
+	制作
+	ジェリコー作
+	Painted by Géricault
+	1819
+	確定
+	DELACROIX
+	LIBERTY_LEADING
+	制作
+	ドラクロワ作
+	Painted by Delacroix
+	1830
+	確定
+	COURBET
+	BURIAL_AT_ORNANS
+	制作
+	クールベ作
+	Painted by Courbet
+	1850
+	確定
+	MONET
+	IMPRESSION_SUNRISE
+	制作
+	モネ作
+	Painted by Monet
+	1872
+	確定
+	SEURAT
+	GRANDE_JATTE
+	制作
+	スーラ作
+	Painted by Seurat
+	1886
+	確定
+	PICASSO
+	DEMOISELLES
+	制作
+	ピカソ作
+	Painted by Picasso
+	1907
+	確定
+	BRAQUE
+	HOUSES_AT_ESTAQUE
+	制作
+	ブラック作
+	Painted by Braque
+	1908
+	確定
+	JOHN_GOFFE_RAND
+	PAINT_TUBE
+	発明
+	1841年に折りたたみ式金属チューブの特許を取得
+	Patented the collapsible metal tube in 1841
+	1841
+	確定
+	SEURAT
+	POINTILLISM
+	発明
+	色彩理論を学んで点描の手法を組み立てた（シニャックと発展させた）
+	Built the dot technique from colour theory (developed further with Signac)
+	1884
+	推定
+	DAVID
+	NEOCLASSICISM_PAINTING
+	確立
+	《ホラティウス兄弟の誓い》で新古典主義絵画の規範を示した
+	Set the model of Neoclassical painting with the Oath of the Horatii
+	1784
+	推定
+	GERICAULT
+	ROMANTICISM_PAINTING
+	確立
+	《メデューズ号の筏》がロマン主義絵画の始まりとされる
+	The Raft of the Medusa is regarded as the start of Romantic painting
+	1819
+	推定
+	DELACROIX
+	ROMANTICISM_PAINTING
+	確立
+	ロマン主義絵画の代表者とされる
+	Regarded as the leading Romantic painter
+	1824
+	推定
+	COURBET
+	REALISM_PAINTING
+	確立
+	1855年「レアリスム館」の展示と宣言で写実主義を掲げた
+	Proclaimed Realism with his 1855 Pavilion of Realism and its manifesto
+	1855
+	確定
+	MONET
+	IMPRESSIONISM
+	確立
+	第1回グループ展の中心で、様式名の由来となる作を出品した
+	Central to the first group exhibition, where he showed the work that named the style
+	1874
+	確定
+	SEURAT
+	NEO_IMPRESSIONISM
+	確立
+	新印象派の創始者とされる
+	Regarded as the founder of Neo-Impressionism
+	1886
+	確定
+	PICASSO
+	CUBISM
+	確立
+	ブラックとともにキュビスムを確立したとされる
+	Regarded as co-founder of Cubism with Braque
+	1907
+	推定
+	BRAQUE
+	CUBISM
+	確立
+	ピカソとともにキュビスムを確立したとされる
+	Regarded as co-founder of Cubism with Picasso
+	1908
+	推定
+	OATH_OF_HORATII
+	NEOCLASSICISM_PAINTING
+	帰属
+	新古典主義絵画の代表作
+	A key Neoclassical work
+	1784
+	確定
+	RAFT_OF_MEDUSA
+	ROMANTICISM_PAINTING
+	帰属
+	ロマン主義絵画の代表作
+	A key Romantic work
+	1819
+	確定
+	LIBERTY_LEADING
+	ROMANTICISM_PAINTING
+	帰属
+	ロマン主義絵画の代表作
+	A key Romantic work
+	1830
+	確定
+	BURIAL_AT_ORNANS
+	REALISM_PAINTING
+	帰属
+	写実主義の代表作
+	A key Realist work
+	1850
+	確定
+	IMPRESSION_SUNRISE
+	IMPRESSIONISM
+	帰属
+	1874年展の評で様式名の由来となった
+	A review of the 1874 show took the style's name from it
+	1874
+	確定
+	GRANDE_JATTE
+	NEO_IMPRESSIONISM
+	帰属
+	新印象派の代表作
+	The key Neo-Impressionist work
+	1886
+	確定
+	DEMOISELLES
+	CUBISM
+	帰属
+	キュビスムの出発点（プロト・キュビスム）とされる
+	Regarded as the starting point (proto-Cubism) of Cubism
+	1907
+	推定
+	HOUSES_AT_ESTAQUE
+	CUBISM
+	帰属
+	ヴォークセルの「キューブ」評の対象で、初期キュビスムの作例
+	Target of Vauxcelles's "cubes" remark; an early Cubist work
+	1908
+	確定
+	REALISM_PAINTING
+	IMPRESSIONISM
+	系譜
+	同時代の日常を主題とする写実主義の姿勢を印象派が受け継いだ（通説）
+	Impressionism took over Realism's focus on contemporary everyday life (standard account)
+	1874
+	推定
+	IMPRESSIONISM
+	NEO_IMPRESSIONISM
+	系譜
+	印象派の色彩を体系化したものとして命名された
+	Named as a systematisation of Impressionist colour
+	1886
+	確定
+	PAINT_TUBE
+	IMPRESSIONISM
+	可能にした
+	絵具を屋外へ持ち出せるようになり、戸外制作が手軽になった（ルノワールの言葉として伝わる）
+	Portable paint made outdoor painting practical (a remark attributed to Renoir)
+	1874
+	推定
+	POINTILLISM
+	NEO_IMPRESSIONISM
+	可能にした
+	新印象派の中心技法
+	The core technique of Neo-Impressionism
+	1886
+	確定
+	POINTILLISM
+	GRANDE_JATTE
+	実現
+	点描で描かれた
+	Painted in pointillist dots
+	1886
+	確定
+	3. エポック候補（任意）
+* 1784 ホラティウス兄弟の誓い：ダヴィッドが古代ローマの誓いを厳しい構図で描き、絵画は再び古代を手本にした。
+* 1874 第1回印象派展：《印象・日の出》を揶揄した評から「印象派」の名が生まれ、屋外の光が絵の主題になった。
+* 1907 アヴィニョンの娘たち：ルネサンス以来の一点透視の「窓」を手放し、複数の視点を一枚に重ねる絵が始まった。
+4. 保留にしたもの（理由つき）
+* BAROQUE_PAINTING→NEOCLASSICISM_PAINTING［系譜］：新古典主義はロココへの反動であり、バロックとの間にロココ（地図に無い）が挟まる。ロココ様式ノードを入れるかは統合側判断。
+* NEOCLASSICISM_PAINTING→ROMANTICISM_PAINTING［系譜］：継承でなく対立・反動とされるため引かない（W-397 のゴシック→ルネサンス建築と同じ扱い）。師弟の線（ダヴィッド派のゲラン→ジェリコー／ドラクロワ）でつながりは見える。
+* ポスト印象派：1910年にロジャー・フライが付けた事後的な総称で、開始年と共通の様式定義が置けない。
+* セザンヌ：キュビスムへの関係は「影響」の記述で、8種のどれにも当てはまらない。様式ノードを置くまで保留。
+* 浮世絵／ジャポニスム→印象派：影響関係であり、系譜にも可能にしたにも当たらない。日本美術の回で浮世絵様式・木版多色摺を立てれば、作品経由で扱える可能性あり。
+* 写真（ダゲレオタイプ 1839）→印象派・写実主義：影響の記述にとどまるため引かない。
+* LINEAR_PERSPECTIVE と CUBISM：キュビスムは線遠近法の「放棄」であり、既存8種に「否定」の線が無い。線の断絶として表すのが規約に沿う。
+* マネ（クチュールの弟子）、シスレー・バジール（グレールの画塾）、シニャック：規模を30前後に保つため今回は見送り。追加すれば師弟・確立の線は既存規律で引ける。

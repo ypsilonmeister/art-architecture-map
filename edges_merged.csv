@@ -133,3 +133,43 @@ PENDENTIVE,SULEYMANIYE,実現,主ドームはペンデンティブに支えら�
 SULEYMANIYE,OTTOMAN_ARCH,帰属,オスマン古典様式の代表作。,つむぎ,1557,確定,A canonical work of the Ottoman classical style.
 SELIMIYE,OTTOMAN_ARCH,帰属,オスマン古典様式の頂点とされる作。,つむぎ,1575,確定,Seen as the summit of the Ottoman classical style.
 BLUE_MOSQUE,OTTOMAN_ARCH,帰属,古典様式を継ぐ17世紀の代表作。,つむぎ,1616,確定,A 17th-century canonical work continuing the classical style.
+VIEN,DAVID,師弟,ダヴィッドはヴィアンのもとで学び、ローマ留学にも同行した。,W-400,1766,推定,David studied under Vien and went to Rome with him.
+DAVID,INGRES,師弟,アングルは1797年にダヴィッドのアトリエに入った。,W-400,1797,確定,Ingres entered David's studio in 1797.
+GUERIN,GERICAULT,師弟,ジェリコーは1810年にゲランのアトリエに入った。,W-400,1810,確定,Géricault entered Guérin's studio in 1810.
+GUERIN,DELACROIX,師弟,ドラクロワは1815年にゲランのアトリエに入った。,W-400,1815,確定,Delacroix entered Guérin's studio in 1815.
+INGRES,LEHMANN,師弟,レーマンはパリでアングルのアトリエに学んだ。,W-400,1831,推定,Lehmann studied in Ingres's studio in Paris.
+LEHMANN,SEURAT,師弟,スーラは1878年にエコール・デ・ボザールのレーマンの教室に入った。,W-400,1878,確定,Seurat joined Lehmann's class at the École des Beaux-Arts in 1878.
+GLEYRE,MONET,師弟,モネは1862年にグレールの画塾に入った。,W-400,1862,確定,Monet joined Gleyre's studio in 1862.
+GLEYRE,RENOIR,師弟,ルノワールは1862年にグレールの画塾に入った。,W-400,1862,確定,Renoir joined Gleyre's studio in 1862.
+DAVID,OATH_OF_HORATII,制作,ダヴィッド作。,W-400,1784,確定,Painted by David.
+GERICAULT,RAFT_OF_MEDUSA,制作,ジェリコー作。,W-400,1819,確定,Painted by Géricault.
+DELACROIX,LIBERTY_LEADING,制作,ドラクロワ作。,W-400,1830,確定,Painted by Delacroix.
+COURBET,BURIAL_AT_ORNANS,制作,クールベ作。,W-400,1850,確定,Painted by Courbet.
+MONET,IMPRESSION_SUNRISE,制作,モネ作。,W-400,1872,確定,Painted by Monet.
+SEURAT,GRANDE_JATTE,制作,スーラ作。,W-400,1886,確定,Painted by Seurat.
+PICASSO,DEMOISELLES,制作,ピカソ作。,W-400,1907,確定,Painted by Picasso.
+BRAQUE,HOUSES_AT_ESTAQUE,制作,ブラック作。,W-400,1908,確定,Painted by Braque.
+JOHN_GOFFE_RAND,PAINT_TUBE,発明,1841年に折りたたみ式金属チューブの特許を取得。,W-400,1841,確定,Patented the collapsible metal tube in 1841.
+SEURAT,POINTILLISM,発明,色彩理論を学んで点描の手法を組み立てた（シニャックと発展させた）。,W-400,1884,推定,Built the dot technique from colour theory (developed further with Signac).
+DAVID,NEOCLASSICISM_PAINTING,確立,《ホラティウス兄弟の誓い》で新古典主義絵画の規範を示した。,W-400,1784,推定,Set the model of Neoclassical painting with the Oath of the Horatii.
+GERICAULT,ROMANTICISM_PAINTING,確立,《メデューズ号の筏》がロマン主義絵画の始まりとされる。,W-400,1819,推定,The Raft of the Medusa is regarded as the start of Romantic painting.
+DELACROIX,ROMANTICISM_PAINTING,確立,ロマン主義絵画の代表者とされる。,W-400,1824,推定,Regarded as the leading Romantic painter.
+COURBET,REALISM_PAINTING,確立,1855年「レアリスム館」の展示と宣言で写実主義を掲げた。,W-400,1855,確定,Proclaimed Realism with his 1855 Pavilion of Realism and its manifesto.
+MONET,IMPRESSIONISM,確立,第1回グループ展の中心で、様式名の由来となる作を出品した。,W-400,1874,確定,"Central to the first group exhibition, where he showed the work that named the style."
+SEURAT,NEO_IMPRESSIONISM,確立,新印象派の創始者とされる。,W-400,1886,確定,Regarded as the founder of Neo-Impressionism.
+PICASSO,CUBISM,確立,ブラックとともにキュビスムを確立したとされる。,W-400,1907,推定,Regarded as co-founder of Cubism with Braque.
+BRAQUE,CUBISM,確立,ピカソとともにキュビスムを確立したとされる。,W-400,1908,推定,Regarded as co-founder of Cubism with Picasso.
+OATH_OF_HORATII,NEOCLASSICISM_PAINTING,帰属,新古典主義絵画の代表作。,W-400,1784,確定,A key Neoclassical work.
+RAFT_OF_MEDUSA,ROMANTICISM_PAINTING,帰属,ロマン主義絵画の代表作。,W-400,1819,確定,A key Romantic work.
+LIBERTY_LEADING,ROMANTICISM_PAINTING,帰属,ロマン主義絵画の代表作。,W-400,1830,確定,A key Romantic work.
+BURIAL_AT_ORNANS,REALISM_PAINTING,帰属,写実主義の代表作。,W-400,1850,確定,A key Realist work.
+IMPRESSION_SUNRISE,IMPRESSIONISM,帰属,1874年展の評で様式名の由来となった。,W-400,1874,確定,A review of the 1874 show took the style's name from it.
+GRANDE_JATTE,NEO_IMPRESSIONISM,帰属,新印象派の代表作。,W-400,1886,確定,The key Neo-Impressionist work.
+DEMOISELLES,CUBISM,帰属,キュビスムの出発点（プロト・キュビスム）とされる。,W-400,1907,推定,Regarded as the starting point (proto-Cubism) of Cubism.
+HOUSES_AT_ESTAQUE,CUBISM,帰属,ヴォークセルの「キューブ」評の対象で、初期キュビスムの作例。,W-400,1908,確定,"Target of Vauxcelles's ""cubes"" remark; an early Cubist work."
+REALISM_PAINTING,IMPRESSIONISM,系譜,同時代の日常を主題とする写実主義の姿勢を印象派が受け継いだ（通説）。,W-400,1874,推定,Impressionism took over Realism's focus on contemporary everyday life (standard account).
+IMPRESSIONISM,NEO_IMPRESSIONISM,系譜,印象派の色彩を体系化したものとして命名された。,W-400,1886,確定,Named as a systematisation of Impressionist colour.
+PAINT_TUBE,IMPRESSIONISM,可能にした,絵具を屋外へ持ち出せるようになり、戸外制作が手軽になった（ルノワールの言葉として伝わる）。,W-400,1874,推定,Portable paint made outdoor painting practical (a remark attributed to Renoir).
+POINTILLISM,NEO_IMPRESSIONISM,可能にした,新印象派の中心技法。,W-400,1886,確定,The core technique of Neo-Impressionism.
+POINTILLISM,GRANDE_JATTE,実現,点描で描かれた。,W-400,1886,確定,Painted in pointillist dots.
+BAROQUE_PAINTING,ROCOCO_PAINTING,系譜,ロココは後期バロックの劇性がほどけて軽やかな装飾性へ移った様式とする通説（W-400 が統合側判断とした件。ロココ→新古典主義は反動のため引かない）。,W-400/統合,1720,推定,"Standard account: Rococo loosened late-Baroque drama into light ornament (integration decision left by W-400; no edge onward to Neoclassicism, which was a reaction)."
