@@ -390,3 +390,75 @@ INCA_ASHLAR_MASONRY,SACSAYHUAMAN,実現,巨大な多角形石材の無モルタ�
 SACSAYHUAMAN,INCA_ARCH,帰属,サクサイワマン要塞はインカ建築様式の巨石石積みを代表する作例,W-414,1470,推定,Sacsayhuamán is a defining work of Inca megalithic architecture.
 INCA_ASHLAR_MASONRY,MACHU_PICCHU,実現,精密な無モルタル石積みと段々畑・排水構造が、急峻な山稜上のマチュ・ピチュを実現した,W-414,1450,推定,Precision mortarless masonry and terraced drainage realized Machu Picchu on a steep Andean ridge.
 MACHU_PICCHU,INCA_ARCH,帰属,マチュ・ピチュはインカ建築様式を象徴する代表作,W-414,1450,推定,Machu Picchu is the quintessential exemplar of Inca architecture.
+THOMAS_TELFORD,MENAI_BRIDGE,制作,トーマス・テルフォードがメナイ吊橋を設計し1826年に完成させた。,W-420,1826,確定,Thomas Telford designed and completed the Menai Suspension Bridge in 1826.
+MENAI_BRIDGE,INDUSTRIAL_CIVIL_ENG,帰属,メナイ吊橋は産業革命期インフラ土木を代表する橋梁作品である。,W-420,1826,確定,The Menai Suspension Bridge is a landmark work of Industrial Revolution civil engineering.
+IRON_BRIDGE,INDUSTRIAL_CIVIL_ENG,帰属,アイアンブリッジは産業革命期インフラ土木の幕開けを告げた代表作である。,W-420,1779,確定,The Iron Bridge inaugurated Industrial Revolution civil engineering.
+ISAMBARD_KINGDOM_BRUNEL,THAMES_TUNNEL,制作,イザムバード・ブルネルが父マークと現場指揮を執りテムズ・トンネルを完成させた。,W-420,1843,確定,Isambard Kingdom Brunel served as chief engineer on the construction of the Thames Tunnel.
+SHIELD_TUNNELING,THAMES_TUNNEL,実現,世界初のシールドトンネル工法が崩壊しやすいテムズ川底の掘削を実現した。,W-420,1843,確定,Shield tunneling made excavating beneath the soft riverbed of the Thames possible.
+THAMES_TUNNEL,INDUSTRIAL_CIVIL_ENG,帰属,テムズ・トンネルは産業革命期インフラ土木の画期的作品である。,W-420,1843,確定,The Thames Tunnel is a pioneering monument of Industrial Revolution civil engineering.
+ISAMBARD_KINGDOM_BRUNEL,CLIFTON_SUSPENSION_BRIDGE,制作,イザムバード・ブルネルがクリフトン吊橋の基本設計を手がけた。,W-420,1864,確定,Isambard Kingdom Brunel designed the Clifton Suspension Bridge.
+SUSPENSION_CABLE,CLIFTON_SUSPENSION_BRIDGE,実現,練鉄製アイバー・チェーンによる吊りケーブル構造がクリフトン吊橋を実現した。,W-420,1864,確定,Wrought-iron suspension chains realized the Clifton Suspension Bridge.
+CLIFTON_SUSPENSION_BRIDGE,INDUSTRIAL_CIVIL_ENG,帰属,クリフトン吊橋は産業革命期インフラ土木を代表する作品である。,W-420,1864,確定,The Clifton Suspension Bridge is an iconic work of Industrial Revolution civil engineering.
+FERDINAND_DE_LESSEPS,SUEZ_CANAL,制作,フェルディナン・ド・レセップスがスエズ運河の建設事業を主導し1869年に開通させた。,W-420,1869,確定,Ferdinand de Lesseps directed the construction and opening of the Suez Canal in 1869.
+SUEZ_CANAL,INDUSTRIAL_CIVIL_ENG,帰属,スエズ運河は産業革命期の蒸気船・浚渫技術が生んだ国際運河土木の代表作である。,W-420,1869,確定,The Suez Canal is a monumental achievement of 19th-century civil engineering.
+CANTILEVER_BRIDGE_TECH,FORTH_BRIDGE,実現,鋼製片持ち梁トラス構法がフォース橋の巨大な鉄道スパンを実現した。,W-420,1890,確定,Cantilever steel truss engineering realized the massive spans of the Forth Bridge.
+FORTH_BRIDGE,INDUSTRIAL_CIVIL_ENG,帰属,フォース橋は19世紀鉄道土木・鋼橋の到達点を示す代表作である。,W-420,1890,確定,The Forth Bridge represents the pinnacle of 19th-century railway bridge engineering.
+IRON_RAILWAY,INDUSTRIAL_CIVIL_ENG,可能にした,蒸気鉄道と鉄軌道土木の普及が、高架橋・長大トンネルを伴う産業革命期インフラ土木を可能にした。,W-420,1830,確定,Iron railway engineering drove the viaducts and tunnels of Industrial Revolution infrastructure.
+INDUSTRIAL_CIVIL_ENG,MODERN_MEGA_INFRA,系譜,産業革命期の運河・鉄橋・鉄道土木が、20世紀の超大型インフラ土木様式へと継承・拡大された。,W-420,1914,推定,19th-century industrial civil engineering evolved into 20th-century mega-infrastructure projects.
+LOCK_CANAL,PANAMA_CANAL,実現,巨大な閘門式運河土木が山岳地帯を越えるパナマ運河の通航を実現した。,W-420,1914,確定,Massive pound lock engineering realized the transoceanic Panama Canal across the continental divide.
+PANAMA_CANAL,MODERN_MEGA_INFRA,帰属,パナマ運河は20世紀の現代大規模インフラ土木の幕開けを告げた代表作である。,W-420,1914,確定,The Panama Canal is a foundational monument of modern mega-infrastructure engineering.
+JOSEPH_STRAUSS,GOLDEN_GATE_BRIDGE,制作,ジョセフ・ストラウスが主任技術者としてゴールデン・ゲート・ブリッジを建設した。,W-420,1937,確定,Joseph Strauss served as chief engineer for the Golden Gate Bridge.
+SUSPENSION_CABLE,GOLDEN_GATE_BRIDGE,実現,平行線鋼ケーブルによる吊り構造がゴールデン・ゲート・ブリッジを実現した。,W-420,1937,確定,Parallel-wire steel suspension cables realized the Golden Gate Bridge.
+GOLDEN_GATE_BRIDGE,MODERN_MEGA_INFRA,帰属,ゴールデン・ゲート・ブリッジは現代大規模インフラ土木を象徴する橋梁作品である。,W-420,1937,確定,The Golden Gate Bridge is a quintessential monument of modern mega-infrastructure.
+SHIMA_HIDEO,TOKAIDO_SHINKANSEN,制作,島秀雄が初代技師長として東海道新幹線の建設を統括し1964年に開業させた。,W-420,1964,確定,Hideo Shima led the engineering and completion of the Tōkaidō Shinkansen in 1964.
+HIGH_SPEED_RAIL,TOKAIDO_SHINKANSEN,実現,全線立体交差と専用軌道の高速鉄道土木技術が東海道新幹線を実現した。,W-420,1964,確定,Grade-separated high-speed rail civil engineering realized the Tōkaidō Shinkansen.
+TOKAIDO_SHINKANSEN,MODERN_MEGA_INFRA,帰属,東海道新幹線は現代大規模インフラ土木を代表する高速鉄道網である。,W-420,1964,確定,The Tōkaidō Shinkansen is a landmark work of modern mega-infrastructure.
+SHIELD_TUNNELING,CHANNEL_TUNNEL,実現,近代化された大型トンネルボーリングマシン（シールド工法の発展形）が英仏海峡トンネルを実現した。,W-420,1994,確定,Modernized shield-tunneling boring machines realized the Channel Tunnel beneath the Strait of Dover.
+CHANNEL_TUNNEL,MODERN_MEGA_INFRA,帰属,英仏海峡トンネルは20世紀末の現代大規模インフラ土木を代表する海底トンネルである。,W-420,1994,確定,The Channel Tunnel is a flagship achievement of late-20th-century mega-infrastructure.
+FRANK_LLOYD_WRIGHT,ORGANIC_ARCH,確立,フランク・ロイド・ライトが自然・地形と一体化する有機的建築の理念と造形を確立した。,W-422,1908,確定,Frank Lloyd Wright formulated and established organic architecture.
+FRANK_LLOYD_WRIGHT,FALLINGWATER,制作,フランク・ロイド・ライトが落水荘を設計し1939年に完成させた。,W-422,1939,確定,"Frank Lloyd Wright designed Fallingwater, completed in 1939."
+CANTILEVER_RC,FALLINGWATER,実現,鉄筋コンクリートの片持ち梁構法が滝の上に張り出す落水荘のテラスを実現した。,W-422,1939,確定,Reinforced concrete cantilever engineering realized Fallingwater's projecting terraces over the waterfall.
+FALLINGWATER,ORGANIC_ARCH,帰属,落水荘は有機的建築を象徴する代表的作例である。,W-422,1939,確定,Fallingwater is the quintessential built work of organic architecture.
+WALTER_GROPIUS,BAUHAUS_STYLE,確立,ヴァルター・グロピウスが1919年にバウハウスを創設しその建築・デザイン様式を確立した。,W-422,1919,確定,Walter Gropius founded the Bauhaus in 1919 and established its functionalist style.
+WALTER_GROPIUS,BAUHAUS_DESSAU,制作,ヴァルター・グロピウスがバウハウス・デッサウ校舎を設計し1926年に完成させた。,W-422,1926,確定,"Walter Gropius designed the Bauhaus Dessau complex, completed in 1926."
+CURTAIN_WALL,BAUHAUS_DESSAU,実現,全面ガラス・カーテンウォールがバウハウス・デッサウ校舎の透明な工房棟を実現した。,W-422,1926,確定,A suspended glass curtain wall realized the transparent workshop wing of Bauhaus Dessau.
+BAUHAUS_DESSAU,BAUHAUS_STYLE,帰属,バウハウス・デッサウ校舎はバウハウス様式を体現した代表作である。,W-422,1926,確定,Bauhaus Dessau is the flagship architectural work of the Bauhaus style.
+BAUHAUS_STYLE,MODERNISM_ARCH,系譜,バウハウス様式が掲げた工業化と機能主義の理念が、国際的モダニズム建築（インターナショナル・スタイル）へ継承された。,W-422,1926,推定,The Bauhaus functionalist ideal fed directly into international Modern architecture.
+ALVAR_AALTO,VILLA_MAIREA,制作,アルヴァ・アアルトがマイレア邸を設計し1939年に完成させた。,W-422,1939,確定,"Alvar Aalto designed Villa Mairea, completed in 1939."
+VILLA_MAIREA,MODERNISM_ARCH,帰属,マイレア邸は地域性と人間味を取り込んだモダニズム建築の代表作である。,W-422,1939,確定,Villa Mairea is a celebrated modernist work uniting industrial framing with natural materials.
+LOUIS_KAHN,SALK_INSTITUTE,制作,ルイス・カーンがソーク生物学研究所を設計し1965年に完成させた。,W-422,1965,確定,"Louis Kahn designed the Salk Institute, completed in 1965."
+REINFORCED_CONCRETE,SALK_INSTITUTE,実現,打ち放し鉄筋コンクリートとポストテンション構法がソーク研究所の無柱実験空間を実現した。,W-422,1965,確定,Exposed reinforced concrete realized the column-free laboratory spaces of the Salk Institute.
+SALK_INSTITUTE,BRUTALISM,帰属,ソーク生物学研究所は打ち放しコンクリートの記念碑的表現としてブルータリズム様式にも位置づけられる作例である。,W-422,1965,推定,The Salk Institute is widely cited as a monumental exemplar of Brutalist concrete architecture.
+MODERNISM_ARCH,BRUTALISM,系譜,ル・コルビュジエ後期の打ち放しコンクリート表現を含むモダニズム建築から、構造と素材を率直に示すブルータリズムが展開した。,W-422,1950,推定,Brutalism evolved out of late Modernism's turn toward raw exposed concrete (béton brut).
+FRANK_GEHRY,GUGGENHEIM_BILBAO,制作,フランク・ゲーリーがビルバオ・グッゲンハイム美術館を設計し1997年に完成させた。,W-422,1997,確定,"Frank Gehry designed the Guggenheim Museum Bilbao, completed in 1997."
+PARAMETRIC_CAD,GUGGENHEIM_BILBAO,実現,航空機設計用の3次元パラメトリックCAD（CATIA）が、ビルバオの複雑曲面鉄骨とチタニウム外装の施工を実現した。,W-422,1997,確定,Aerospace 3D parametric CAD realized the complex curved steel and titanium cladding of Guggenheim Bilbao.
+GUGGENHEIM_BILBAO,DECONSTRUCTIVISM,帰属,ビルバオ・グッゲンハイム美術館は脱構築主義建築の到達点を示す代表作である。,W-422,1997,確定,The Guggenheim Museum Bilbao is a landmark exemplar of Deconstructivist architecture.
+TOYO_ITO,SENDAI_MEDIATHEQUE,制作,伊東豊雄がせんだいメディアテークを設計し2001年に完成させた。,W-422,2001,確定,"Toyo Ito designed Sendai Mediatheque, completed in 2001."
+SENDAI_MEDIATHEQUE,MODERNISM_ARCH,帰属,せんだいメディアテークはコルビュジエのドミノ・システムを更新した現代モダニズム系譜の代表作である。,W-422,2001,推定,Sendai Mediatheque reimagined the modernist column-and-slab grid for 21st-century architecture.
+ZAHA_HADID,PARAMETRIC_ARCH,確立,ザハ・ハディドが連続曲面と流動的空間によってパラメトリック建築様式を確立・牽引した。,W-422,2005,推定,Zaha Hadid established and championed sweeping curved Parametric architecture.
+PARAMETRIC_CAD,PARAMETRIC_ARCH,可能にした,3次元パラメトリック設計技術が、従来の直交図面では作図・施工不能なパラメトリック建築様式を可能にした。,W-422,1997,確定,Parametric 3D CAD enabled architects to design and fabricate non-Euclidean parametric architecture.
+ZAHA_HADID,HEYDAR_ALIYEV_CENTER,制作,ザハ・ハディドがヘイダル・アリエフ・センターを設計し2012年に完成させた。,W-422,2012,確定,"Zaha Hadid designed the Heydar Aliyev Center, completed in 2012."
+PARAMETRIC_CAD,HEYDAR_ALIYEV_CENTER,実現,3次元パラメトリック設計とスペースフレーム構法が同施設の連続自由曲面を実現した。,W-422,2012,確定,Parametric CAD and space-frame engineering realized the continuous freeform shell of the Heydar Aliyev Center.
+HEYDAR_ALIYEV_CENTER,PARAMETRIC_ARCH,帰属,ヘイダル・アリエフ・センターはパラメトリック建築様式の象徴的代表作である。,W-422,2012,確定,The Heydar Aliyev Center is a flagship built work of Parametric architecture.
+EGYPT_NEW_KINGDOM_TEMPLE,NUBIAN_KUSHITE_ARCH,系譜,エジプト新王国時代のナイル上流進出と神殿・ピラミッド建築が、クシュ王国のヌビア建築様式へと継承された。,W-424,-750,推定,Egyptian New Kingdom temple and pyramid traditions influenced the rise of Nubian Kushite architecture.
+MEROE_PYRAMIDS,NUBIAN_KUSHITE_ARCH,帰属,メロエのピラミッド群はヌビア・クシュ王国建築を象徴する代表的作品群である。,W-424,-300,推定,The Pyramids of Meroë are the signature monument of Nubian Kushite architecture.
+OBELISK_OF_AXUM,AKSUMITE_ARCH,帰属,アクスムのオベリスクはアクスム様式建築の窓枠意匠と石彫技術を示す代表作である。,W-424,350,推定,The Obelisk of Axum exemplifies Aksumite architectural motifs and monolithic craftsmanship.
+AKSUMITE_ARCH,ETHIOPIAN_ROCK_HEWN_ARCH,系譜,アクスム様式の柱頭・窓枠意匠や岩盤掘削技術が、中世エチオピアの岩窟教会建築へと継承された。,W-424,1200,推定,Aksumite architectural forms and stone-carving traditions evolved into medieval Ethiopian rock-hewn churches.
+MONOLITHIC_ROCK_HEWN,ETHIOPIAN_ROCK_HEWN_ARCH,可能にした,岩盤を上から彫り下げるモノリシック構法が、ラリベラのエチオピア岩窟教会建築を可能にした。,W-424,1200,推定,Monolithic downward rock-carving enabled Ethiopia's sunken rock-hewn church architecture.
+MONOLITHIC_ROCK_HEWN,LALIBELA_BETE_GIYORGIS,実現,単一火山岩からの彫り出し構法が聖ゲオルギオス教会の十字形地下聖堂を実現した。,W-424,1200,推定,Monolithic rock-hewn excavation realized the cruciform Church of Saint George at Lalibela.
+LALIBELA_BETE_GIYORGIS,ETHIOPIAN_ROCK_HEWN_ARCH,帰属,聖ゲオルギオス教会はエチオピア岩窟教会建築の到達点を示す代表作である。,W-424,1200,推定,The Church of Saint George is the culminating work of Ethiopian rock-hewn architecture.
+ISLAMIC_ARCH,SUDANO_SAHELIAN_ARCH,系譜,サハラ縦断交易を通じたイスラーム建築の空間構成（ミフラーブ・ミナレット）が西アフリカの泥土建築と融合し、スーダン・サヘル様式を生んだ。,W-424,1200,推定,Islamic mosque spatial traditions fused with West African earthen building to form Sudano-Sahelian architecture.
+BANCO_MUD_BRICK,SUDANO_SAHELIAN_ARCH,可能にした,日干し泥土バンコとトロン木梁構法が、石材の乏しいサヘル地域での大規模モスク建設を可能にした。,W-424,1200,推定,Banco mud-brick and toron timber construction enabled monumental building across the Sahel.
+BANCO_MUD_BRICK,GREAT_MOSQUE_OF_DJENNE,実現,バンコ泥土とトロン足場材の伝統構法がジェンネの大モスクの巨大建築を実現した。,W-424,1907,確定,Banco earthen masonry and projecting toron beams realized the Great Mosque of Djenné.
+GREAT_MOSQUE_OF_DJENNE,SUDANO_SAHELIAN_ARCH,帰属,ジェンネの大モスクはスーダン・サヘル様式建築を象徴する最高傑作である。,W-424,1907,確定,The Great Mosque of Djenné is the quintessential monument of Sudano-Sahelian architecture.
+BANCO_MUD_BRICK,TOMB_OF_ASKIA,実現,バンコ泥土と木梁構法がガオのアスキアの墓の17mピラミッド霊廟を実現した。,W-424,1495,確定,Banco mud-brick and toron timber construction realized the stepped Tomb of Askia.
+TOMB_OF_ASKIA,SUDANO_SAHELIAN_ARCH,帰属,アスキアの墓はソンガイ帝国期のスーダン・サヘル様式建築を代表する霊廟である。,W-424,1495,確定,The Tomb of Askia is a landmark work of Songhai-era Sudano-Sahelian architecture.
+BANCO_MUD_BRICK,SANKORE_MADRASAH,実現,日干し泥土のバンコ構法がトンブクトゥのサンコレ・マドラサの中庭・礼拝堂を実現した。,W-424,1327,推定,Banco earthen construction realized the Sankoré Madrasah in Timbuktu.
+SANKORE_MADRASAH,SUDANO_SAHELIAN_ARCH,帰属,サンコレ・マドラサはスーダン・サヘル様式の学芸・宗教複合建築の代表作である。,W-424,1327,推定,The Sankoré Madrasah is a flagship example of Sudano-Sahelian mosque-university architecture.
+CORBELLED_DRY_STONE,ZIMBABWE_STONE_ARCH,可能にした,モルタルを使わずに花崗岩を噛み合わせるドライストーン構法が、南部アフリカのジンバブエ石造囲壁建築を可能にした。,W-424,1100,推定,Mortarless granite dry-stone masonry enabled the monumental enclosures of Zimbabwe stone architecture.
+CORBELLED_DRY_STONE,GREAT_ZIMBABWE_ENCLOSURE,実現,無モルタルの精密な石積み構法がグレート・ジンバブエの大囲壁と円錐塔を実現した。,W-424,1250,推定,Dry-stone granite walling realized the towering Great Enclosure of Great Zimbabwe.
+GREAT_ZIMBABWE_ENCLOSURE,ZIMBABWE_STONE_ARCH,帰属,グレート・ジンバブエの大囲壁はジンバブエ石造囲壁建築の頂点を示す代表作である。,W-424,1250,推定,The Great Enclosure is the supreme monument of Zimbabwe dry-stone architecture.
+ISLAMIC_ARCH,SWAHILI_COAST_ARCH,系譜,インド洋交易によるイスラーム建築のアーチ・ドーム文化が東アフリカ沿岸に定着し、スワヒリ沿岸建築様式へと展開した。,W-424,1150,推定,Islamic arch and dome traditions merged with East African coastal culture to produce Swahili coast architecture.
+CORAL_RAG_MASONRY,SWAHILI_COAST_ARCH,可能にした,サンゴ石灰岩と石灰モルタル構法が、東アフリカ沿岸都市の多層石造建築とモスクを可能にした。,W-424,1150,推定,Coral rag and lime mortar masonry enabled multi-story Swahili coastal architecture.
+CORAL_RAG_MASONRY,KILWA_KISIWANI_HUSUNI,実現,サンゴ石灰岩と石灰モルタルの組積構法がフスニ・クブワ宮殿の穹窿群と八角形プールを実現した。,W-424,1320,推定,Coral rag and lime mortar realized the vaults and octagonal pool of Husuni Kubwa.
+KILWA_KISIWANI_HUSUNI,SWAHILI_COAST_ARCH,帰属,フスニ・クブワ宮殿はスワヒリ沿岸サンゴ石建築の最盛期を代表する宮殿遺構である。,W-424,1320,推定,Husuni Kubwa is a premier monument of Swahili coast coral-stone architecture.
