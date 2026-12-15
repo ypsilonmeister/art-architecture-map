@@ -4,23 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>様式と人の関連地図</title>
-<meta name="description" content="離れた数が、法則でつながる。同じ数字でも、理由が違えば点線で。数学・化学・物理学の数・定数・法則をたどる3D関連地図。">
-<meta property="og:title" content="数と法則の関連地図">
-<meta property="og:description" content="離れた数が、法則でつながる。同じ数字でも、理由が違えば点線で。数学・化学・物理学の数・定数・法則をたどる3D関連地図。">
+<meta name="description" content="人物は師弟で、作品と技法は様式を経由してつながる。ピラミッドから現代まで、絵画・建築・土木の4500年をたどる3D関連地図。">
+<meta property="og:title" content="様式と人の関連地図">
+<meta property="og:description" content="人物は師弟で、作品と技法は様式を経由してつながる。ピラミッドから現代まで、絵画・建築・土木の4500年をたどる3D関連地図。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ypsilonmeister.github.io/number-law-map/">
-<meta property="og:site_name" content="数と法則の関連地図">
+<meta property="og:site_name" content="様式と人の関連地図">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:image" content="https://ypsilonmeister.github.io/number-law-map/og.png">
+<meta property="og:image" content="https://ypsilonmeister.github.io/art-architecture-map/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:type" content="image/png">
-<meta property="og:image:alt" content="数と法則の関連地図。左にタイトルとコピー「同じ数字に、同じ理由があるとは限らない。」、右に星空の地図とベルヌーイ数から位数24へ至る導出の鎖。">
+<meta property="og:image:alt" content="様式と人の関連地図。人物は師弟で、作品と技法は様式を経由してつながる3D関連地図。">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="数と法則の関連地図">
-<meta name="twitter:description" content="離れた数が、法則でつながる。同じ数字でも、理由が違えば点線で。数学・化学・物理学の数・定数・法則をたどる3D関連地図。">
+<meta name="twitter:title" content="様式と人の関連地図">
+<meta name="twitter:description" content="人物は師弟で、作品と技法は様式を経由してつながる。ピラミッドから現代まで、絵画・建築・土木の4500年をたどる3D関連地図。">
 <meta name="twitter:image" content="https://ypsilonmeister.github.io/number-law-map/og.png">
-<meta name="twitter:image:alt" content="数と法則の関連地図。左にタイトルとコピー「同じ数字に、同じ理由があるとは限らない。」、右に星空の地図とベルヌーイ数から位数24へ至る導出の鎖。">
+<meta name="twitter:image:alt" content="様式と人の関連地図。人物は師弟で、作品と技法は様式を経由してつながる3D関連地図。">
 <link rel="stylesheet" href="style.css">
 <script type="importmap">
 {"imports": {
@@ -57,15 +57,16 @@
     <div class="row">
       <label><span data-i18n="modeLabel">モード:</span>
         <select id="modeSel">
-          <option value="science" data-i18n="modeScience">科学史（発見年順）</option>
-          <option value="project" data-i18n="modeProject">プロジェクト史（棚卸し順）</option>
+          <option value="science" data-i18n="modeScience">歴史（年代順）</option>
+          <option value="project" data-i18n="modeProject">プロジェクト史（取り込み順）</option>
         </select>
       </label>
       <label><span data-i18n="typeFilterLabel">種別フィルタ:</span>
         <select id="typeSel">
           <option value="" data-i18n="typeFilterAll">すべて</option>
-          <option value="導出" data-i18n="typeDerivation">導出</option><option value="定義" data-i18n="typeDefinition">定義</option><option value="近似" data-i18n="typeApprox">近似</option>
-          <option value="類比" data-i18n="typeAnalogy">類比</option><option value="数字の一致のみ" data-i18n="typeCoincidence">数字の一致のみ</option>
+          <option value="師弟" data-i18n="typeMentorship">師弟</option><option value="制作" data-i18n="typeCreated">制作</option><option value="発明" data-i18n="typeInvented">発明</option>
+          <option value="確立" data-i18n="typeEstablished">確立</option><option value="帰属" data-i18n="typeBelongs">帰属</option><option value="系譜" data-i18n="typeLineage">系譜</option>
+          <option value="実現" data-i18n="typeRealized">実現</option><option value="可能にした" data-i18n="typeEnabled">可能にした</option>
         </select>
       </label>
       <input id="searchBox" type="search" placeholder="ノード検索（名前・ID）" aria-label="ノード検索" data-i18n-placeholder="searchPlaceholder" data-i18n-aria-label="searchAria">
@@ -86,11 +87,11 @@
   <div id="edgeTag" hidden aria-hidden="true"></div>
 
   <section id="intro" aria-label="導入" data-i18n-aria-label="introAria">
-    <p class="intro-title" aria-hidden="true" data-i18n="siteTitle">数と法則の関連地図</p>
-    <p class="intro-copy" data-i18n="introCopy">離れた数が、法則でつながる。</p>
-    <p class="intro-sub" data-i18n="introSub">同じ数字でも、理由が違えば点線で。</p>
+    <p class="intro-title" aria-hidden="true" data-i18n="siteTitle">様式と人の関連地図</p>
+    <p class="intro-copy" data-i18n="introCopy">人は師弟で、作品は様式でつながる。</p>
+    <p class="intro-sub" data-i18n="introSub">失われた技法は、線の断絶で見える。</p>
     <div class="intro-actions">
-      <button id="introStartBtn" type="button" class="btn-primary" data-i18n="introStartBtn" disabled>発端の鎖を見る</button>
+      <button id="introStartBtn" type="button" class="btn-primary" data-i18n="introStartBtn" disabled>コンクリートの弧を見る</button>
       <button id="introExploreBtn" type="button" class="btn-secondary" data-i18n="introExploreBtn" disabled>自由に探索</button>
     </div>
   </section>
@@ -129,10 +130,10 @@
 
 <dialog id="aboutDialog" closedby="any" aria-labelledby="aboutTitle">
   <h2 id="aboutTitle" data-i18n="aboutBtnLabel">この地図について</h2>
-  <p data-i18n="aboutBody1">数学・化学・物理学の数・定数・法則をノードに、関係をエッジに結んだ 3D 関連地図です。数字が同じでも仕組みが別のものは点線で正直に引き、つながりの根拠を見分けられるようにしています。</p>
-  <p data-i18n-html="aboutBody2Html">エッジは関係の種別ごとに描き分けています：<strong>導出</strong>（白・実線）／<strong>定義</strong>（青緑・実線）／<strong>近似</strong>（黄・破線）／<strong>類比</strong>（紫・破線）／<strong>数字の一致のみ</strong>（灰・点線）。</p>
-  <p class="note" data-i18n="aboutNote1">エッジは関係発見年に到達し、かつ両端のノードが出現した後に表示されます。関係発見年がノード発見年より先行する場合も、このルールで安全に扱います。「推定」の年は文献照合前の候補です。</p>
-  <p class="note" data-i18n="aboutNote2">操作: 球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小、球をドラッグして離すとバネで戻ります。「ガイド」では有名な鎖を順になぞれます。</p>
+  <p data-i18n="aboutBody1">絵画・建築・土木の人物・作品・技法・様式をノードに、関係をエッジに結んだ 3D 関連地図です。人物と人物は記録のある師弟だけを直接つなぎ、それ以外は様式を経由します。</p>
+  <p data-i18n-html="aboutBody2Html">エッジは関係の種別ごとに描き分けています：<strong>師弟</strong>（黄・太線）／<strong>制作</strong>（白）／<strong>発明</strong>（青緑）／<strong>確立</strong>（桃）／<strong>帰属</strong>（紫・破線）／<strong>系譜</strong>（青）／<strong>実現</strong>（橙）／<strong>可能にした</strong>（緑・破線）。</p>
+  <p class="note" data-i18n="aboutNote1">エッジは関係の年に到達し、かつ両端のノードが出現した後に表示されます。人物は生年、作品は完成年、技法は発明・実用化の年、様式は始まりの年で現れます。「推定」の年は文献照合前の候補です。</p>
+  <p class="note" data-i18n="aboutNote2">操作: 球をクリックすると詳細が出ます。ドラッグで回転、ホイールで拡大縮小、球をドラッグして離すとバネで戻ります。</p>
   <form method="dialog" class="dialog-actions">
     <button type="submit" class="btn-primary" data-i18n="closeBtn" autofocus>閉じる</button>
   </form>

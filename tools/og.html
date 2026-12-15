@@ -174,7 +174,7 @@ for (let i = 0; i < 420; i++) {
 for (const e of data.edges) {
   if (s1EdgeSet.has(`${e.s}|${e.t}`)) continue;
   const pa = pos.get(e.s), pb = pos.get(e.t);
-  const st = EDGE_STYLES[e.type] ?? EDGE_STYLES['導出'];
+  const st = EDGE_STYLES[e.type] ?? EDGE_STYLES['系譜'];
   ctx.save();
   ctx.strokeStyle = hexColor(st.color);
   ctx.globalAlpha = st.opacity * 0.28;
@@ -218,7 +218,7 @@ for (const n of nodes) {
 for (let i = 0; i < s1.nodeIds.length - 1; i++) {
   const a = s1.nodeIds[i], b = s1.nodeIds[i + 1];
   const pa = pos.get(a), pb = pos.get(b);
-  const st = EDGE_STYLES[s1.edgeTypes[i]] ?? EDGE_STYLES['導出'];
+  const st = EDGE_STYLES[s1.edgeTypes[i]] ?? EDGE_STYLES['系譜'];
   const col = hexColor(st.color);
 
   // 柔らかい光彩
@@ -331,7 +331,7 @@ ctx.fillText('同じ理由があるとは限らない。', leftX, 412);
 
 // 線種ミニ凡例（導出 vs 数字の一致のみ）
 const legY = 486;
-ctx.strokeStyle = hexColor(EDGE_STYLES['導出'].color);
+ctx.strokeStyle = hexColor(EDGE_STYLES['系譜'].color);
 ctx.lineWidth = 4;
 ctx.setLineDash([]);
 ctx.beginPath();

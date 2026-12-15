@@ -14,12 +14,14 @@ export const GROUP_COLORS = {
 };
 
 export const EDGE_STYLES = {
-  '導出':          { color: 0xe8eaf2, opacity: 0.85, dash: null,       guideWidth: 4, guideDash: null,       lineStyle: 'solid' },
-  '定義':          { color: 0x6ee7d8, opacity: 0.8,  dash: null,       guideWidth: 4, guideDash: null,       lineStyle: 'solid' },
-  '近似':          { color: 0xffd166, opacity: 0.75, dash: [3, 2],     guideWidth: 3, guideDash: [3, 2],     lineStyle: 'dashed' },
-  '類比':          { color: 0xb39ddb, opacity: 0.5,  dash: [2, 2],     guideWidth: 3, guideDash: [2, 2],     lineStyle: 'dashed' },
-  '実現':          { color: 0x6ee7d8, opacity: 0.8,  dash: null,       guideWidth: 4, guideDash: null,       lineStyle: 'solid' },
-  '数字の一致のみ': { color: 0x9aa3bd, opacity: 0.45, dash: [0.8, 1.6], guideWidth: 3, guideDash: [0.4, 1.2], lineStyle: 'dotted' },
+  '師弟':     { color: 0xffd166, opacity: 0.9,  dash: null,   guideWidth: 5, guideDash: null,   lineStyle: 'solid' },
+  '制作':     { color: 0xe8eaf2, opacity: 0.85, dash: null,   guideWidth: 4, guideDash: null,   lineStyle: 'solid' },
+  '発明':     { color: 0x6ee7d8, opacity: 0.85, dash: null,   guideWidth: 4, guideDash: null,   lineStyle: 'solid' },
+  '確立':     { color: 0xf28bb4, opacity: 0.85, dash: null,   guideWidth: 4, guideDash: null,   lineStyle: 'solid' },
+  '帰属':     { color: 0xb39ddb, opacity: 0.65, dash: [3, 2], guideWidth: 3, guideDash: [3, 2], lineStyle: 'dashed' },
+  '系譜':     { color: 0x8fb8dd, opacity: 0.8,  dash: null,   guideWidth: 4, guideDash: null,   lineStyle: 'solid' },
+  '実現':     { color: 0xffa26b, opacity: 0.85, dash: null,   guideWidth: 4, guideDash: null,   lineStyle: 'solid' },
+  '可能にした': { color: 0x7dd87d, opacity: 0.7,  dash: [4, 2], guideWidth: 3, guideDash: [4, 2], lineStyle: 'dashed' },
 };
 
 export function hexColor(n) {

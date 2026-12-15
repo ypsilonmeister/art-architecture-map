@@ -129,7 +129,7 @@ controls.autoRotateSpeed = 0.55;
 const guideLineGeo = new LineGeometry();
 guideLineGeo.setPositions([0, 0, 0, 1, 0, 0]);
 const guideLineMat = new LineMaterial({
-  color: EDGE_STYLES['導出'].color,
+  color: EDGE_STYLES['系譜'].color,
   linewidth: 4,
   transparent: true,
   opacity: 1,
@@ -257,7 +257,7 @@ for (const n of data.nodes) {
 
 const edgeObjs = [];
 for (const e of data.edges) {
-  const st = EDGE_STYLES[e.type] ?? EDGE_STYLES['導出'];
+  const st = EDGE_STYLES[e.type] ?? EDGE_STYLES['系譜'];
   const geo = new THREE.BufferGeometry().setFromPoints([pos.get(e.s), pos.get(e.t)]);
   const opts = { color: st.color, transparent: true, opacity: 0 };
   const mat = st.dash
@@ -683,11 +683,11 @@ function moveCameraToOverview({ instant = false } = {}) {
 }
 
 function styleEdgeBadge(el, type) {
-  const st = EDGE_STYLES[type] ?? EDGE_STYLES['導出'];
+  const st = EDGE_STYLES[type] ?? EDGE_STYLES['系譜'];
   el.textContent = typeLabel(lang, type);
   el.style.borderColor = hexColor(st.color);
   el.style.borderStyle = st.lineStyle;
-  el.style.color = type === '数字の一致のみ' ? '#cfd6ea' : '#f4f6fc';
+  el.style.color = type === '帰属' ? '#cfd6ea' : '#f4f6fc';
   el.style.boxShadow = 'none';
 }
 
@@ -1448,7 +1448,7 @@ function worldRadiusToPx(worldR, depth, H) {
 }
 
 function updateGuideLine(idA, idB, type) {
-  const st = EDGE_STYLES[type] ?? EDGE_STYLES['導出'];
+  const st = EDGE_STYLES[type] ?? EDGE_STYLES['系譜'];
   if (guideLineType !== type) {
     guideLineType = type;
     guideLineMat.color.setHex(st.color);
@@ -1803,7 +1803,7 @@ renderer.setAnimationLoop(() => {
       rec.appear += (target - rec.appear) * k;
       if (Math.abs(target - rec.appear) < 0.005) rec.appear = target;
     }
-    const st = EDGE_STYLES[e.type] ?? EDGE_STYLES['導出'];
+    const st = EDGE_STYLES[e.type] ?? EDGE_STYLES['系譜'];
     const vis = rec.appear > 0.01;
 
     if (inGuideFocus && activeCur) {
