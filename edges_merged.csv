@@ -92,3 +92,28 @@ RIB_VAULT,GOTHIC,可能にした,荷重を柱へ集めることで壁を薄く�
 POINTED_ARCH,GOTHIC,可能にした,横に押す力を減らし、柱間の高さを自由にした。,W-397,1144,確定,Reduced outward thrust and freed bay heights.
 FLYING_BUTTRESS,GOTHIC,可能にした,横に押す力を外へ逃がし、さらに高く薄い壁と大窓を可能にした。,W-397,1180,推定,"Carried thrust outward, enabling taller, thinner walls and huge windows."
 LINEAR_PERSPECTIVE,RENAISSANCE_PAINTING,可能にした,絵を「窓の向こうの空間」として構成する前提になった。,W-397,1425,推定,Became the basis for composing the picture as space through a window.
+GREAT_PYRAMID,GIZA_PYRAMID_STYLE,帰属,クフ王の大ピラミッドはギザ第4王朝の王墓群を代表する作例である。,W-396,-2560,推定,Khufu's Great Pyramid is a defining work of the Fourth-Dynasty Giza royal cemetery.
+KHAFRE_PYRAMID,GIZA_PYRAMID_STYLE,帰属,カフラー王墓は同じギザ王墓群に属し、ピラミッド・葬祭殿・参道を備える。,W-396,-2494,推定,Khafre's pyramid belongs to the same Giza royal cemetery tradition.
+HATSHEPSUT_TEMPLE,EGYPT_NEW_KINGDOM_TEMPLE,帰属,段状柱廊と祭祀空間を備えるハトシェプスト葬祭殿は新王国第18王朝の建築である。,W-396,-1458,推定,Hatshepsut's terraced mortuary temple exemplifies New Kingdom architecture.
+TEMPLE_APOLLO_CORINTH,GREEK_ARCHAIC_ARCH,帰属,コリントのアポロン神殿はアルカイック期ドーリア式の現存作例である。,W-396,-550,推定,The Temple of Apollo at Corinth is a surviving Archaic Doric example.
+GREEK_ARCHAIC_ARCH,GREEK_CLASSICAL_ARCH,系譜,古典期のドーリア式・イオニア式は紀元前6世紀までに確立した神殿オーダーを継承し洗練した。,W-396,-480,推定,Classical Doric and Ionic temple architecture refined the orders established during the Archaic period.
+PARTHENON,GREEK_CLASSICAL_ARCH,帰属,パルテノンはドーリア式を基調にイオニア式を併用した古典期神殿建築の代表作である。,W-396,-432,確定,"The Parthenon is a canonical Classical Greek temple, predominantly Doric with Ionic elements."
+VEII_PORTONACCIO,ETRUSCAN_TEMPLE_STYLE,帰属,ウェイイの神殿はエトルリアの木造上部構造・テラコッタ装飾の神殿伝統を示す考古学的作例である。,W-396,-510,推定,The Veii temple is an archaeological example of Etruscan timber-and-terracotta temple construction.
+ETRUSCAN_TEMPLE_STYLE,ROMAN_REPUBLIC_ARCH,系譜,初期ローマ神殿の高い基壇・正面階段・深いポーチはエトルリア系イタリア神殿の形式を継承した。,W-396,-509,推定,"Early Roman temple frontality, elevated podiums and deep porches inherited Etruscan and Italic forms."
+GREEK_CLASSICAL_ARCH,ROMAN_REPUBLIC_ARCH,系譜,共和政後期の神殿はギリシャ系オーダーを採り入れ、イタリアの正面性と融合させた（ポルトゥヌス神殿）。,W-396,-120,推定,"Late Republican temples combined Greek architectural orders with Italic frontality, exemplified by Portunus."
+TEMPLE_PORTUNUS,ROMAN_REPUBLIC_ARCH,帰属,高い基壇とイオニア式列柱を併せ持つポルトゥヌス神殿は共和政後期の作例である。,W-396,-80,推定,The Temple of Portunus exemplifies late Republican architecture combining an Italic podium and Ionic order.
+FORTUNA_SANCTUARY,ROMAN_REPUBLIC_ARCH,帰属,プラエネステの聖域は共和政後期の記念的段状建築とヴォールト構法の代表例である。,W-396,-120,推定,The terraced sanctuary at Praeneste exemplifies late Republican monumental architecture.
+ROMAN_BARREL_VAULT,FORTUNA_SANCTUARY,実現,聖域の実物・記録にコンクリート筒形ヴォールトが確認され、段状建築の空間を支えた。,W-396,-120,推定,Documented concrete barrel vaults supported spaces within the terraced sanctuary.
+ROMAN_CONCRETE,FORTUNA_SANCTUARY,実現,紀元前2世紀の聖域のヴォールトにローマのコンクリート構法が用いられた。,W-396,-120,推定,Roman concrete was used in vaults at the second-century BCE sanctuary.
+ROMAN_REPUBLIC_ARCH,ROMAN_IMPERIAL_ARCH,系譜,共和政期の神殿・公共建築の古典オーダーや構法が帝政期の都市建築に継承され、規模が拡大した。,W-396,-27,推定,"Imperial architecture inherited and expanded Republican temple forms, public construction and classical orders."
+GREEK_CLASSICAL_ARCH,ROMAN_IMPERIAL_ARCH,系譜,ローマ帝政建築はギリシャの柱式を採り入れ、コリント式などを公共建築で独自に展開した。,W-396,-27,推定,"Imperial Roman architecture adopted Greek orders, developing them in its own monumental buildings."
+ROMAN_CONCRETE,ROMAN_IMPERIAL_ARCH,可能にした,型枠に施工できるコンクリートが、大型曲面天井や壁体による室内空間を可能にした。,W-396,-27,推定,Moldable concrete enabled large curved roofs and spatially expressive interiors in Imperial Roman architecture.
+ROMAN_ROUND_ARCH,PONT_DU_GARD,実現,三段の石造半円アーチを反復して谷の上に導水路を架けた。,W-396,50,推定,Three tiers of masonry arches carried the water channel across the valley.
+ROMAN_ROUND_ARCH,COLOSSEUM,実現,外周の番号付きアーチが多数の観客の入口を形成し、構造と動線を実現した。,W-396,80,確定,Numbered masonry arcades formed entrances and supported the amphitheatre's circulation.
+ROMAN_BARREL_VAULT,COLOSSEUM,実現,内部のヴォールト通路が観客の移動と座席構造を支えた。,W-396,80,確定,Vaulted passageways supported circulation and seating structures.
+COLOSSEUM,ROMAN_IMPERIAL_ARCH,帰属,フラウィウス朝の円形闘技場は帝政ローマの公共建築を代表する。,W-396,80,確定,The Flavian amphitheatre is a canonical Imperial Roman public building.
+TRAJAN_FORUM,ROMAN_IMPERIAL_ARCH,帰属,112年奉献のトラヤヌスのフォルムは帝政期の公共広場・バシリカの代表例である。,W-396,112,確定,"Trajan's forum, dedicated in 112 CE, exemplifies Imperial Roman public architecture."
+ROMAN_CONCRETE_DOME,PANTHEON,実現,厚い円筒壁に支持される無筋コンクリートの約43mドームは大型ドーム技法の代表作である。,W-396,125,確定,The approximately 43-m unreinforced concrete dome on thick drum walls realizes monumental Roman dome construction.
+PANTHEON,ROMAN_IMPERIAL_ARCH,帰属,ポルティコと円形ドーム空間を統合したパンテオンは帝政ローマの代表的建築である。,W-396,125,確定,The Pantheon combines a classical portico and domed rotunda as a canonical Imperial Roman building.
+ROMAN_IMPERIAL_ARCH,RENAISSANCE_ARCH,系譜,ブルネレスキやアルベルティはローマ遺構とウィトルウィウスを参照して古典オーダーや神殿正面を再構成した（復興であり無断絶の継承ではない）。,W-396,1419,推定,"Renaissance architects revived Roman architectural orders and temple fronts through study of ruins and Vitruvius; this was a revival, not uninterrupted transmission."
+ROMAN_IMPERIAL_ARCH,ROMANESQUE,系譜,ロマネスクは半円アーチと石造ヴォールトのローマ的構法を中世に継承したとする定説（W-397 が接続を保留していた件を W-396 の様式ノード確定で接続）。,W-396/W-397,1000,推定,Consensus: Romanesque inherited Roman construction — round arches and stone vaults — in the medieval West (connection held by W-397 until the W-396 style nodes were fixed).
