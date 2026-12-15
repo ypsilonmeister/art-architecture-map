@@ -117,3 +117,19 @@ ROMAN_CONCRETE_DOME,PANTHEON,実現,厚い円筒壁に支持される無筋コ�
 PANTHEON,ROMAN_IMPERIAL_ARCH,帰属,ポルティコと円形ドーム空間を統合したパンテオンは帝政ローマの代表的建築である。,W-396,125,確定,The Pantheon combines a classical portico and domed rotunda as a canonical Imperial Roman building.
 ROMAN_IMPERIAL_ARCH,RENAISSANCE_ARCH,系譜,ブルネレスキやアルベルティはローマ遺構とウィトルウィウスを参照して古典オーダーや神殿正面を再構成した（復興であり無断絶の継承ではない）。,W-396,1419,推定,"Renaissance architects revived Roman architectural orders and temple fronts through study of ruins and Vitruvius; this was a revival, not uninterrupted transmission."
 ROMAN_IMPERIAL_ARCH,ROMANESQUE,系譜,ロマネスクは半円アーチと石造ヴォールトのローマ的構法を中世に継承したとする定説（W-397 が接続を保留していた件を W-396 の様式ノード確定で接続）。,W-396/W-397,1000,推定,Consensus: Romanesque inherited Roman construction — round arches and stone vaults — in the medieval West (connection held by W-397 until the W-396 style nodes were fixed).
+ROMAN_IMPERIAL_ARCH,BYZANTINE_ARCH,系譜,ビザンティンは東ローマとして、帝政ローマの構法とドームの伝統を直接に継承した。,つむぎ,330,推定,Byzantine building directly continued the construction and domed tradition of Imperial Rome in the East.
+PENDENTIVE,HAGIA_SOPHIA,実現,四隅のペンデンティブが直径約31mのドームを支えている。,つむぎ,537,確定,Four pendentives carry the dome of about 31 m.
+HAGIA_SOPHIA,BYZANTINE_ARCH,帰属,ビザンティン建築の代表作であり、以後の教会堂の規範となった。,つむぎ,537,確定,"The canonical Byzantine work, a model for later churches."
+PENDENTIVE,BYZANTINE_ARCH,可能にした,四角い平面にドームを載せる問題の解法が、ドーム教会堂の様式を成立させた。,つむぎ,537,推定,Solving how to set a dome over a square bay made the domed church possible as a style.
+DOME_OF_THE_ROCK,ISLAMIC_ARCH,帰属,イスラーム建築の最古の現存作例。,つむぎ,691,確定,The oldest surviving Islamic work.
+GREAT_MOSQUE_CORDOBA,ISLAMIC_ARCH,帰属,西方イスラーム建築の代表作。,つむぎ,785,推定,A canonical work of western Islamic architecture.
+MUQARNAS,ALHAMBRA,実現,獅子の中庭に面するホールの天井がムカルナスで構成されている。,つむぎ,1362,推定,The halls facing the Court of the Lions have muqarnas ceilings.
+ALHAMBRA,ISLAMIC_ARCH,帰属,ナスル朝イスラーム建築の代表作。,つむぎ,1238,推定,The canonical work of Nasrid Islamic architecture.
+BYZANTINE_ARCH,OTTOMAN_ARCH,系譜,オスマンのドーム・モスクは、征服したコンスタンティノープルのビザンティンの伝統、とくにハギア・ソフィアを参照して発展した。,つむぎ,1453,推定,"Ottoman domed mosques developed in reference to the Byzantine tradition of conquered Constantinople, above all Hagia Sophia."
+SINAN,OTTOMAN_ARCH,確立,シナンのもとでオスマン古典様式が完成したとする定説。,つむぎ,1557,推定,Consensus: the Ottoman classical style was completed under Sinan.
+SINAN,SULEYMANIYE,制作,宮廷建築家シナンの設計。,つむぎ,1557,確定,Designed by the chief royal architect Sinan.
+SINAN,SELIMIYE,制作,シナンの設計で、円熟期の最高作とされる。,つむぎ,1575,確定,Designed by Sinan; regarded as his mature masterpiece.
+PENDENTIVE,SULEYMANIYE,実現,主ドームはペンデンティブに支えられている。,つむぎ,1557,推定,Its main dome is carried on pendentives.
+SULEYMANIYE,OTTOMAN_ARCH,帰属,オスマン古典様式の代表作。,つむぎ,1557,確定,A canonical work of the Ottoman classical style.
+SELIMIYE,OTTOMAN_ARCH,帰属,オスマン古典様式の頂点とされる作。,つむぎ,1575,確定,Seen as the summit of the Ottoman classical style.
+BLUE_MOSQUE,OTTOMAN_ARCH,帰属,古典様式を継ぐ17世紀の代表作。,つむぎ,1616,確定,A 17th-century canonical work continuing the classical style.
