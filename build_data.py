@@ -242,11 +242,24 @@ def group_of(field, conf) -> tuple[str, bool]:
         return FIELD_TO_GROUP[key], False
     return DEFAULT_GROUP, True
 
+STEP_RANK = {}
+
+def build_step_rank(rows):
+    ws = set()
+    for r in rows:
+        ws.update(int(x) for x in re.findall(r"W-(\d+)", r.get("出所W番号") or ""))
+    return {w: i + 2 for i, w in enumerate(sorted(ws))}
+
 def step_of(source):
     ws = [int(x) for x in re.findall(r"W-(\d+)", source or "")]
-    return (min(ws) - 252) if ws else 1
+    return STEP_RANK[min(ws)] if ws else 1
 
 def main():
+    global STEP_RANK
+    with open("nodes_merged.csv", encoding="utf-8") as f:
+        STEP_RANK = build_step_rank(list(csv.DictReader(f)))
+    with open("edges_merged.csv", encoding="utf-8") as f:
+        STEP_RANK.update(build_step_rank(list(csv.DictReader(f))))
     nodes = []
     fallback_nodes = []
     with open("nodes_merged.csv", encoding="utf-8") as f:

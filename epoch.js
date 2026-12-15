@@ -2,7 +2,7 @@
 
 export const START_YEAR = -Infinity; // 何も発見されていない状態
 export const PROLOGUE_TICKS = 20;    // 60ms × 20 ≒ 1.2秒
-export const PLAY_STEP = 5;
+export const PLAY_STEP = 25; // 4500年の幅に合わせた歩幅（数と法則側は5）
 
 export function formatYear(year, lang = 'ja') {
   if (year === null || year === undefined) return '—';

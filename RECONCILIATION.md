@@ -34,3 +34,9 @@ W-396（なぎ『古代』）を取り込み、第1ラウンド3件がそろっ�
 - S1『失われたコンクリート』: ROMAN_CONCRETE→PANTHEON→ROMAN_IMPERIAL_ARCH
 - S2『ゴシックの誕生』: RIB_VAULT→SAINT_DENIS_CHOIR→GOTHIC→CHARTRES_CATHEDRAL
 - S3『絵が窓になった日』: BRUNELLESCHI→LINEAR_PERSPECTIVE→HOLY_TRINITY_MASACCIO→RENAISSANCE_PAINTING
+
+## §5 時間スライダーの範囲をデータ駆動に（2026-12-15、ゆうや指摘）
+
+- 症状: 上のスライダーの最初のほうが全然動かない。原因は setupSlider の範囲が数と法則側の固定値（1600〜2026）のままで、紀元前2560年〜1600年の65ノード分がスライダーの外にあり、左端ですでに全部見えていたこと。
+- 修正: 年代モードの min/max をデータの最小・最大年（-2560〜1977）から決める。再生の歩幅 PLAY_STEP は 5→25（4500年の幅では5年刻みだと約54秒かかるため）。
+- ついでにプロジェクト史モードも実態に合わせた: step の決め方を「W番号−252」から「W番号の順位（シード=1、W昇順に2,3,4…）」へ変更し、stepLabel も様式側のラウンド名に差し替えた（従来は W-253〜256 の科学側ラベルが残っていた）。

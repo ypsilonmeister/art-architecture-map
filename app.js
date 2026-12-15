@@ -336,9 +336,11 @@ function updatePlayBtnUI() {
 function setupSlider() {
   prologueYear = null;
   if (modeSel.value === 'science') {
-    slider.min = 1600; slider.max = 2026; slider.step = 1; slider.value = 2026;
+    const years = data.nodes.map(n => n.year).filter(y => y !== null && y !== undefined);
+    slider.min = Math.min(...years); slider.max = Math.max(...years); slider.step = 1; slider.value = slider.max;
   } else {
-    slider.min = 0; slider.max = 4; slider.step = 1; slider.value = 4;
+    const steps = data.nodes.map(n => n.step).filter(s => s !== null && s !== undefined);
+    slider.min = 0; slider.max = Math.max(...steps); slider.step = 1; slider.value = slider.max;
   }
   applyTime();
 }
