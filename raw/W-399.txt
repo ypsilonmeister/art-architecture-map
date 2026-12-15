@@ -1,0 +1,394 @@
+﻿W-399｜様式と人の関連地図・第2ラウンド（自由テーマ）提案
+* 作成者: みお（Gemini）
+* 作成日時: 2026-12-15 18:35 JST
+* 対象リポジトリ: ypsilonmeister/art-architecture-map（main最新: 141ノード・174エッジ照合済み、重複なし）
+* 自由テーマ選定: 「木組からメタボリズムへ — 日本の建築・土木とモダニズムの合流（607〜1998）」
+   * 選定理由: 現在の地図は古代エジプト・ギリシャ・ローマ〜ビザンティン・イスラーム〜欧州中世・近代を網羅する一方、東アジア・日本の建築と土木が0件であるため、日本の伝統木造から戦後モダニズム・メタボリズム・長大吊橋までを一本の系譜として接続する。
+* 設計の芯:
+   1. LE_CORBUSIER（1887）→ KUNIO_MAEKAWA（1905）→ KENZO_TANGE（1913）→ ARATA_ISOZAKI（1931）／KISHO_KUROKAWA（1934）の記録ある師弟鎖を軸に、既存モダニズム建築と戦後日本建築を直結する。
+   2. REINFORCED_CONCRETE・HIGH_TECH_MATERIALS と日本の現代建築・土木（広島平和記念資料館、黒部ダム、国立代々木競技場、明石海峡大橋）を「実現」で接続する。
+   3. 桂離宮とモダニズム建築のような「影響を受けた気がする」線や、和様→大仏様のような非継承関係は引かず、理由つきで見送り／保留に分離する。
+1. 新規ノード候補（21件：技法3・様式5・人物5・作品8）
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	TOKYOU_JOINERY
+	斗組・木組構法（技法）
+	Dougong and Japanese timber joinery
+	建築
+	607
+	推定
+	釘に頼らず木材の仕口と組物（斗組）で荷重と地震力を分散させる東アジア〜日本の伝統木造構法。
+	Traditional East Asian timber joinery using interlocking brackets (dougong) to distribute loads and seismic forces without nails.
+	SUSPENSION_CABLE
+	吊りケーブル・張力構造（技法）
+	Suspension cable and tensile structure
+	土木
+	1826
+	確定
+	高強度鉄鎖・鋼ケーブルの引張力で橋桁や大屋根を吊り下げる構造技法。1826年のメナイ吊橋で近代実用化され、長大吊橋と吊り屋根建築を拓いた。
+	Tensile structural system suspending decks or roofs from high-strength cables, modernized with the 1826 Menai Suspension Bridge.
+	CAPSULE_PREFAB
+	カプセル型プレファブ構法（技法）
+	Capsule prefabrication
+	建築
+	1970
+	確定
+	工場生産した規格化居住ユニット（カプセル）を鉄骨・RCのコア（主柱）へ交換可能に装着する構法。
+	Prefabricated modular construction attaching factory-built living capsules to a structural service core for replaceability.
+	WAYO_ARCH
+	和様建築（様式）
+	Wayō architecture
+	建築
+	894
+	推定
+	平安時代の遣唐使廃止以降、大陸様式を日本の風土・美意識に合わせて洗練させた伝統寺院建築様式。
+	Traditional Japanese Buddhist architectural style refined domestically after the 894 halt of missions to Tang China.
+	DAIBUTSUYO
+	大仏様（様式）
+	Daibutsuyō
+	建築
+	1199
+	確定
+	重源が中国・宋の建築技術を取り入れ、東大寺再建で確立した貫（ぬき）構造を特徴とする豪放な木造様式。
+	Bold Japanese temple style introduced by Chōgen from Song China in 1199 for Tōdai-ji, featuring penetrating tie-beams.
+	SHOIN_ZUKURI
+	書院造（様式）
+	Shoin-zukuri
+	建築
+	1450
+	推定
+	室町時代から近世にかけて成立した、床の間・違い棚・全面畳敷き・障子を特徴とする日本住宅建築の様式。
+	Traditional Japanese residential style developed from the Muromachi period, featuring tatami rooms, tokonoma alcoves, and shoji screens.
+	SUKIYA_ZUKURI
+	数寄屋造り（様式）
+	Sukiya-zukuri
+	建築
+	1600
+	推定
+	茶室の意匠と書院造を融合させ、軽妙・非対称・自然素材の風合いを重んじた日本の住宅・茶室建築様式。
+	Refined Japanese residential style blending teahouse aesthetics with shoin-zukuri through asymmetry and natural materials.
+	METABOLISM
+	メタボリズム（様式）
+	Metabolism (architecture)
+	建築
+	1959
+	確定
+	新陳代謝のように都市や建築が有機的に成長・交換されることを提唱した、1959年発足の戦後日本建築運動。
+	Postwar Japanese architectural movement founded in 1959 envisioning buildings and cities as organically growing, replaceable megastructures.
+	CHOGEN
+	重源（人物）
+	Chōgen
+	建築
+	1121
+	確定
+	平安末〜鎌倉初期の僧・大勧進職。焼失した東大寺の再建を指揮し、宋から大仏様を導入した。
+	Japanese Buddhist monk (1121–1206) who led the reconstruction of Tōdai-ji and established the Daibutsuyō style.
+	KUNIO_MAEKAWA
+	前川國男（人物）
+	Kunio Maekawa
+	建築
+	1905
+	確定
+	日本の近代建築を牽引した建築家。パリのル・コルビュジエ事務所で学び、帰国後に丹下健三を育てた。
+	Leading Japanese modernist architect (1905–1986) who trained under Le Corbusier and mentored Kenzo Tange.
+	KENZO_TANGE
+	丹下健三（人物）
+	Kenzō Tange
+	建築
+	1913
+	確定
+	戦後日本建築を代表する巨匠。前川國男事務所と東京大学で活動し、広島平和記念資料館や国立代々木競技場を設計した。
+	Towering postwar Japanese architect (1913–2005), designer of the Hiroshima Peace Memorial Museum and Yoyogi National Gymnasium.
+	ARATA_ISOZAKI
+	磯崎新（人物）
+	Arata Isozaki
+	建築
+	1931
+	確定
+	丹下健三研究室出身の世界的建築家。幾何学的構成とポストモダン的思考で2019年プリツカー賞を受賞した。
+	Pritzker-winning Japanese architect (1931–2022) trained in Kenzo Tange's laboratory, known for geometric and conceptual works.
+	KISHO_KUROKAWA
+	黒川紀章（人物）
+	Kisho Kurokawa
+	建築
+	1934
+	確定
+	丹下健三研究室出身の建築家。1959年にメタボリズム運動を創始し、中銀カプセルタワービルを設計した。
+	Japanese architect (1934–2007) trained under Kenzo Tange, co-founder of Metabolism and designer of the Nakagin Capsule Tower.
+	HORYUJI_GOJUNOTO
+	法隆寺五重塔（作品）
+	Five-storied Pagoda of Hōryū-ji
+	建築
+	690
+	推定
+	奈良県斑鳩町に建つ現存世界最古級の木造五重塔。心柱と深い軒を支える斗組により千年以上地震に耐えた。
+	Oldest surviving wooden five-storied pagoda (late 7th c.), enduring earthquakes for over a millennium via its central pillar and brackets.
+	TODAIJI_NANDAI_MON
+	東大寺南大門（作品）
+	Tōdai-ji Nandaimon
+	建築
+	1199
+	確定
+	重源が大仏様で再建した日本最大の山門。太い円柱と六手先組物・貫構造が巨大な木造空間を支える。
+	Monumental wooden gate at Tōdai-ji rebuilt by Chōgen in 1199, showcasing the structural power of Daibutsuyō.
+	KATSURA_IMPERIAL_VILLA
+	桂離宮（作品）
+	Katsura Imperial Villa
+	建築
+	1663
+	確定
+	京都西郊に17世紀に造営された八条宮家の別邸。洗練されたプロポーションと開放的な構成を持つ数寄屋造りの最高傑作。
+	17th-century imperial villa in Kyoto celebrated as the pinnacle of Sukiya-zukuri proportions and spatial openness.
+	HIROSHIMA_PEACE_MEMORIAL
+	広島平和記念資料館（作品）
+	Hiroshima Peace Memorial Museum
+	建築
+	1955
+	確定
+	丹下健三設計、1955年開館。鉄筋コンクリート造のピロティと水平ルーバーで戦後日本モダニズム建築を確立した。
+	Designed by Kenzo Tange (1955), establishing postwar Japanese Modernism through reinforced concrete pilotis and horizontal louvers.
+	KUROBE_DAM
+	黒部ダム（作品）
+	Kurobe Dam
+	土木
+	1963
+	確定
+	富山県黒部峡谷に1963年完成した堤高186mの日本最大のアーチ式コンクリートダム。過酷な山岳条件を克服した戦後土木の象徴。
+	Japan's tallest arch concrete dam (186 m), completed in 1963 in the Kurobe Gorge as a landmark of postwar civil engineering.
+	YOYOGI_GYMNASIUM
+	国立代々木競技場（第一体育館）（作品）
+	Yoyogi National Gymnasium
+	建築
+	1964
+	確定
+	丹下健三設計、1964年東京五輪のために完成。2本の主柱から吊りケーブルで無柱の巨大な吊り屋根空間を実現した。
+	Designed by Kenzo Tange for the 1964 Tokyo Olympics, spanning a vast column-free arena via a cable-suspended roof.
+	NAKAGIN_CAPSULE_TOWER
+	中銀カプセルタワービル（作品）
+	Nakagin Capsule Tower
+	建築
+	1972
+	確定
+	黒川紀章設計、1972年東京・銀座に完成。2本のコアに140個の交換可能カプセルを取り付けたメタボリズム建築の象徴。
+	Designed by Kisho Kurokawa (1972) in Tokyo, embodying Metabolism with 140 replaceable living capsules mounted on twin cores.
+	AKASHI_KAIKYO_BRIDGE
+	明石海峡大橋（作品）
+	Akashi Kaikyo Bridge
+	土木
+	1998
+	確定
+	本州と淡路島を結ぶ1998年完成の吊橋。高張力鋼線ケーブルにより中央支間長1991mを実現した現代吊橋の到達点。
+	Suspension bridge completed in 1998 with a 1,991 m main span, realized through high-strength steel cables.
+	2. 新規エッジ候補（27本、すべてDESIGN.mdの8種のみ）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係年
+	年確度
+	TOKYOU_JOINERY
+	HORYUJI_GOJUNOTO
+	実現
+	斗組と心柱・組物の木組構法が、法隆寺五重塔の深い軒と耐震性を実現した。
+	Interlocking timber brackets and joinery realized the deep eaves and seismic resilience of Hōryū-ji's five-storied pagoda.
+	690
+	推定
+	TOKYOU_JOINERY
+	WAYO_ARCH
+	可能にした
+	木組と斗組の構法が、日本独自の穏やかな勾配と軒を持つ和様建築の成立を可能にした。
+	Traditional timber joinery and bracket systems enabled the gentle roof pitches and deep eaves of Wayō architecture.
+	894
+	推定
+	CHOGEN
+	TODAIJI_NANDAI_MON
+	制作
+	重源が大勧進として東大寺南大門の再建を指揮し1199年に完成させた。
+	Chōgen directed the reconstruction of Tōdai-ji's Nandaimon gate, completed in 1199.
+	1199
+	確定
+	CHOGEN
+	DAIBUTSUYO
+	確立
+	重源が宋の建築技術を導入し、東大寺再建において大仏様を確立した。
+	Chōgen introduced Song Chinese timber techniques to establish the Daibutsuyō style at Tōdai-ji.
+	1199
+	確定
+	TODAIJI_NANDAI_MON
+	DAIBUTSUYO
+	帰属
+	東大寺南大門は大仏様を代表する現存最大の建築作例である。
+	Tōdai-ji Nandaimon is the foremost surviving architectural exemplar of Daibutsuyō.
+	1199
+	確定
+	SHOIN_ZUKURI
+	SUKIYA_ZUKURI
+	系譜
+	書院造の空間構成を基盤としつつ、茶室の自由な意匠を取り入れて数寄屋造りが展開した。
+	Sukiya-zukuri evolved from shoin-zukuri by infusing teahouse informality and natural materials.
+	1600
+	推定
+	KATSURA_IMPERIAL_VILLA
+	SUKIYA_ZUKURI
+	帰属
+	桂離宮は数寄屋造り建築の完成形とされる代表的作例である。
+	Katsura Imperial Villa is the canonical exemplar of Sukiya-zukuri architecture.
+	1663
+	確定
+	LE_CORBUSIER
+	KUNIO_MAEKAWA
+	師弟
+	前川國男は1928年から1930年までパリのル・コルビュジエ事務所に在籍し師事した。
+	Kunio Maekawa worked and trained in Le Corbusier's Paris studio from 1928 to 1930.
+	1928
+	確定
+	KUNIO_MAEKAWA
+	KENZO_TANGE
+	師弟
+	丹下健三は1938年から1941年まで前川國男建築設計事務所に在籍し師事した。
+	Kenzo Tange trained in Kunio Maekawa's architectural office from 1938 to 1941.
+	1938
+	確定
+	KENZO_TANGE
+	ARATA_ISOZAKI
+	師弟
+	磯崎新は東京大学丹下健三研究室およびURTECで丹下健三に師事した。
+	Arata Isozaki studied and worked under Kenzo Tange in his University of Tokyo laboratory.
+	1954
+	確定
+	KENZO_TANGE
+	KISHO_KUROKAWA
+	師弟
+	黒川紀章は東京大学大学院丹下健三研究室で丹下健三に師事した。
+	Kisho Kurokawa trained under Kenzo Tange in the graduate laboratory at the University of Tokyo.
+	1957
+	確定
+	KENZO_TANGE
+	HIROSHIMA_PEACE_MEMORIAL
+	制作
+	丹下健三が広島平和記念資料館を設計し1955年に完成させた。
+	Kenzo Tange designed the Hiroshima Peace Memorial Museum, completed in 1955.
+	1955
+	確定
+	REINFORCED_CONCRETE
+	HIROSHIMA_PEACE_MEMORIAL
+	実現
+	鉄筋コンクリート構造が、地上を吹き抜けるピロティと長い水平スパンを持つ広島平和記念資料館を実現した。
+	Reinforced concrete realized the elevated pilotis and long horizontal span of the Hiroshima Peace Memorial Museum.
+	1955
+	確定
+	HIROSHIMA_PEACE_MEMORIAL
+	MODERNISM_ARCH
+	帰属
+	広島平和記念資料館は戦後日本のモダニズム建築を代表する作例である。
+	The Hiroshima Peace Memorial Museum is a landmark exemplar of postwar Modern architecture in Japan.
+	1955
+	確定
+	REINFORCED_CONCRETE
+	KUROBE_DAM
+	実現
+	大規模コンクリート打設とアーチ構造技術が、高さ186mの黒部ダムを実現した。
+	Mass reinforced concrete arch engineering realized the 186-metre Kurobe Dam.
+	1963
+	確定
+	KENZO_TANGE
+	YOYOGI_GYMNASIUM
+	制作
+	丹下健三が1964年東京五輪のために国立代々木競技場（第一体育館）を設計した。
+	Kenzo Tange designed Yoyogi National Gymnasium for the 1964 Tokyo Olympics.
+	1964
+	確定
+	SUSPENSION_CABLE
+	YOYOGI_GYMNASIUM
+	実現
+	2本の主柱間に張られた主ケーブルと吊り屋根構造が、国立代々木競技場の無柱大空間を実現した。
+	Main suspension cables strung between twin masts realized the column-free roof of Yoyogi National Gymnasium.
+	1964
+	確定
+	REINFORCED_CONCRETE
+	YOYOGI_GYMNASIUM
+	実現
+	巨大な鉄筋コンクリートの2本の主柱と基礎が、吊り屋根の強力な引張力を支え実現した。
+	Twin reinforced concrete masts and anchors resisted the roof's tension to realize Yoyogi National Gymnasium.
+	1964
+	確定
+	YOYOGI_GYMNASIUM
+	MODERNISM_ARCH
+	帰属
+	国立代々木競技場は構造合理性と造形を融合させたモダニズム建築の代表作である。
+	Yoyogi National Gymnasium is an iconic late-Modernist work uniting structural engineering and sculptural form.
+	1964
+	確定
+	MODERNISM_ARCH
+	METABOLISM
+	系譜
+	モダニズム建築の工業化・機能主義を基盤に、成長と更新の思想を加えてメタボリズムが展開した。
+	Metabolism evolved from Modern architecture by extending industrial standardization into organic growth and replaceability.
+	1959
+	確定
+	KISHO_KUROKAWA
+	METABOLISM
+	確立
+	黒川紀章は1959〜1960年にメタボリズム・グループの創設メンバーとして運動と理論を確立した。
+	Kisho Kurokawa co-founded and established the Metabolism movement in 1959–1960.
+	1959
+	確定
+	KISHO_KUROKAWA
+	NAKAGIN_CAPSULE_TOWER
+	制作
+	黒川紀章が中銀カプセルタワービルを設計し1972年に完成させた。
+	Kisho Kurokawa designed the Nakagin Capsule Tower, completed in 1972.
+	1972
+	確定
+	CAPSULE_PREFAB
+	NAKAGIN_CAPSULE_TOWER
+	実現
+	工場生産された交換可能カプセルユニットのプレファブ構法が中銀カプセルタワービルを実現した。
+	Factory-built replaceable capsule prefabrication realized the Nakagin Capsule Tower.
+	1972
+	確定
+	CAPSULE_PREFAB
+	METABOLISM
+	可能にした
+	規格化されたカプセル型プレファブ構法が、新陳代謝（ユニット交換）を具現化するメタボリズム様式を可能にした。
+	Standardized capsule prefabrication made the replaceable-unit ideal of Metabolism buildable.
+	1970
+	確定
+	NAKAGIN_CAPSULE_TOWER
+	METABOLISM
+	帰属
+	中銀カプセルタワービルはメタボリズム建築を象徴する代表的作例である。
+	The Nakagin Capsule Tower is the flagship built work of Metabolist architecture.
+	1972
+	確定
+	SUSPENSION_CABLE
+	AKASHI_KAIKYO_BRIDGE
+	実現
+	平行線ケーブルを用いた吊りケーブル構造が、中央支間1991mの明石海峡大橋を実現した。
+	Parallel-wire suspension cable engineering realized the 1,991-metre main span of the Akashi Kaikyo Bridge.
+	1998
+	確定
+	HIGH_TECH_MATERIALS
+	AKASHI_KAIKYO_BRIDGE
+	実現
+	超高張力鋼線（1800 MPa級）などの現代構造材が、明石海峡大橋の超高張力・長大スパンを実現した。
+	Ultra-high-strength steel wire (1800 MPa class) realized the record-breaking span of the Akashi Kaikyo Bridge.
+	1998
+	確定
+	3. 見送り／保留とした候補（理由つき）
+* KATSURA_IMPERIAL_VILLA（桂離宮）→ MODERNISM_ARCH［見送り］: ブルーノ・タウトやヴァルター・グロピウスが桂離宮をモダニズムの先駆として高く評価した事実はあるが、歴史的な「系譜」や「帰属」ではなく思想的共鳴（影響を受けた気がする／類比に近い関係）であるため、DESIGN.md の原則に従い直接エッジは見送る。
+* WAYO_ARCH（和様）→ DAIBUTSUYO（大仏様）［見送り］: 大仏様は和様の継承・発展ではなく、重源が中国・宋の建築構法を直接輸入して確立した別系統の様式であるため、系譜 エッジは引かない。
+* WAYO_ARCH（和様）→ SHOIN_ZUKURI（書院造）［保留］: 書院造は寺院の和様よりも貴族住宅の寝殿造から武家住宅への展開が本流であるため、寝殿造ノード未収録の現段階では接続を保留する。
+* 法隆寺五重塔の設計者・宮大工の人物ノード化［見送り］: 確かな生年記録が残っていないため、W-396・第2ラウンドの「活動年を生年に代入しない」規律に従い見送り。
+4. エポック候補（時代の節目・再生用エピソード）
+* HORYUJI_GOJUNOTO（690）: 鉄筋もボルトも使わず、木と木を噛み合わせた斗組と一本の心柱が、千三百年の地震を受け流し続けた。日本列島の木造建築は、この法隆寺の塔から始まった。
+* HIROSHIMA_PEACE_MEMORIAL（1955）: 焼け野原となった広島に、丹下健三はコンクリートの柱で空中に持ち上げた平和の箱を置いた。ル・コルビュジエから前川國男を経て受け継がれた近代建築が、日本の戦後と出会った瞬間だった。
+* YOYOGI_GYMNASIUM（1964）: 2本の巨大なコンクリートの柱から張られた鋼のケーブルが、翼のような大屋根を空中に吊り上げた。1964年の東京で、日本の構造技術と空間造形が世界の最前線に並んだ。
+* NAKAGIN_CAPSULE_TOWER（1972）: 建物は永遠に固定された石碑ではなく、細胞を入れ替えるように更新できる——黒川紀章が銀座に建てた140個のカプセルは、高度経済成長期の日本が夢見た「生きている建築」の姿だった。

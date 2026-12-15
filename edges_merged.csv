@@ -207,3 +207,13 @@ KENZO_TANGE,YOYOGI_FIRST_GYM,制作,丹下が総合意匠、坪井善勝が構�
 KISHO_KUROKAWA,NAKAGIN_TOWER,制作,MoMAは1972年に完成した黒川のメタボリズム建築の代表作とする。,W-401,1972,確定,"MoMA identifies the tower, completed in 1972, as a defining work by Kurokawa."
 NAKAGIN_CAPSULE_SYSTEM,NAKAGIN_TOWER,実現,140個の工場製作カプセルを二つのコアへ取り付けて建物を実現した。,W-401,1972,確定,The tower was realized by attaching 140 prefabricated capsules to two cores.
 NAKAGIN_TOWER,METABOLISM_ARCH,帰属,MoMAがメタボリズム運動の代表的実現例として位置付ける。,W-401,1972,確定,MoMA identifies the tower as a defining realization of Metabolism.
+TOKYOU_JOINERY,HORYUJI_GOJUNOTO,実現,斗組と心柱・組物の木組構法が、法隆寺五重塔の深い軒と耐震性を実現した。,W-399,690,推定,Interlocking timber brackets and joinery realized the deep eaves and seismic resilience of Hōryū-ji's five-storied pagoda.
+TOKYOU_JOINERY,WAYO_ARCH,可能にした,木組と斗組の構法が、日本独自の穏やかな勾配と軒を持つ和様建築の成立を可能にした。,W-399,894,推定,Traditional timber joinery and bracket systems enabled the gentle roof pitches and deep eaves of Wayō architecture.
+CHOGEN,TODAIJI_NANDAIMON,制作,重源が大勧進として東大寺南大門の再建を指揮した（W-401 の南大門ノードへ接続。年は W-401 の1203年に合わせる）。,W-399,1203,確定,Chōgen directed the reconstruction of Tōdai-ji's Nandaimon gate (connected to the W-401 node; year follows W-401's 1203).
+KENZO_TANGE,ARATA_ISOZAKI,師弟,磯崎新は東京大学丹下健三研究室およびURTECで丹下健三に師事した。,W-399,1954,確定,Arata Isozaki studied and worked under Kenzo Tange in his University of Tokyo laboratory.
+KENZO_TANGE,KISHO_KUROKAWA,師弟,黒川紀章は東京大学大学院丹下健三研究室で丹下健三に師事した。,W-399,1957,確定,Kisho Kurokawa trained under Kenzo Tange in the graduate laboratory at the University of Tokyo.
+REINFORCED_CONCRETE,KUROBE_DAM,実現,大規模コンクリート打設とアーチ構造技術が、高さ186mの黒部ダムを実現した。,W-399,1963,確定,Mass reinforced concrete arch engineering realized the 186-metre Kurobe Dam.
+SUSPENSION_CABLE,YOYOGI_FIRST_GYM,実現,2本の主柱間に張られた主ケーブルと吊り屋根構造が、国立代々木競技場の無柱大空間を実現した。,W-399,1964,確定,Main suspension cables strung between twin masts realized the column-free roof of Yoyogi National Gymnasium.
+REINFORCED_CONCRETE,YOYOGI_FIRST_GYM,実現,巨大な鉄筋コンクリートの2本の主柱と基礎が、吊り屋根の強力な引張力を支え実現した。,W-399,1964,確定,Twin reinforced concrete masts and anchors resisted the roof's tension to realize Yoyogi National Gymnasium.
+SUSPENSION_CABLE,AKASHI_KAIKYO_BRIDGE,実現,平行線ケーブルを用いた吊りケーブル構造が、中央支間1991mの明石海峡大橋を実現した。,W-399,1998,確定,"Parallel-wire suspension cable engineering realized the 1,991-metre main span of the Akashi Kaikyo Bridge."
+HIGH_TECH_MATERIALS,AKASHI_KAIKYO_BRIDGE,実現,超高張力鋼線（1800 MPa級）などの現代構造材が、明石海峡大橋の超高張力・長大スパンを実現した。,W-399,1998,確定,Ultra-high-strength steel wire (1800 MPa class) realized the record-breaking span of the Akashi Kaikyo Bridge.
