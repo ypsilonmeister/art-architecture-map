@@ -173,3 +173,37 @@ PAINT_TUBE,IMPRESSIONISM,可能にした,絵具を屋外へ持ち出せるよう
 POINTILLISM,NEO_IMPRESSIONISM,可能にした,新印象派の中心技法。,W-400,1886,確定,The core technique of Neo-Impressionism.
 POINTILLISM,GRANDE_JATTE,実現,点描で描かれた。,W-400,1886,確定,Painted in pointillist dots.
 BAROQUE_PAINTING,ROCOCO_PAINTING,系譜,ロココは後期バロックの劇性がほどけて軽やかな装飾性へ移った様式とする通説（W-400 が統合側判断とした件。ロココ→新古典主義は反動のため引かない）。,W-400/統合,1720,推定,"Standard account: Rococo loosened late-Baroque drama into light ornament (integration decision left by W-400; no edge onward to Neoclassicism, which was a reaction)."
+HORYUJI_KONDO,ASUKA_TEMPLE_ARCH,帰属,法隆寺金堂は文化庁が飛鳥期に分類する初期木造仏堂である。,W-401,690,推定,The Agency for Cultural Affairs classifies the Golden Hall as an Asuka-period Buddhist building.
+CHOGEN,DAIBUTSUYO,確立,重源は1181年に復興大勧進となり宋の構法を東大寺復興に取り入れた。,W-401,1181,推定,"Appointed reconstruction leader in 1181, Chogen introduced Song building forms into Todai-ji's reconstruction."
+JODOJI_JODODO,DAIBUTSUYO,帰属,文化庁は浄土堂を大仏様の代表的遺構と位置付ける。,W-401,1192,推定,The heritage register identifies Jodo-do as a particularly clear surviving example of Daibutsuyo.
+DAIBUTSU_NUKI_BRACKETS,JODOJI_JODODO,実現,太い柱・横架材と挿肘木による露出架構が浄土堂の木造空間を構成する。,W-401,1192,推定,"Its exposed frame of substantial columns, horizontal members and inserted brackets forms the hall's space."
+DAIBUTSU_NUKI_BRACKETS,TODAIJI_NANDAIMON,実現,貫と柱に差す肘木を重ねた架構で大門の深い軒を支える。,W-401,1203,確定,Penetrating ties and inserted bracket arms form the gate's frame and support its deep eaves.
+DAIBUTSU_NUKI_BRACKETS,DAIBUTSUYO,可能にした,柱を貫で連結し挿肘木で軒を支える構法は大仏様の大規模な木造空間と構造表現を実現する基盤となった。,W-401,1192,推定,Penetrating ties and inserted brackets enabled the substantial timber spans and exposed structural expression of Daibutsuyo.
+TODAIJI_NANDAIMON,DAIBUTSUYO,帰属,東大寺公式解説は南大門を重源による大仏様再建の遺構とする。,W-401,1203,確定,Todai-ji identifies the gate as a surviving Daibutsuyo reconstruction under Chogen.
+SHOFUKUJI_JIZODO,ZENSHUYO,帰属,文化庁は正福寺地蔵堂を室町前期の禅宗仏殿の典型としている。,W-401,1407,確定,The heritage register identifies the Jizo Hall as a typical early Muromachi Zen Buddhist hall.
+GINKAKUJI_TOGUDO,SHOIN_ZUKURI,帰属,同仁斎の付書院と違棚は初期書院の座敷飾りを伝える（建物全体は持仏堂）。,W-401,1486,確定,"Dojinsai's built-in desk and shelves preserve early shoin room features, although the building also served as a private Buddhist hall."
+SEN_RIKYU,WABI_TEA_ARCH,確立,利休の時代に草庵風小間の造形が洗練され、土壁や自然材の表現が大成した。,W-401,1582,推定,Rikyu refined the spatial and natural-material idiom of the rustic small tea room.
+TAIAN,WABI_TEA_ARCH,帰属,待庵は二畳の小間と土壁などを備える草庵風茶室の現存例である。,W-401,1582,推定,Tai-an is a surviving rustic two-mat tea room with earthen walls and related features.
+WABI_TEA_ARCH,SUKIYA_ZUKURI,系譜,草庵風茶室の自然材や簡素な意匠が書院を含む住宅空間に取り入れられた。,W-401,1590,推定,Rustic tea-room materials and aesthetics were incorporated into larger residential settings.
+SHOIN_ZUKURI,SUKIYA_ZUKURI,系譜,茶室の手法を採用しながら書院の住宅構成を継承した数寄屋書院が成立した。,W-401,1600,推定,Sukiya residential architecture retained shoin spatial organization while adapting tea-room aesthetics.
+NIJO_NINOMARU,SHOIN_ZUKURI,帰属,二条城公式資料は二の丸御殿を書院造の代表的遺構としている。,W-401,1626,確定,Nijo Castle identifies Ninomaru Palace as a representative surviving example of shoin architecture.
+KATSURA_VILLA,SUKIYA_ZUKURI,帰属,桂離宮の書院群や茶屋には自然材を用いた数寄屋風意匠が展開する。,W-401,1662,推定,The villa's shoin buildings and tea pavilions incorporate sukiya design and natural materials.
+KATSURA_VILLA,SHOIN_ZUKURI,帰属,雁行する古・中書院と新御殿を中心に書院の住宅形式を伝える。,W-401,1662,推定,Its staggered main residential buildings preserve shoin forms.
+LE_CORBUSIER,KUNIO_MAYEKAWA,師弟,前川は1928年にパリのル・コルビュジエ事務所に入り近代建築を学んだ記録がある。,W-401,1928,確定,Mayekawa joined Le Corbusier's Paris office in 1928 and studied modern architecture there.
+KUNIO_MAYEKAWA,KENZO_TANGE,師弟,丹下は卒業後1938年に前川の事務所で修業したと本人の事務所史と受賞者略歴が記録する。,W-401,1938,確定,Tange's office biography and award biography record his apprenticeship in Mayekawa's practice after graduation.
+KENZO_TANGE,HIROSHIMA_PEACE_MUSEUM,制作,文化庁は1949年の入選案に基づく丹下の実施設計と1955年開館を記録している。,W-401,1955,確定,The heritage register records Tange's detailed design following the 1949 competition and opening in 1955.
+REINFORCED_CONCRETE,HIROSHIMA_PEACE_MUSEUM,実現,鉄筋コンクリートの独立柱が建物を持ち上げるピロティを実現した。,W-401,1955,確定,Reinforced-concrete columns raised the building on pilotis.
+HIROSHIMA_PEACE_MUSEUM,MODERNISM_ARCH,帰属,広島県の建築解説がモダニズムの戦後日本における代表例とする。,W-401,1955,確定,Hiroshima Prefecture identifies the building as a leading example of postwar modernism.
+KIYONORI_KIKUTAKE,SKY_HOUSE,制作,文化庁は菊竹が1958年に建てた自邸として登録している。,W-401,1958,確定,The heritage register identifies the house as Kikutake's own 1958 design.
+REINFORCED_CONCRETE,SKY_HOUSE,実現,四枚のコンクリート壁柱で正方形の生活空間を持ち上げた。,W-401,1958,確定,Four reinforced-concrete wall-like supports raise the square living space.
+LE_CORBUSIER,NMWA_MAIN,制作,国立西洋美術館公式資料は本館をル・コルビュジエ設計、1959年竣工とする。,W-401,1959,確定,The museum records Le Corbusier as architect and 1959 as completion.
+REINFORCED_CONCRETE,NMWA_MAIN,実現,鉄筋コンクリートの架構でピロティと吹抜けを含む展示空間を実現した。,W-401,1959,確定,Reinforced-concrete framing enabled the pilotis and central double-height gallery.
+NMWA_MAIN,MODERNISM_ARCH,帰属,ユネスコ登録資産『ル・コルビュジエの建築作品―近代建築運動への顕著な貢献―』の一つである。,W-401,1959,確定,The museum belongs to the World Heritage serial property celebrating Le Corbusier's contribution to the Modern Movement.
+KIYONORI_KIKUTAKE,METABOLISM_ARCH,確立,菊竹は1960年のメタボリズム結成に参加し、変化する建築・都市を提唱した中心人物である。,W-401,1960,確定,Kikutake participated in the founding of Metabolism in 1960 and proposed adaptable buildings and cities.
+KISHO_KUROKAWA,METABOLISM_ARCH,確立,黒川は1960年の建築運動を推進した中心メンバーの一人である。,W-401,1960,確定,Kurokawa was a central founding participant in the movement launched in 1960.
+SKY_HOUSE,METABOLISM_ARCH,帰属,文化庁はスカイハウスをメタボリズム思想の先駆的実現と評価するため、運動の成立年1960を関係年とする。,W-401,1960,推定,The heritage register identifies Sky House as a precursor embodying Metabolist ideas; 1960 is the movement's formation year.
+KUNIO_MAYEKAWA,TOKYO_BUNKA_KAIKAN,制作,東京文化会館公式資料は前川國男設計、1961年竣工を記録する。,W-401,1961,確定,The venue's official history records Mayekawa as architect and completion in 1961.
+KENZO_TANGE,YOYOGI_FIRST_GYM,制作,丹下が総合意匠、坪井善勝が構造、井上宇市が設備設計を担った共同設計である。,W-401,1964,確定,"Tange directed architectural design, with Tsuboi responsible for structure and Inoue for services."
+KISHO_KUROKAWA,NAKAGIN_TOWER,制作,MoMAは1972年に完成した黒川のメタボリズム建築の代表作とする。,W-401,1972,確定,"MoMA identifies the tower, completed in 1972, as a defining work by Kurokawa."
+NAKAGIN_CAPSULE_SYSTEM,NAKAGIN_TOWER,実現,140個の工場製作カプセルを二つのコアへ取り付けて建物を実現した。,W-401,1972,確定,The tower was realized by attaching 140 prefabricated capsules to two cores.
+NAKAGIN_TOWER,METABOLISM_ARCH,帰属,MoMAがメタボリズム運動の代表的実現例として位置付ける。,W-401,1972,確定,MoMA identifies the tower as a defining realization of Metabolism.

@@ -1,0 +1,120 @@
+﻿W-401｜様式と人の関連地図 第2ラウンド
+日本建築：木造寺院、座敷、戦後の更新可能な建築
+提案のみ／なぎ／2026-12-15。正本DESIGN.md blob 7cf91d7b2204e831fa4172ebff93547800788917、RECONCILIATION.md blob 1a5345c1824ebe27bab60f045ffc91b92199980a を読了。依頼時96/118から増えた現行141/174を照合。nodes blob 4971b3c2e11a5e634242aa4ca9f102bf94fd3bc7 / edges blob e4cd3d2350cac0bed054204aeaf69388c6161231。人物・作品・技法・様式を名称で明示し、8種の許可方向のみ採用。
+選定方針：西洋建築を起点とした単一の進歩史ではなく、寺院の木造架構、住宅・茶室の内部空間、戦後モダニズムとメタボリズムを独立した枝として描く。既存のLE_CORBUSIER／REINFORCED_CONCRETE／MODERNISM_ARCHへ記録のある関係で接続する。様式開始の代表年は推定とし、実際の完成・上棟・改修年を区別する。
+新規ノード TSV（8列）
+id        日本語名        name_en        分野        年        年確度        説明        desc_en
+ASUKA_TEMPLE_ARCH        飛鳥期仏教寺院建築（様式）        Asuka Buddhist temple architecture        建築        588        推定        飛鳥寺の造営開始を代表年とする初期仏教寺院の様式。朝鮮半島を経た大陸の伽藍・木造技術が日本で展開した。        Early Buddhist temple architecture in Japan, using the start of Asuka-dera as a representative date; continental forms and timber construction were adapted locally.
+HORYUJI_KONDO        法隆寺金堂（作品）        Horyu-ji Golden Hall        建築        690        推定        670年の火災後に再建された西院伽藍の仏堂。雲形組物など初期寺院建築の特徴を残す。        A Buddhist hall rebuilt after the fire of 670, preserving early temple features including cloud-shaped bracket sets.
+CHOGEN        重源（人物）        Chogen        建築        1121        確定        東大寺復興の大勧進として宋の建築技術を導入し、大仏様の展開を主導した僧。        A monk who led Todai-ji's reconstruction and introduced Song construction forms associated with Daibutsuyo.
+DAIBUTSUYO        大仏様（様式）        Daibutsuyo architecture        建築        1181        推定        東大寺復興を契機に導入された宋系の木造寺院建築。貫・挿肘木などによる力強い構造表現を特徴とする。        Song-derived timber temple architecture introduced during Todai-ji's reconstruction, characterized by penetrating ties and inserted brackets.
+DAIBUTSU_NUKI_BRACKETS        大仏様の貫・挿肘木構法（技法）        Daibutsuyo penetrating ties and inserted brackets        建築        1192        推定        柱を貫通する横材と柱に差し込む肘木によって架構を結び軒を支える構法。浄土堂を日本での実用代表例とする。        Penetrating horizontal ties and inserted brackets connect the timber frame and support eaves; Jodo-do is a representative Japanese application.
+JODOJI_JODODO        浄土寺浄土堂（作品）        Jodo-ji Jodo-do Hall        建築        1192        推定        兵庫県小野市の大仏様仏堂。建立年は文化庁の1192年表記を採るが、部材の年輪年代などから造営過程に幅がある。        A Daibutsuyo hall in Ono, Hyogo; 1192 follows the official heritage date, with uncertainty about construction phases.
+TODAIJI_NANDAIMON        東大寺南大門（作品）        Todai-ji Great South Gate        建築        1203        確定        1199年上棟、1203年に仁王像とともに竣工。大仏様の柱・貫・挿肘木を伝える。        Raised in 1199 and completed with its guardian statues in 1203; preserves the structural vocabulary of Daibutsuyo.
+ZENSHUYO        禅宗様（様式）        Zenshuyo architecture        建築        1253        推定        宋から伝来した禅宗寺院の建築様式。建長寺創建年を本格導入の代表年とする。        Song-derived Zen temple architecture; the founding of Kencho-ji is a representative date for its introduction.
+SHOFUKUJI_JIZODO        正福寺地蔵堂（作品）        Shofuku-ji Jizo Hall        建築        1407        確定        年代の明らかな室町前期禅宗仏殿。詰組・花頭窓など禅宗様の構成を示す。        An early Muromachi Zen hall with a securely dated construction, illustrating Zenshuyo forms.
+SHOIN_ZUKURI        書院造（様式）        Shoin-zukuri        建築        1450        推定        室町期に形成され桃山期に大成した住宅・接客空間の様式。付書院、違棚、床などの座敷飾りを特徴とする。        Residential and reception-room architecture developing in the Muromachi period and maturing in the Momoyama period, with alcoves, shelves and built-in desks.
+GINKAKUJI_TOGUDO        慈照寺東求堂（作品）        Togu-do, Jisho-ji        建築        1486        確定        足利義政の持仏堂。四畳半の同仁斎に付書院・違棚を備え、初期書院の遺構を残す。        Ashikaga Yoshimasa's private Buddhist hall, preserving early shoin features in its Dojinsai room.
+SEN_RIKYU        千利休（人物）        Sen no Rikyu        建築        1522        確定        わび茶を大成し、小間の茶室の空間・素材表現を洗練した茶人。        A tea master who refined wabi tea and the spatial and material expression of small tea rooms.
+WABI_TEA_ARCH        草庵風茶室（様式）        Wabi-style rustic tea-room architecture        建築        1580        推定        16世紀後半に洗練された小間茶室の様式。土壁、丸太、低い入口などで簡素な空間を構成する。        A small rustic tea-room idiom refined in the late sixteenth century, using earthen walls, round timber and small entrances.
+TAIAN        妙喜庵待庵（作品）        Tai-an tea room        建築        1582        推定        利休好みと伝わる二畳の茶室。桃山期の小間茶室の貴重な遺構。        A two-mat tea room traditionally associated with Rikyu, an important surviving Momoyama-period small tea room.
+SUKIYA_ZUKURI        数寄屋造（様式）        Sukiya-zukuri        建築        1590        推定        桃山末から江戸初期に草庵茶室の素材や意匠を住宅・書院へ取り入れた様式。        A residential architectural idiom incorporating rustic tea-room materials and aesthetics into shoin settings from the late Momoyama to early Edo period.
+NIJO_NINOMARU        二条城二の丸御殿（作品）        Ninomaru Palace, Nijo Castle        建築        1626        確定        1602〜03年の造営を経て1626年に大改修された御殿。格式的な書院造を伝える。        A palace initially built in 1602–03 and extensively remodeled in 1626, preserving formal shoin architecture.
+KATSURA_VILLA        桂離宮（作品）        Katsura Imperial Villa        建築        1662        推定        1615年頃から1662年頃にかけて書院群と庭園が整った別業。書院の構成と数寄屋風の意匠が共存する。        A villa developed from about 1615 to 1662, integrating shoin buildings, sukiya details and gardens.
+KUNIO_MAYEKAWA        前川國男（人物）        Kunio Mayekawa        建築        1905        確定        1928年にル・コルビュジエのパリ事務所に入り、近代建築を学んだ。戦後の日本の公共建築を主導した。        A Japanese modern architect who trained in Le Corbusier's Paris office from 1928 and led postwar public architecture.
+KENZO_TANGE        丹下健三（人物）        Kenzo Tange        建築        1913        確定        前川國男の事務所で修業し、広島の復興建築や代々木競技場を手掛けた。        A Japanese architect trained in Mayekawa's office, known for Hiroshima's reconstruction architecture and the Yoyogi gymnasia.
+KIYONORI_KIKUTAKE        菊竹清訓（人物）        Kiyonori Kikutake        建築        1928        確定        変化する生活と都市に応じて建築を更新する思想を提案したメタボリズムの中心人物。        A founding participant in Metabolism who proposed architecture capable of changing with life and urban needs.
+KISHO_KUROKAWA        黒川紀章（人物）        Kisho Kurokawa        建築        1934        確定        メタボリズムの中心人物の一人。交換可能なカプセルによる建築を構想し中銀カプセルタワーを設計した。        A central Metabolist architect who designed the Nakagin Capsule Tower using an idea of replaceable units.
+HIROSHIMA_PEACE_MUSEUM        広島平和記念資料館本館（作品）        Hiroshima Peace Memorial Museum main building        建築        1955        確定        丹下健三らの入選案をもとに丹下が実施設計。鉄筋コンクリートのピロティと縦ルーバーを備える。        Designed by Tange following the winning team proposal; a reinforced-concrete building with pilotis and vertical louvers.
+SKY_HOUSE        スカイハウス（作品）        Sky House        建築        1958        確定        菊竹清訓の自邸。四枚の壁柱で持ち上げた基本空間と、生活変化に応じて更新する設備を構想したメタボリズムの先駆例。        Kikutake's own house, raised on four wall-like supports, anticipating Metabolism through its adaptable domestic systems.
+NMWA_MAIN        国立西洋美術館本館（作品）        National Museum of Western Art main building        建築        1959        確定        ル・コルビュジエ設計、前川・坂倉・吉阪の設計補助と現場監理で竣工した無限成長美術館構想の実例。        Le Corbusier's realized museum of unlimited growth, completed with assistance and supervision by Mayekawa, Sakakura and Yoshizaka.
+METABOLISM_ARCH        メタボリズム（様式）        Metabolist architecture        建築        1960        確定        世界デザイン会議を機に発表された建築運動。建物や都市を時間とともに更新される体系として構想する。        An architectural movement announced around the 1960 World Design Conference, conceiving buildings and cities as systems that change over time.
+TOKYO_BUNKA_KAIKAN        東京文化会館（作品）        Tokyo Bunka Kaikan        建築        1961        確定        前川國男設計の音楽ホール。戦後日本の公共建築を代表する。        A concert hall designed by Mayekawa, representative of postwar Japanese public architecture.
+YOYOGI_FIRST_GYM        国立代々木競技場第一体育館（作品）        Yoyogi National Gymnasium No. 1        建築        1964        確定        丹下健三の総合設計、坪井善勝の構造設計、井上宇市の設備設計。吊り屋根で大空間を実現した。        Designed by Tange with structural engineer Yoshikatsu Tsuboi and services engineer Uichi Inoue, using a suspended roof over a large interior.
+NAKAGIN_CAPSULE_SYSTEM        中銀の工場製作カプセル構法（技法）        Nakagin prefabricated capsule system        建築        1972        確定        工場製作の居住ユニット140個を二つのコアへ取り付ける構法。交換を想定したが建物存続中に交換は実現しなかった。        A system of 140 off-site fabricated dwelling capsules attached to two cores; planned replacement did not occur during the building's life.
+NAKAGIN_TOWER        中銀カプセルタワービル（作品）        Nakagin Capsule Tower        建築        1972        確定        黒川紀章設計。工場製作のカプセルでメタボリズムを具現化したが、2022年に解体された。        Designed by Kurokawa, a realized Metabolist building of prefabricated capsules, demolished in 2022.
+新規エッジ TSV（7列）
+始点        終点        種別        根拠        basis_en        関係年        年確度
+HORYUJI_KONDO        ASUKA_TEMPLE_ARCH        帰属        法隆寺金堂は文化庁が飛鳥期に分類する初期木造仏堂である。        The Agency for Cultural Affairs classifies the Golden Hall as an Asuka-period Buddhist building.        690        推定
+CHOGEN        DAIBUTSUYO        確立        重源は1181年に復興大勧進となり宋の構法を東大寺復興に取り入れた。        Appointed reconstruction leader in 1181, Chogen introduced Song building forms into Todai-ji's reconstruction.        1181        推定
+JODOJI_JODODO        DAIBUTSUYO        帰属        文化庁は浄土堂を大仏様の代表的遺構と位置付ける。        The heritage register identifies Jodo-do as a particularly clear surviving example of Daibutsuyo.        1192        推定
+DAIBUTSU_NUKI_BRACKETS        JODOJI_JODODO        実現        太い柱・横架材と挿肘木による露出架構が浄土堂の木造空間を構成する。        Its exposed frame of substantial columns, horizontal members and inserted brackets forms the hall's space.        1192        推定
+DAIBUTSU_NUKI_BRACKETS        TODAIJI_NANDAIMON        実現        貫と柱に差す肘木を重ねた架構で大門の深い軒を支える。        Penetrating ties and inserted bracket arms form the gate's frame and support its deep eaves.        1203        確定
+DAIBUTSU_NUKI_BRACKETS        DAIBUTSUYO        可能にした        柱を貫で連結し挿肘木で軒を支える構法は大仏様の大規模な木造空間と構造表現を実現する基盤となった。        Penetrating ties and inserted brackets enabled the substantial timber spans and exposed structural expression of Daibutsuyo.        1192        推定
+TODAIJI_NANDAIMON        DAIBUTSUYO        帰属        東大寺公式解説は南大門を重源による大仏様再建の遺構とする。        Todai-ji identifies the gate as a surviving Daibutsuyo reconstruction under Chogen.        1203        確定
+SHOFUKUJI_JIZODO        ZENSHUYO        帰属        文化庁は正福寺地蔵堂を室町前期の禅宗仏殿の典型としている。        The heritage register identifies the Jizo Hall as a typical early Muromachi Zen Buddhist hall.        1407        確定
+GINKAKUJI_TOGUDO        SHOIN_ZUKURI        帰属        同仁斎の付書院と違棚は初期書院の座敷飾りを伝える（建物全体は持仏堂）。        Dojinsai's built-in desk and shelves preserve early shoin room features, although the building also served as a private Buddhist hall.        1486        確定
+SEN_RIKYU        WABI_TEA_ARCH        確立        利休の時代に草庵風小間の造形が洗練され、土壁や自然材の表現が大成した。        Rikyu refined the spatial and natural-material idiom of the rustic small tea room.        1582        推定
+TAIAN        WABI_TEA_ARCH        帰属        待庵は二畳の小間と土壁などを備える草庵風茶室の現存例である。        Tai-an is a surviving rustic two-mat tea room with earthen walls and related features.        1582        推定
+WABI_TEA_ARCH        SUKIYA_ZUKURI        系譜        草庵風茶室の自然材や簡素な意匠が書院を含む住宅空間に取り入れられた。        Rustic tea-room materials and aesthetics were incorporated into larger residential settings.        1590        推定
+SHOIN_ZUKURI        SUKIYA_ZUKURI        系譜        茶室の手法を採用しながら書院の住宅構成を継承した数寄屋書院が成立した。        Sukiya residential architecture retained shoin spatial organization while adapting tea-room aesthetics.        1600        推定
+NIJO_NINOMARU        SHOIN_ZUKURI        帰属        二条城公式資料は二の丸御殿を書院造の代表的遺構としている。        Nijo Castle identifies Ninomaru Palace as a representative surviving example of shoin architecture.        1626        確定
+KATSURA_VILLA        SUKIYA_ZUKURI        帰属        桂離宮の書院群や茶屋には自然材を用いた数寄屋風意匠が展開する。        The villa's shoin buildings and tea pavilions incorporate sukiya design and natural materials.        1662        推定
+KATSURA_VILLA        SHOIN_ZUKURI        帰属        雁行する古・中書院と新御殿を中心に書院の住宅形式を伝える。        Its staggered main residential buildings preserve shoin forms.        1662        推定
+LE_CORBUSIER        KUNIO_MAYEKAWA        師弟        前川は1928年にパリのル・コルビュジエ事務所に入り近代建築を学んだ記録がある。        Mayekawa joined Le Corbusier's Paris office in 1928 and studied modern architecture there.        1928        確定
+KUNIO_MAYEKAWA        KENZO_TANGE        師弟        丹下は卒業後1938年に前川の事務所で修業したと本人の事務所史と受賞者略歴が記録する。        Tange's office biography and award biography record his apprenticeship in Mayekawa's practice after graduation.        1938        確定
+KENZO_TANGE        HIROSHIMA_PEACE_MUSEUM        制作        文化庁は1949年の入選案に基づく丹下の実施設計と1955年開館を記録している。        The heritage register records Tange's detailed design following the 1949 competition and opening in 1955.        1955        確定
+REINFORCED_CONCRETE        HIROSHIMA_PEACE_MUSEUM        実現        鉄筋コンクリートの独立柱が建物を持ち上げるピロティを実現した。        Reinforced-concrete columns raised the building on pilotis.        1955        確定
+HIROSHIMA_PEACE_MUSEUM        MODERNISM_ARCH        帰属        広島県の建築解説がモダニズムの戦後日本における代表例とする。        Hiroshima Prefecture identifies the building as a leading example of postwar modernism.        1955        確定
+KIYONORI_KIKUTAKE        SKY_HOUSE        制作        文化庁は菊竹が1958年に建てた自邸として登録している。        The heritage register identifies the house as Kikutake's own 1958 design.        1958        確定
+REINFORCED_CONCRETE        SKY_HOUSE        実現        四枚のコンクリート壁柱で正方形の生活空間を持ち上げた。        Four reinforced-concrete wall-like supports raise the square living space.        1958        確定
+LE_CORBUSIER        NMWA_MAIN        制作        国立西洋美術館公式資料は本館をル・コルビュジエ設計、1959年竣工とする。        The museum records Le Corbusier as architect and 1959 as completion.        1959        確定
+REINFORCED_CONCRETE        NMWA_MAIN        実現        鉄筋コンクリートの架構でピロティと吹抜けを含む展示空間を実現した。        Reinforced-concrete framing enabled the pilotis and central double-height gallery.        1959        確定
+NMWA_MAIN        MODERNISM_ARCH        帰属        ユネスコ登録資産『ル・コルビュジエの建築作品―近代建築運動への顕著な貢献―』の一つである。        The museum belongs to the World Heritage serial property celebrating Le Corbusier's contribution to the Modern Movement.        1959        確定
+KIYONORI_KIKUTAKE        METABOLISM_ARCH        確立        菊竹は1960年のメタボリズム結成に参加し、変化する建築・都市を提唱した中心人物である。        Kikutake participated in the founding of Metabolism in 1960 and proposed adaptable buildings and cities.        1960        確定
+KISHO_KUROKAWA        METABOLISM_ARCH        確立        黒川は1960年の建築運動を推進した中心メンバーの一人である。        Kurokawa was a central founding participant in the movement launched in 1960.        1960        確定
+SKY_HOUSE        METABOLISM_ARCH        帰属        文化庁はスカイハウスをメタボリズム思想の先駆的実現と評価するため、運動の成立年1960を関係年とする。        The heritage register identifies Sky House as a precursor embodying Metabolist ideas; 1960 is the movement's formation year.        1960        推定
+KUNIO_MAYEKAWA        TOKYO_BUNKA_KAIKAN        制作        東京文化会館公式資料は前川國男設計、1961年竣工を記録する。        The venue's official history records Mayekawa as architect and completion in 1961.        1961        確定
+KENZO_TANGE        YOYOGI_FIRST_GYM        制作        丹下が総合意匠、坪井善勝が構造、井上宇市が設備設計を担った共同設計である。        Tange directed architectural design, with Tsuboi responsible for structure and Inoue for services.        1964        確定
+KISHO_KUROKAWA        NAKAGIN_TOWER        制作        MoMAは1972年に完成した黒川のメタボリズム建築の代表作とする。        MoMA identifies the tower, completed in 1972, as a defining work by Kurokawa.        1972        確定
+NAKAGIN_CAPSULE_SYSTEM        NAKAGIN_TOWER        実現        140個の工場製作カプセルを二つのコアへ取り付けて建物を実現した。        The tower was realized by attaching 140 prefabricated capsules to two cores.        1972        確定
+NAKAGIN_TOWER        METABOLISM_ARCH        帰属        MoMAがメタボリズム運動の代表的実現例として位置付ける。        MoMA identifies the tower as a defining realization of Metabolism.        1972        確定
+エポック候補（日本語・英語）
+690頃 HORYUJI_KONDO：670年の焼失後に再建された木の仏堂が、長い時間を越えて残った。大陸から伝わった仏教建築が日本の土地で形を変えていく。 / A timber hall rebuilt after the fire of 670 survives across centuries, bearing witness to the adaptation of continental Buddhist architecture in Japan.
+1203 TODAIJI_NANDAIMON：太い柱を貫と挿肘木で結び、深い軒を架ける。復興を率いた重源は、新たな建築技術を取り入れて失われた寺院を再建した。 / Chogen's reconstruction brought new structural forms to Japan: penetrating ties and bracket arms connect massive columns and carry deep eaves.
+1486 GINKAKUJI_TOGUDO：大寺院とは異なる四畳半の空間に、書き物をする場所と棚が設けられた。座敷の構成が後の住宅建築の語彙となる。 / A small room with a built-in desk and shelves helped establish a vocabulary for later residential interiors.
+1582頃 TAIAN：わずか二畳の空間に、自然材と土壁による造形が凝縮された。小さな茶室の意匠はやがて住宅にも取り入れられる。 / Within two mats, natural timber and earthen walls create a concentrated spatial expression that would enter larger residential architecture.
+1662頃 KATSURA_VILLA：書院、茶屋、庭園が長い造営の過程で結びついた。格式と簡素さは、同じ建築群の中で共存する。 / Decades of building linked shoin residences, tea pavilions and gardens, allowing formality and simplicity to coexist.
+1955 HIROSHIMA_PEACE_MUSEUM：柱によって持ち上げられた建物の下に、公園へ通じる空間が生まれた。戦後の復興は、近代建築を記憶と平和の場に変えた。 / A raised building opens a passage into the park; modern architecture becomes a place of remembrance and peace.
+1972 NAKAGIN_TOWER：工場で造った居住単位をコアへ取り付け、交換して生き続ける建築が構想された。しかし交換されないまま半世紀後に解体され、更新可能性と実際の運用の違いが残された。 / Factory-made dwelling units were attached to cores in a vision of renewal. They were never replaced during the building's life, revealing a gap between designed adaptability and actual maintenance.
+見送り・保留
+1. 飛鳥→大仏様→禅宗様を直系にしない。大仏様・禅宗様は宋由来の異なる導入経路を持ち、様式の並存と混合を単純な継承へ還元できない。中国・朝鮮側の作品や技法を別ラウンドで確認してから橋を架ける。
+2. 重源は導入・復興を主導した人物であり個々の部材の発明者とは限らない。CHOGEN→DAIBUTSU_NUKI_BRACKETS［発明］、CHOGEN→個別作品［制作］は発注・統括と設計者の区別により保留。大仏様の技法代表年1192は世界初の発明年ではない。浄土堂は文化庁1192年を用いたが部材年輪年代1195/1196などの情報があるため推定。南大門は1199年上棟と1203年竣工を区別。
+3. 利休による待庵の設計は伝承・帰属の問題が残るため制作辺を置かない。利休の様式確立は小間茶室の歴史的な役割として採る。数寄屋を書院と茶室の双方からの継承として表すが、様式開始年は固定的でない。桂離宮1662はほぼ現状の姿が整った代表値で、各棟完成年ではない。
+4. 丹下→黒川などは教員・研究室での関係を詳細に確認するまで師弟辺にしない。前川・坂倉・吉阪は国立西洋美術館の設計補助・現場監理を担当し、原設計者と同列の制作辺は今回追加しない。代々木競技場の吊り屋根は技法の一般的起源と日本での実用年が別なので、専用技法ノード化を保留し作品説明に坪井善勝と井上宇市の役割を明記。
+5. スカイハウスは運動発表前の1958年の作品なので、帰属辺は1960年に思想的先駆として位置付ける。MODERNISM_ARCH→METABOLISM_ARCHは近代建築への批判的展開・反動を含み、様式同士の単純継承としては保留。桂離宮→モダニズムの直接線も作品→様式の帰属ではなく受容史なので引かない。カプセルは1972年の特定実装に限定し、一般のプレファブ技法を発明したとはしない。
+6. 日本の建築史全体を網羅したものではない。寝殿造、城郭、民家、神社建築、明治期の擬洋風・煉瓦造などは次ラウンド候補。人物を含む記録の表現は既存CSVと同様の文字列とし、個人への通知を伴うタグ付けは行わない。
+出典・照合範囲
+[S1] UNESCO 法隆寺地域の仏教建造物（初期寺院・木造） https://whc.unesco.org/en/list/660/
+[S2] 文化庁 法隆寺金堂 https://kunishitei.bunka.go.jp/heritage/detail/102/2681
+[S3] 奈良国立博物館 法隆寺展（飛鳥寺・670年後再建） https://www.narahaku.go.jp/exhibition/special/200404_horyuji/
+[S4] 文化庁 浄土寺浄土堂（重源・1192年・大仏様） https://kunishitei.bunka.go.jp/heritage/detail/102/2384
+[S5] 兵庫県立歴史博物館 浄土堂部材の年輪年代 https://rekihaku.pref.hyogo.lg.jp/digital_museum/maya/world/ex0009/
+[S6] 東大寺 南大門（1199年上棟・1203年竣工） https://www.todaiji.or.jp/information/nandaimon/
+[S7] 文化庁 南大門の架構 https://kunishitei.bunka.go.jp/heritage/detail/102/2435
+[S8] 山川出版社 禅宗様建築 https://www.historist.jp/word_j_se/entry/033794/
+[S9] 文化庁 正福寺地蔵堂 https://kunishitei.bunka.go.jp/bsys/maindetails/102/572
+[S10] 書院造（辞典） https://kotobank.jp/word/%E6%9B%B8%E9%99%A2%E9%80%A0-78777
+[S11] 京都市公式 東求堂 https://ja.kyoto.travel/tourism/single02.php?category_id=9&tourism_id=126
+[S12] 茶室（辞典、利休・待庵） https://kotobank.jp/word/%E8%8C%B6%E5%AE%A4-96699
+[S13] 数寄屋造（辞典） https://kotobank.jp/word/%E6%95%B0%E5%AF%84%E5%B1%8B%E9%80%A0-83558
+[S14] 二条城公式 二の丸御殿 https://nijo-jocastle.city.kyoto.lg.jp/introduction/highlights/ninomaru/
+[S15] 宮内庁 桂離宮 https://kyoto-gosho.kunaicho.go.jp/katsura-rikyu
+[S16] 東京文化財研究所 前川國男（生年・修業歴） https://www.tobunken.go.jp/materials/bukko/9892.html
+[S17] 丹下事務所公式 略歴 https://www.tangeweb.com/about/kenzo/
+[S18] 高松宮殿下記念世界文化賞 丹下健三（前川の下で修業） https://www.praemiumimperiale.org/en/laureate/tange/
+[S19] 文化庁 広島平和記念資料館 https://kunishitei.bunka.go.jp/bsys/maindetails/102/00004081
+[S20] 広島県 モダニズムとしての資料館 https://www.pref.hiroshima.lg.jp/soshiki_file/tatemonogatari/page001.html
+[S21] 文化庁 菊竹清訓資料 https://www.bunka.go.jp/nama/collection/kikutake/index.html
+[S22] 文化庁 スカイハウス https://kunishitei.bunka.go.jp/bsys/maindetails/102/00005642
+[S23] 東京文化財研究所 建築分野物故者（菊竹） https://www.tobunken.go.jp/materials/bukko/genre/%E5%BB%BA%E7%AF%89
+[S24] 国立西洋美術館 本館 https://www.nmwa.go.jp/jp/about/building.html
+[S25] 文化庁 国立西洋美術館本館 https://kunishitei.bunka.go.jp/heritage/detail/102/00004258
+[S26] 東京文化会館 建築 https://www.t-bunka.jp/gallery/index.html
+[S27] 日本スポーツ振興センター 代々木競技場 https://www.jpnsport.go.jp/yoyogi/cultural_properties/index.html
+[S28] JOC 共同設計者 https://joc.or.jp/past_games/tokyo1964/memorialplace/4.html
+[S29] 森美術館 メタボリズム展 https://www.mori.art.museum/contents/metabolism/about/index.html
+[S30] MoMA The Many Lives of the Nakagin Capsule Tower https://www.moma.org/calendar/exhibitions/5830
+[S31] MoMA 黒川紀章（1934年生、1972年完成、2022年解体） https://press.moma.org/exhibition/nakagin-capsule-tower/
+照合範囲：公開機関・辞典の検索結果で主要年代・帰属・師弟・構法を照合した。すべての原典全文を読んだわけではない。特に初期様式の開始年・浄土堂年代・利休帰属・桂離宮造営段階は推定として留保。年確度は代表年・実証関係の確度を表し、ノードの歴史的存在そのものとは区別する。
+検査結果：新規29ノード・34辺、7エポック。ID重複、端点存在、有向ペア重複、8種の始終点タイプ、列数、年確度、3分野を検査合格。GitHubは提案のため未変更。
