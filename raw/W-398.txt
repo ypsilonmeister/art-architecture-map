@@ -1,0 +1,564 @@
+﻿W-398｜様式と人の関連地図・第1ラウンド3『材料と構造』提案
+* 作成者: みお（Gemini）
+* 作成日時: 2026-12-15 17:02 JST
+* 対象リポジトリ: ypsilonmeister/art-architecture-map（DESIGN.md v0.1 準拠、既存シード3ノード・1エッジと重複なし）
+* 既存シード確認済み: GREAT_PYRAMID（-2560）／ROMAN_CONCRETE（-150）／PANTHEON（125）、エッジ ROMAN_CONCRETE → PANTHEON [実現]（125）
+* 位置づけ: 第1ラウンド3『材料と構造』の追加提案（取り込み判断はゆうや・つむぎに委ねる）
+* 設計の芯:
+   * ローマン・コンクリート（-150）はパンテオン（125）で途切れ、1756年（水硬性石灰）までの約1600年間の喪失期間には後継の線を引かず、断絶として表現する。
+   * 本命エッジは「技法→作品（実現）」と「技法→様式（可能にした）」。
+   * DESIGN.md の8種エッジ（師弟／制作／発明／確立／帰属／系譜／実現／可能にした）の型制約を厳守し、人物間は記録ある師弟のみ、型に収まらない「技法→技法」の発展線は無理に引かず見送り／保留に分離する。
+1. 新規ノード候補（30件：技法9・人物10・作品8・様式3）
+1-A. 技法ノード（9件、年＝発明・実用化）
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	HYDRAULIC_LIME
+	水硬性石灰（技法）
+	Hydraulic lime
+	土木
+	1756
+	確定
+	粘土を含む石灰岩を焼成し、水中でも硬化するモルタルを生み出した土木技法。ローマン・コンクリートの喪失から約1600年後にジョン・スミートンが再発見した。
+	Civil engineering material produced by calcining clay-bearing limestone so mortar sets underwater, rediscovered by John Smeaton in 1756.
+	STRUCTURAL_IRON
+	構造用鉄・鉄骨トラス（技法）
+	Structural iron and truss
+	土木
+	1779
+	確定
+	鋳鉄および錬鉄を圧縮・引張の構造部材として用いる建築・土木技法。1779年のアイアンブリッジで初めて主要構造材として実用化され、大空間と長大スパンを拓いた。
+	Structural use of cast and wrought iron in trusses and frames, first realized at large scale in the 1779 Iron Bridge.
+	PORTLAND_CEMENT
+	ポートランドセメント（技法）
+	Portland cement
+	土木
+	1824
+	確定
+	石灰石と粘土を高温焼成・粉砕して均質な高強度水硬性セメントを量産する技法。1824年にジョゼフ・アスプディンが特許を取得し、現代コンクリートの基盤となった。
+	Standardized hydraulic cement patented by Joseph Aspdin in 1824, forming the essential binder of modern concrete.
+	IRON_GLASS_CONSTRUCTION
+	鉄とガラスのプレファブ構法（技法）
+	Iron and glass prefabrication
+	建築
+	1851
+	確定
+	規格化された鋳鉄柱梁と工場生産の大型板ガラスを現場で組み立てる建築技法。1851年の水晶宮で確立され、軽快で採光豊かな大空間を実現した。
+	Modular prefabrication combining cast-iron frames with mass-produced plate glass, pioneered in the 1851 Crystal Palace.
+	REINFORCED_CONCRETE
+	鉄筋コンクリート（技法）
+	Reinforced concrete
+	建築
+	1867
+	確定
+	圧縮に強いコンクリートと引張に強い鉄筋を一体化した複合構造技法。1867年にジョゼフ・モニエが特許を取得し、自由な平面と大スパン建築を可能にした。
+	Composite building technique pairing concrete's compressive strength with steel's tensile strength, patented by Joseph Monier in 1867.
+	STRUCTURAL_STEEL_FRAME
+	鉄骨ラーメン構造（技法）
+	Structural steel frame
+	建築
+	1885
+	確定
+	柱と梁を剛接合した鋼製骨格で全荷重を支え、外壁を構造負担から解放する建築技法。ベッセマー法による鋼の量産を背景に1885年に高層建築で実用化された。
+	Load-bearing rigid steel skeleton freeing exterior walls from structural duty, enabling modern skyscrapers from 1885.
+	CURTAIN_WALL
+	ガラス・カーテンウォール（技法）
+	Glass curtain wall
+	建築
+	1918
+	確定
+	建物の荷重を支えないガラスと金属枠の外皮を構造骨格から吊り下げる外装技法。1918年のハリディー・ビルで初期実用化され、高層建築の外観を一変させた。
+	Non-load-bearing glass-and-metal facade hung from a structural frame, first realized in 1918 and standardized in modern skyscrapers.
+	PRESTRESSED_CONCRETE
+	プレストレスト・コンクリート（技法）
+	Prestressed concrete
+	土木
+	1928
+	確定
+	高張力鋼材でコンクリートにあらかじめ圧縮応力を与え、ひび割れを防いで長大スパンを実現する構造技法。1928年にウジェーヌ・フレシネが特許を取得した。
+	Structural concrete pre-compressed with tensioned steel tendons to overcome tensile weakness, patented by Eugène Freyssinet in 1928.
+	
+
+※現代の材料枠として、高張力鋼・PTFE膜構造・炭素繊維強化プラスチック（CFRP）をまとめた現代構造材ノードを1件追加提案する（次項に含めると計27件、あるいは下記の通り現代枠として計26件＋1件＝27件で整理）。以下、現代構造材 HIGH_TECH_MATERIALS も含めて一覧化する。
+
+
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	HIGH_TECH_MATERIALS
+	現代構造材・鋳鋼と複合材（技法）
+	Modern high-performance structural materials
+	建築
+	1970
+	推定
+	鋳鋼製特殊部材・超高張力鋼・膜材・炭素繊維強化プラスチックなど、軽量かつ超高強度で自由曲面や外骨格構造を可能にする現代の建築・土木材料群。
+	High-strength cast steel, tensioned membranes, and composites enabling exposed exoskeletons and long-span contemporary structures.
+	1-B. 人物ノード（10件、年＝生年）
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	JOHN_SMEATON
+	ジョン・スミートン（人物）
+	John Smeaton
+	土木
+	1724
+	確定
+	「土木工学の父」と呼ばれる英国の技術者。エディストーン灯台の建設で水硬性石灰を再発見し、近代土木工学の礎を築いた。
+	English civil engineer hailed as the father of civil engineering, who rediscovered hydraulic lime for the third Eddystone Lighthouse.
+	JOSEPH_ASPDIN
+	ジョゼフ・アスプディン（人物）
+	Joseph Aspdin
+	土木
+	1778
+	確定
+	英国の煉瓦職人・発明家。1824年にポートランドセメントの特許を取得し、近代コンクリート産業の出発点を作った。
+	English bricklayer and inventor who patented Portland cement in 1824.
+	JOSEPH_PAXTON
+	ジョゼフ・パクストン（人物）
+	Joseph Paxton
+	建築
+	1803
+	確定
+	英国の造園家・建築家。温室設計の知見を応用し、鉄とガラスのプレファブ建築である水晶宮を設計した。
+	English gardener and architect who applied glasshouse design to create the prefabricated Crystal Palace.
+	JOSEPH_MONIER
+	ジョゼフ・モニエ（人物）
+	Joseph Monier
+	土木
+	1823
+	確定
+	フランスの園芸家・発明家。鉄線で補強したコンクリート鉢の特許（1867）から出発し、鉄筋コンクリートの主要発明者となった。
+	French gardener and inventor whose 1867 wire-reinforced concrete patent launched reinforced concrete construction.
+	GUSTAVE_EIFFEL
+	ギュスターヴ・エッフェル（人物）
+	Gustave Eiffel
+	土木
+	1832
+	確定
+	フランスの土木技術者。風圧計算と錬鉄トラス構造を極め、ガラビ橋やエッフェル塔によって鉄骨土木の可能性を証明した。
+	French civil engineer who mastered aerodynamic wrought-iron lattice structures, culminating in the Eiffel Tower.
+	WILLIAM_LE_BARON_JENNEY
+	ウィリアム・ル・バロン・ジェニー（人物）
+	William Le Baron Jenney
+	建築
+	1832
+	確定
+	「摩天楼の父」と呼ばれる米国の建築家・技術者。1885年のホーム・インシュアランス・ビルで世界初の鉄骨構造高層建築を実現した。
+	American architect and engineer who built the first metal-framed skyscraper, the Home Insurance Building, in 1885.
+	AUGUSTE_PERRET
+	オーギュスト・ペレ（人物）
+	Auguste Perret
+	建築
+	1874
+	確定
+	フランスの建築家。鉄筋コンクリートを単なる土木材料から建築表現へと高め、事務所で若きル・コルビュジエを指導した。
+	French architect who pioneered reinforced concrete as an architectural medium and mentored Le Corbusier.
+	EUGENE_FREYSSINET
+	ウジェーヌ・フレシネ（人物）
+	Eugène Freyssinet
+	土木
+	1879
+	確定
+	フランスの構造・土木技術者。1928年にプレストレスト・コンクリートを発明し、長大橋梁や薄肉シェル構造の時代を切り拓いた。
+	French structural engineer who invented prestressed concrete in 1928, transforming long-span bridges and shells.
+	MIES_VAN_DER_ROHE
+	ミース・ファン・デル・ローエ（人物）
+	Ludwig Mies van der Rohe
+	建築
+	1886
+	確定
+	ドイツ出身の近代建築の巨匠。「Less is more」を掲げ、鋼構造とガラス・カーテンウォールによる高層建築様式を完成させた。
+	German-American modernist architect who perfected steel-and-glass curtain wall skyscrapers under the ethos "less is more."
+	LE_CORBUSIER
+	ル・コルビュジエ（人物）
+	Le Corbusier
+	建築
+	1887
+	確定
+	スイス出身・フランスで活躍した20世紀建築の巨匠。鉄筋コンクリートによる「近代建築の五原則」を掲げ、モダニズム建築を確立した。
+	Swiss-French architect who formulated the Five Points of Modern Architecture using reinforced concrete.
+	
+
+（注：人物ノードは上記10件）
+1-C. 作品ノード（8件、年＝完成年）
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	EDDYSTONE_LIGHTHOUSE
+	エディストーン灯台・第3代（作品）
+	Eddystone Lighthouse (Smeaton's Tower)
+	土木
+	1759
+	確定
+	ジョン・スミートンが水硬性石灰と噛み合わせ石積みで築いた英国の洋上灯台。荒波に耐えた構造が近代土木工学の原点となった。
+	Offshore lighthouse completed in 1759 using Smeaton's hydraulic lime and dovetailed masonry, a landmark of modern civil engineering.
+	CRYSTAL_PALACE
+	水晶宮（作品）
+	The Crystal Palace
+	建築
+	1851
+	確定
+	1851年ロンドン万国博覧会のために建てられた鉄とガラスの巨大展示館。工場生産部材の現場組立により数ヶ月で完成した。
+	Massive cast-iron and plate-glass exhibition hall erected in London for the 1851 Great Exhibition through modular prefabrication.
+	HOME_INSURANCE_BUILDING
+	ホーム・インシュアランス・ビル（作品）
+	Home Insurance Building
+	建築
+	1885
+	確定
+	1885年シカゴに完成した地上10階建ての事務所ビル。外壁ではなく金属骨格で荷重を支える世界初の摩天楼として知られる。
+	Ten-story Chicago office building completed in 1885, widely recognized as the world's first metal-framed skyscraper.
+	EIFFEL_TOWER
+	エッフェル塔（作品）
+	Eiffel Tower
+	土木
+	1889
+	確定
+	1889年パリ万国博覧会のために築かれた高さ300m超の錬鉄トラス塔。石造建築の限界を超え、構造工学そのものが造形となる時代を告げた。
+	Wrought-iron lattice tower built for the 1889 Paris Exposition, surpassing masonry height limits through pure structural engineering.
+	VILLA_SAVOYE
+	サヴォア邸（作品）
+	Villa Savoye
+	建築
+	1931
+	確定
+	パリ郊外ポワシーに建つル・コルビュジエの代表作。鉄筋コンクリートによりピロティ・自由な平面・水平連続窓など近代建築の五原則を体現した。
+	Iconic Poissy villa by Le Corbusier embodying his Five Points of Modern Architecture through reinforced concrete construction.
+	SEAGRAM_BUILDING
+	シーグラム・ビルディング（作品）
+	Seagram Building
+	建築
+	1958
+	確定
+	ニューヨークに建つミース・ファン・デル・ローエ設計の38階建て高層ビル。鋼構造とブロンズ＆ガラス・カーテンウォールの到達点となった。
+	38-story New York skyscraper designed by Mies van der Rohe, setting the canonical standard for steel-and-glass curtain wall towers.
+	SYDNEY_OPERA_HOUSE
+	シドニー・オペラハウス（作品）
+	Sydney Opera House
+	建築
+	1973
+	確定
+	球面から切り出したプレキャスト・プレストレスト・コンクリートの貝殻状シェル屋根を持つ現代建築の象徴。高度な構造計算とPC技術が実現した。
+	Landmark 1973 performing arts center realized through precast, post-tensioned prestressed concrete spherical shells.
+	CENTRE_POMPIDOU
+	ポンピドゥー・センター（作品）
+	Centre Pompidou
+	建築
+	1977
+	確定
+	パリの複合文化施設。鋳鋼製ゲルベレット梁と外骨格鉄骨トラス・設備配管を全面に露出させ、ハイテク建築を象徴する作品となった。
+	Parisian cultural center completed in 1977, exposing cast-steel gerberettes, structural trusses, and mechanical systems as architecture.
+	
+
+（注：作品ノードは上記8件）
+1-D. 様式ノード（3件、年＝始まり）
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	CHICAGO_SCHOOL
+	シカゴ派（様式）
+	Chicago school (architecture)
+	建築
+	1885
+	推定
+	1880年代後半のシカゴで起こった初期高層建築様式。鉄骨フレームと大面積の窓（シカゴ窓）を用い、構造を率直に外観へ表した。
+	Late-19th-century architectural movement in Chicago pioneering steel-frame commercial skyscrapers with large expanses of glass.
+	MODERNISM_ARCH
+	モダニズム建築／インターナショナル・スタイル（様式）
+	Modern architecture (International Style)
+	建築
+	1920
+	推定
+	鉄筋コンクリート・鉄骨・ガラスを基盤に、歴史的装飾を排し機能と構造の合理性を追求した20世紀の国際的建築様式。
+	20th-century architectural movement rejecting historical ornament in favor of functional form enabled by steel, glass, and reinforced concrete.
+	HIGH_TECH_ARCH
+	ハイテク建築（様式）
+	High-tech architecture
+	建築
+	1971
+	推定
+	1970年代初頭から展開した現代建築様式。先端工業材料・構造トラス・設備配管を隠さず外部へ露出し、技術そのものを建築意匠とした。
+	Late-20th-century architectural style celebrating industrial materials, exposed structural frames, and visible building services.
+	2. 新規エッジ候補（34本、すべてDESIGN.mdの8種のみ）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係の年
+	年確度
+	JOHN_SMEATON
+	HYDRAULIC_LIME
+	発明
+	ジョン・スミートンがエディストーン灯台の基礎工事のために粘土質石灰岩の焼成実験を行い、水硬性石灰を再発見・確立した。
+	John Smeaton experimentally rediscovered and formulated hydraulic lime for the Eddystone Lighthouse foundations.
+	1756
+	確定
+	JOHN_SMEATON
+	EDDYSTONE_LIGHTHOUSE
+	制作
+	ジョン・スミートンが第3代エディストーン灯台を設計・建設した。
+	John Smeaton designed and built the third Eddystone Lighthouse.
+	1759
+	確定
+	HYDRAULIC_LIME
+	EDDYSTONE_LIGHTHOUSE
+	実現
+	波浪に晒される岩礁上でのエディストーン灯台建設は、水中硬化する水硬性石灰によって初めて実現した。
+	Hydraulic lime enabled the wave-battered Eddystone Lighthouse masonry to set and endure underwater.
+	1759
+	確定
+	JOSEPH_ASPDIN
+	PORTLAND_CEMENT
+	発明
+	ジョゼフ・アスプディンが1824年にポートランドセメントの製造特許を取得した。
+	Joseph Aspdin patented the manufacturing process for Portland cement in 1824.
+	1824
+	確定
+	JOSEPH_MONIER
+	REINFORCED_CONCRETE
+	発明
+	ジョゼフ・モニエが1867年に鉄線補強コンクリートの特許を取得し、鉄筋コンクリート技術の基礎を築いた。
+	Joseph Monier patented wire-reinforced concrete in 1867, establishing the basis of reinforced concrete.
+	1867
+	確定
+	AUGUSTE_PERRET
+	LE_CORBUSIER
+	師弟
+	ル・コルビュジエは1908年から1909年にかけてパリのオーギュスト・ペレ事務所で14ヶ月間学び、鉄筋コンクリート建築を習得した。
+	Le Corbusier trained in Auguste Perret's Paris studio from 1908 to 1909, learning reinforced concrete architecture.
+	1908
+	確定
+	REINFORCED_CONCRETE
+	VILLA_SAVOYE
+	実現
+	サヴォア邸のピロティ・自由な平面・水平連続窓は、柱とスラブで荷重を支える鉄筋コンクリート構造によって実現した。
+	Reinforced concrete columns and slabs realized the pilotis, free plan, and ribbon windows of Villa Savoye.
+	1931
+	確定
+	LE_CORBUSIER
+	VILLA_SAVOYE
+	制作
+	ル・コルビュジエがポワシーのサヴォア邸を設計・完成させた。
+	Le Corbusier designed and completed Villa Savoye in Poissy.
+	1931
+	確定
+	LE_CORBUSIER
+	MODERNISM_ARCH
+	確立
+	ル・コルビュジエは『建築をめざして』および近代建築の五原則を通じて、モダニズム建築の理論と造形を確立した。
+	Le Corbusier established the principles and aesthetic vocabulary of Modern architecture through his writings and built works.
+	1923
+	推定
+	REINFORCED_CONCRETE
+	MODERNISM_ARCH
+	可能にした
+	壁を構造から解放する鉄筋コンクリートの柱・スラブ構造（ドミノ・システム）が、モダニズム建築の自由な平面と立面を可能にした。
+	Reinforced concrete's column-and-slab frame freed walls from load-bearing duty, making Modern architecture possible.
+	1920
+	推定
+	VILLA_SAVOYE
+	MODERNISM_ARCH
+	帰属
+	サヴォア邸はモダニズム建築（インターナショナル・スタイル）の最も代表的な作例とされる。
+	Villa Savoye is a canonical built example of Modern architecture (International Style).
+	1931
+	確定
+	JOSEPH_PAXTON
+	CRYSTAL_PALACE
+	制作
+	ジョゼフ・パクストンが1851年ロンドン万博の水晶宮を設計した。
+	Joseph Paxton designed the Crystal Palace for the 1851 Great Exhibition.
+	1851
+	確定
+	IRON_GLASS_CONSTRUCTION
+	CRYSTAL_PALACE
+	実現
+	工場生産された鋳鉄部材と大型板ガラスのプレファブ構法が、水晶宮の巨大な透明空間と短工期を実現した。
+	Prefabricated cast-iron and plate-glass construction realized the Crystal Palace's vast transparent span in months.
+	1851
+	確定
+	STRUCTURAL_IRON
+	CRYSTAL_PALACE
+	実現
+	規格化された鋳鉄柱と錬鉄トラス梁が水晶宮の構造骨格を実現した。
+	Standardized cast-iron columns and wrought-iron trusses realized the structural frame of the Crystal Palace.
+	1851
+	確定
+	GUSTAVE_EIFFEL
+	EIFFEL_TOWER
+	制作
+	ギュスターヴ・エッフェル率いる設計施工会社が1889年パリ万博のためにエッフェル塔を建設した。
+	Gustave Eiffel's engineering firm designed and built the Eiffel Tower for the 1889 Paris Exposition.
+	1889
+	確定
+	STRUCTURAL_IRON
+	EIFFEL_TOWER
+	実現
+	風圧を逃がす錬鉄の格子トラス構造が、石造の限界を倍近く超える高さ300m超のエッフェル塔を実現した。
+	Wrought-iron lattice truss engineering realized the 300-metre Eiffel Tower, far surpassing masonry height limits.
+	1889
+	確定
+	WILLIAM_LE_BARON_JENNEY
+	HOME_INSURANCE_BUILDING
+	制作
+	ウィリアム・ル・バロン・ジェニーがシカゴのホーム・インシュアランス・ビルを設計した。
+	William Le Baron Jenney designed the Home Insurance Building in Chicago.
+	1885
+	確定
+	STRUCTURAL_STEEL_FRAME
+	HOME_INSURANCE_BUILDING
+	実現
+	外壁に頼らず鉄骨骨格で全階を支える鉄骨ラーメン構造が、世界初の摩天楼ホーム・インシュアランス・ビルを実現した。
+	A load-bearing metal skeleton frame realized the ten-story Home Insurance Building.
+	1885
+	確定
+	STRUCTURAL_STEEL_FRAME
+	CHICAGO_SCHOOL
+	可能にした
+	鉄骨ラーメン構造による高層化と外壁の非耐力化が、大開口の窓を持つシカゴ派の商業高層建築様式を可能にした。
+	Structural steel framing enabled the tall, daylight-filled commercial architecture of the Chicago school.
+	1885
+	推定
+	HOME_INSURANCE_BUILDING
+	CHICAGO_SCHOOL
+	帰属
+	ホーム・インシュアランス・ビルはシカゴ派高層建築の出発点となる代表作例である。
+	The Home Insurance Building is the foundational work of the Chicago school of architecture.
+	1885
+	確定
+	CHICAGO_SCHOOL
+	MODERNISM_ARCH
+	系譜
+	構造を率直に表現し大開口と機能性を重んじたシカゴ派の建築思想が、20世紀のモダニズム建築へと継承された。
+	The Chicago school's honest expression of structure and functional facades directly informed 20th-century Modern architecture.
+	1920
+	推定
+	STRUCTURAL_STEEL_FRAME
+	MODERNISM_ARCH
+	可能にした
+	鉄骨フレーム構造が、柱とガラスによる軽快なモダニズム建築の空間構成を可能にした。
+	Structural steel framing made possible the open, lightweight spatial grid of Modern architecture.
+	1920
+	推定
+	CURTAIN_WALL
+	MODERNISM_ARCH
+	可能にした
+	非耐力のガラス・カーテンウォールが、全面ガラス張りのインターナショナル・スタイル高層建築を可能にした。
+	Non-load-bearing glass curtain walls made possible the glazed high-rise aesthetic of Modern architecture.
+	1920
+	推定
+	MIES_VAN_DER_ROHE
+	SEAGRAM_BUILDING
+	制作
+	ミース・ファン・デル・ローエ（フィリップ・ジョンソン協力）がニューヨークのシーグラム・ビルディングを設計した。
+	Ludwig Mies van der Rohe designed the Seagram Building in New York.
+	1958
+	確定
+	MIES_VAN_DER_ROHE
+	MODERNISM_ARCH
+	確立
+	ミース・ファン・デル・ローエは鋼とガラスの純粋な構造表現によって、インターナショナル・スタイル（モダニズム建築）を確立した。
+	Mies van der Rohe established the canonical steel-and-glass expression of Modern architecture.
+	1929
+	推定
+	STRUCTURAL_STEEL_FRAME
+	SEAGRAM_BUILDING
+	実現
+	38階建ての高層オフィスを支える鉄骨ラーメン構造がシーグラム・ビルディングを実現した。
+	A 38-story structural steel frame realized the Seagram Building.
+	1958
+	確定
+	CURTAIN_WALL
+	SEAGRAM_BUILDING
+	実現
+	ブロンズの方立と着色ガラスで構成されたカーテンウォールがシーグラム・ビルディングの外皮を実現した。
+	A bronze-and-tinted-glass curtain wall realized the iconic facade of the Seagram Building.
+	1958
+	確定
+	SEAGRAM_BUILDING
+	MODERNISM_ARCH
+	帰属
+	シーグラム・ビルディングはモダニズム建築（インターナショナル・スタイル）の到達点とされる作例である。
+	The Seagram Building is a defining exemplar of Modern architecture (International Style).
+	1958
+	確定
+	EUGENE_FREYSSINET
+	PRESTRESSED_CONCRETE
+	発明
+	ウジェーヌ・フレシネが1928年にプレストレスト・コンクリートの実用特許を取得し、理論と工法を確立した。
+	Eugène Freyssinet patented and established practical prestressed concrete construction in 1928.
+	1928
+	確定
+	PRESTRESSED_CONCRETE
+	SYDNEY_OPERA_HOUSE
+	実現
+	プレキャスト・プレストレスト・コンクリートの球面リブ構造が、シドニー・オペラハウスの巨大な貝殻状屋根を実現した。
+	Precast post-tensioned prestressed concrete ribs realized the monumental shells of the Sydney Opera House.
+	1973
+	確定
+	MODERNISM_ARCH
+	HIGH_TECH_ARCH
+	系譜
+	モダニズム建築の工業化・構造合理性の思想をさらに推し進め、構造と設備を全面露出するハイテク建築へと展開した。
+	High-tech architecture evolved from Modernism by pushing industrial prefabrication and structural expression to the exterior.
+	1971
+	推定
+	HIGH_TECH_MATERIALS
+	HIGH_TECH_ARCH
+	可能にした
+	鋳鋼製特殊継手や高張力鋼・複合材などの現代構造材が、外骨格と無柱大空間を特徴とするハイテク建築を可能にした。
+	High-performance cast steel and modern structural materials enabled the exposed exoskeletons of High-tech architecture.
+	1971
+	推定
+	HIGH_TECH_MATERIALS
+	CENTRE_POMPIDOU
+	実現
+	鋳鋼製ゲルベレット梁と高張力鋼トラスが、内部に柱のない大空間を持つポンピドゥー・センターを実現した。
+	Cast-steel gerberette beams and high-strength steel trusses realized the column-free interior of the Centre Pompidou.
+	1977
+	確定
+	CENTRE_POMPIDOU
+	HIGH_TECH_ARCH
+	帰属
+	ポンピドゥー・センターはハイテク建築を象徴する代表的作例である。
+	The Centre Pompidou is the flagship exemplar of High-tech architecture.
+	1977
+	確定
+	3. 見送り／保留とした候補（理由つき）
+* ROMAN_CONCRETE（-150）→ HYDRAULIC_LIME（1756）または PORTLAND_CEMENT（1824）［断絶ルールにより見送り］: ローマン・コンクリートの配合技術は西ローマ帝国崩壊後に失われ、約1600年間途絶えた。DESIGN.md の「技法の喪失は線の断絶で表す」原則に従い、喪失期間を跨ぐ後継エッジは一切引かない。
+* 技法 → 技法の発展線（HYDRAULIC_LIME → PORTLAND_CEMENT → REINFORCED_CONCRETE → PRESTRESSED_CONCRETE、STRUCTURAL_IRON → STRUCTURAL_STEEL_FRAME 等）［現行8種スキーマに型がないため保留］: DESIGN.md のエッジ8種において 系譜 は「様式→様式」に限定されており、「技法→技法」の改良・発展を表す種別が未定義であるため、ルール厳守のため今回は線を引かない。将来「改良／派生（技法→技法）」種別が追加された場合の最有力候補として記録する。
+* 安全エレベーター（エリシャ・オーティス、1853）［保留］: 高層建築（シカゴ派・摩天楼）の実用化に不可欠な設備技術だが、今回の主題『材料と構造』の焦点を保つため保留（設備・都市インフラを扱う別ラウンドで追加するのが自然）。
+* 水晶宮（CRYSTAL_PALACE）→ モダニズム建築（MODERNISM_ARCH）の直接エッジ［見送り］: 作品→様式のエッジ 帰属 はその様式の作例に限定され、水晶宮は1851年のヴィクトリア朝博覧会建築でありモダニズム建築の作例ではないため見送り（「影響を受けた気がする」線を引かない原則）。
+* ヨーン・ウツソン／オヴ・アラップ／レンゾ・ピアノ／リチャード・ロジャースの人物ノード化［保留］: 現代作品の制作者として追加可能だが、本ラウンドでは「材料と構造の系譜」を主軸にノード肥大を防ぐため作品・技法・様式を優先し、人物は次ラウンド以降で接続する保留候補とした。
+4. エポック候補（時代の節目・再生用エピソード）
+* HYDRAULIC_LIME（1756）: ローマ帝国の滅亡とともに失われた「水の中で固まる石」の秘密は、1600年の沈黙を経て荒れ狂う英仏海峡の岩礁で甦った。スミートンが再発見した水硬性石灰が、近代コンクリートと土木工学の時計を再び動かし始めた。
+* CRYSTAL_PALACE（1851）: 石を積み上げるしかなかった建築の常識が、ロンドンの公園で一夜にして覆った。工場で量産した鉄骨と板ガラスを現場で組み上げた水晶宮は、わずか数ヶ月で巨大な光の宮殿を立ち上げ、工業化建築の幕を開けた。
+* HOME_INSURANCE_BUILDING（1885）: 高く積むほど分厚くなる石の壁を脱ぎ捨て、建物はついに「鉄の骨格」を手に入れた。1885年のシカゴで生まれた10階建てのビルは、空へ向かって伸びる摩天楼の世紀を告げる最初の一歩となった。
+* EIFFEL_TOWER（1889）: ギザの大ピラミッド以来、人類が4000年以上かけても超えられなかった石造の高さの壁を、錬鉄の細い格子が一気に300メートルの彼方へ押し上げた。計算された構造そのものが美になる時代の到来だった。
+* SEAGRAM_BUILDING（1958）: 鉄骨の骨格と、荷重を一切担わないガラスの幕。ミースがニューヨークに建てたブロンズとガラスの直方体は、20世紀の都市景観を定義する「高層ビル」の完成形となった。

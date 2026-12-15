@@ -1,2 +1,94 @@
 始点,終点,種別,根拠,出所W番号,関係発見年,年確度（エッジ）,basis_en
 ROMAN_CONCRETE,PANTHEON,実現,パンテオンのドームはローマン・コンクリートで築かれた,,125,確定,The dome of the Pantheon was built with Roman concrete
+JOHN_SMEATON,HYDRAULIC_LIME,発明,ジョン・スミートンがエディストーン灯台の基礎工事のために粘土質石灰岩の焼成実験を行い、水硬性石灰を再発見・確立した。,W-398,1756,確定,John Smeaton experimentally rediscovered and formulated hydraulic lime for the Eddystone Lighthouse foundations.
+JOHN_SMEATON,EDDYSTONE_LIGHTHOUSE,制作,ジョン・スミートンが第3代エディストーン灯台を設計・建設した。,W-398,1759,確定,John Smeaton designed and built the third Eddystone Lighthouse.
+HYDRAULIC_LIME,EDDYSTONE_LIGHTHOUSE,実現,波浪に晒される岩礁上でのエディストーン灯台建設は、水中硬化する水硬性石灰によって初めて実現した。,W-398,1759,確定,Hydraulic lime enabled the wave-battered Eddystone Lighthouse masonry to set and endure underwater.
+JOSEPH_ASPDIN,PORTLAND_CEMENT,発明,ジョゼフ・アスプディンが1824年にポートランドセメントの製造特許を取得した。,W-398,1824,確定,Joseph Aspdin patented the manufacturing process for Portland cement in 1824.
+JOSEPH_MONIER,REINFORCED_CONCRETE,発明,ジョゼフ・モニエが1867年に鉄線補強コンクリートの特許を取得し、鉄筋コンクリート技術の基礎を築いた。,W-398,1867,確定,"Joseph Monier patented wire-reinforced concrete in 1867, establishing the basis of reinforced concrete."
+AUGUSTE_PERRET,LE_CORBUSIER,師弟,ル・コルビュジエは1908年から1909年にかけてパリのオーギュスト・ペレ事務所で学び、鉄筋コンクリート建築を習得した。,W-398,1908,確定,"Le Corbusier trained in Auguste Perret's Paris studio from 1908 to 1909, learning reinforced concrete architecture."
+REINFORCED_CONCRETE,VILLA_SAVOYE,実現,サヴォア邸のピロティ・自由な平面・水平連続窓は、柱とスラブで荷重を支える鉄筋コンクリート構造によって実現した。,W-398,1931,確定,"Reinforced concrete columns and slabs realized the pilotis, free plan, and ribbon windows of Villa Savoye."
+LE_CORBUSIER,VILLA_SAVOYE,制作,ル・コルビュジエがポワシーのサヴォア邸を設計・完成させた。,W-398,1931,確定,Le Corbusier designed and completed Villa Savoye in Poissy.
+LE_CORBUSIER,MODERNISM_ARCH,確立,ル・コルビュジエは『建築をめざして』および近代建築の五原則を通じて、モダニズム建築の理論と造形を確立した。,W-398,1923,推定,Le Corbusier established the principles and aesthetic vocabulary of Modern architecture through his writings and built works.
+REINFORCED_CONCRETE,MODERNISM_ARCH,可能にした,壁を構造から解放する鉄筋コンクリートの柱・スラブ構造（ドミノ・システム）が、モダニズム建築の自由な平面と立面を可能にした。,W-398,1920,推定,"Reinforced concrete's column-and-slab frame freed walls from load-bearing duty, making Modern architecture possible."
+VILLA_SAVOYE,MODERNISM_ARCH,帰属,サヴォア邸はモダニズム建築（インターナショナル・スタイル）の最も代表的な作例とされる。,W-398,1931,確定,Villa Savoye is a canonical built example of Modern architecture (International Style).
+JOSEPH_PAXTON,CRYSTAL_PALACE,制作,ジョゼフ・パクストンが1851年ロンドン万博の水晶宮を設計した。,W-398,1851,確定,Joseph Paxton designed the Crystal Palace for the 1851 Great Exhibition.
+IRON_GLASS_CONSTRUCTION,CRYSTAL_PALACE,実現,工場生産された鋳鉄部材と大型板ガラスのプレファブ構法が、水晶宮の巨大な透明空間と短工期を実現した。,W-398,1851,確定,Prefabricated cast-iron and plate-glass construction realized the Crystal Palace's vast transparent span in months.
+STRUCTURAL_IRON,CRYSTAL_PALACE,実現,規格化された鋳鉄柱と錬鉄トラス梁が水晶宮の構造骨格を実現した。,W-398,1851,確定,Standardized cast-iron columns and wrought-iron trusses realized the structural frame of the Crystal Palace.
+GUSTAVE_EIFFEL,EIFFEL_TOWER,制作,ギュスターヴ・エッフェル率いる設計施工会社が1889年パリ万博のためにエッフェル塔を建設した。,W-398,1889,確定,Gustave Eiffel's engineering firm designed and built the Eiffel Tower for the 1889 Paris Exposition.
+STRUCTURAL_IRON,EIFFEL_TOWER,実現,風圧を逃がす錬鉄の格子トラス構造が、石造の限界を倍近く超える高さ300m超のエッフェル塔を実現した。,W-398,1889,確定,"Wrought-iron lattice truss engineering realized the 300-metre Eiffel Tower, far surpassing masonry height limits."
+WILLIAM_LE_BARON_JENNEY,HOME_INSURANCE_BUILDING,制作,ウィリアム・ル・バロン・ジェニーがシカゴのホーム・インシュアランス・ビルを設計した。,W-398,1885,確定,William Le Baron Jenney designed the Home Insurance Building in Chicago.
+STRUCTURAL_STEEL_FRAME,HOME_INSURANCE_BUILDING,実現,外壁に頼らず鉄骨骨格で全階を支える鉄骨ラーメン構造が、世界初の摩天楼ホーム・インシュアランス・ビルを実現した。,W-398,1885,確定,A load-bearing metal skeleton frame realized the ten-story Home Insurance Building.
+STRUCTURAL_STEEL_FRAME,CHICAGO_SCHOOL,可能にした,鉄骨ラーメン構造による高層化と外壁の非耐力化が、大開口の窓を持つシカゴ派の商業高層建築様式を可能にした。,W-398,1885,推定,"Structural steel framing enabled the tall, daylight-filled commercial architecture of the Chicago school."
+HOME_INSURANCE_BUILDING,CHICAGO_SCHOOL,帰属,ホーム・インシュアランス・ビルはシカゴ派高層建築の出発点となる代表作例である。,W-398,1885,確定,The Home Insurance Building is the foundational work of the Chicago school of architecture.
+CHICAGO_SCHOOL,MODERNISM_ARCH,系譜,構造を率直に表現し大開口と機能性を重んじたシカゴ派の建築思想が、20世紀のモダニズム建築へと継承された。,W-398,1920,推定,The Chicago school's honest expression of structure and functional facades directly informed 20th-century Modern architecture.
+STRUCTURAL_STEEL_FRAME,MODERNISM_ARCH,可能にした,鉄骨フレーム構造が、柱とガラスによる軽快なモダニズム建築の空間構成を可能にした。,W-398,1920,推定,"Structural steel framing made possible the open, lightweight spatial grid of Modern architecture."
+CURTAIN_WALL,MODERNISM_ARCH,可能にした,非耐力のガラス・カーテンウォールが、全面ガラス張りのインターナショナル・スタイル高層建築を可能にした。,W-398,1920,推定,Non-load-bearing glass curtain walls made possible the glazed high-rise aesthetic of Modern architecture.
+MIES_VAN_DER_ROHE,SEAGRAM_BUILDING,制作,ミース・ファン・デル・ローエ（フィリップ・ジョンソン協力）がニューヨークのシーグラム・ビルディングを設計した。,W-398,1958,確定,Ludwig Mies van der Rohe designed the Seagram Building in New York.
+MIES_VAN_DER_ROHE,MODERNISM_ARCH,確立,ミース・ファン・デル・ローエは鋼とガラスの純粋な構造表現によって、インターナショナル・スタイル（モダニズム建築）を確立した。,W-398,1929,推定,Mies van der Rohe established the canonical steel-and-glass expression of Modern architecture.
+STRUCTURAL_STEEL_FRAME,SEAGRAM_BUILDING,実現,38階建ての高層オフィスを支える鉄骨ラーメン構造がシーグラム・ビルディングを実現した。,W-398,1958,確定,A 38-story structural steel frame realized the Seagram Building.
+CURTAIN_WALL,SEAGRAM_BUILDING,実現,ブロンズの方立と着色ガラスで構成されたカーテンウォールがシーグラム・ビルディングの外皮を実現した。,W-398,1958,確定,A bronze-and-tinted-glass curtain wall realized the iconic facade of the Seagram Building.
+SEAGRAM_BUILDING,MODERNISM_ARCH,帰属,シーグラム・ビルディングはモダニズム建築（インターナショナル・スタイル）の到達点とされる作例である。,W-398,1958,確定,The Seagram Building is a defining exemplar of Modern architecture (International Style).
+EUGENE_FREYSSINET,PRESTRESSED_CONCRETE,発明,ウジェーヌ・フレシネが1928年にプレストレスト・コンクリートの実用特許を取得し、理論と工法を確立した。,W-398,1928,確定,Eugène Freyssinet patented and established practical prestressed concrete construction in 1928.
+PRESTRESSED_CONCRETE,SYDNEY_OPERA_HOUSE,実現,プレキャスト・プレストレスト・コンクリートの球面リブ構造が、シドニー・オペラハウスの巨大な貝殻状屋根を実現した。,W-398,1973,確定,Precast post-tensioned prestressed concrete ribs realized the monumental shells of the Sydney Opera House.
+MODERNISM_ARCH,HIGH_TECH_ARCH,系譜,モダニズム建築の工業化・構造合理性の思想をさらに推し進め、構造と設備を全面露出するハイテク建築へと展開した。,W-398,1971,推定,High-tech architecture evolved from Modernism by pushing industrial prefabrication and structural expression to the exterior.
+HIGH_TECH_MATERIALS,HIGH_TECH_ARCH,可能にした,鋳鋼製特殊継手や高張力鋼・複合材などの現代構造材が、外骨格と無柱大空間を特徴とするハイテク建築を可能にした。,W-398,1971,推定,High-performance cast steel and modern structural materials enabled the exposed exoskeletons of High-tech architecture.
+HIGH_TECH_MATERIALS,CENTRE_POMPIDOU,実現,鋳鋼製ゲルベレット梁と高張力鋼トラスが、内部に柱のない大空間を持つポンピドゥー・センターを実現した。,W-398,1977,確定,Cast-steel gerberette beams and high-strength steel trusses realized the column-free interior of the Centre Pompidou.
+CENTRE_POMPIDOU,HIGH_TECH_ARCH,帰属,ポンピドゥー・センターはハイテク建築を象徴する代表的作例である。,W-398,1977,確定,The Centre Pompidou is the flagship exemplar of High-tech architecture.
+VERROCCHIO,LEONARDO,師弟,レオナルドはヴェロッキオ工房で修業し、1472年に画家組合に登録された後も工房に属した記録がある。,W-397,1466,推定,"Records place Leonardo in Verrocchio's workshop, remaining there after joining the painters' guild in 1472."
+GHIRLANDAIO,MICHELANGELO,師弟,1488年にミケランジェロをギルランダイオ兄弟の工房に弟子入りさせる契約が残る（ヴァザーリ所引）。,W-397,1488,確定,A 1488 contract apprenticing Michelangelo to the Ghirlandaio brothers is recorded (cited by Vasari).
+PERUGINO,RAPHAEL,師弟,ヴァザーリはラファエロがペルジーノの下で学んだと記す。弟子か協力者かは研究者で見方が分かれる。,W-397,1500,推定,Vasari records that Raphael studied under Perugino; scholars differ on whether he was pupil or associate.
+BRUNELLESCHI,OSPEDALE_INNOCENTI,制作,ブルネレスキの設計で1419年に着工。,W-397,1419,確定,"Designed by Brunelleschi, begun 1419."
+BRUNELLESCHI,FLORENCE_DOME,制作,1418年の設計競技を経てブルネレスキが建設を指揮した。,W-397,1436,確定,Brunelleschi directed construction after the 1418 competition.
+MASACCIO,HOLY_TRINITY_MASACCIO,制作,マザッチョの作として定説。,W-397,1427,推定,Attributed to Masaccio by consensus.
+VERROCCHIO,BAPTISM_OF_CHRIST,制作,ヴェロッキオ工房の作。,W-397,1475,推定,Product of Verrocchio's workshop.
+LEONARDO,BAPTISM_OF_CHRIST,制作,左端の天使はレオナルドとされる（ヴァザーリ、技術調査も支持）。共同制作。,W-397,1475,推定,The left angel is attributed to Leonardo (Vasari; supported by technical study). Joint work.
+LEONARDO,LAST_SUPPER,制作,ミラノのサンタ・マリア・デッレ・グラツィエ修道院食堂に描いた。,W-397,1498,確定,"Painted in the refectory of Santa Maria delle Grazie, Milan."
+LEONARDO,MONA_LISA,制作,レオナルドの作として確定。,W-397,1503,推定,Securely Leonardo's.
+MICHELANGELO,SISTINE_CEILING,制作,ユリウス2世の依頼で1508〜1512年に描いた。,W-397,1512,確定,Painted 1508–1512 for Julius II.
+RAPHAEL,SCHOOL_OF_ATHENS,制作,署名の間の壁画としてラファエロが描いた。,W-397,1511,推定,Painted by Raphael in the Stanza della Segnatura.
+BRAMANTE,TEMPIETTO,制作,ブラマンテの設計。,W-397,1502,推定,Designed by Bramante.
+CARAVAGGIO,CALLING_OF_ST_MATTHEW,制作,サン・ルイジ・デイ・フランチェージ聖堂コンタレッリ礼拝堂のために描いた。,W-397,1600,確定,"Painted for the Contarelli Chapel, San Luigi dei Francesi."
+BERNINI,BALDACCHINO,制作,ウルバヌス8世の依頼で1624〜1633年に制作。,W-397,1633,確定,Made 1624–1633 for Urban VIII.
+ABBOT_SUGER,SAINT_DENIS_CHOIR,制作,改築を主導した記録（シュジェール自身の著作）がある。設計者名は不明で、発注者としての制作。,W-397,1144,確定,"Suger's own writings record that he led the rebuilding; the architect is unknown, so this is authorship as patron."
+BRUNELLESCHI,LINEAR_PERSPECTIVE,発明,洗礼堂を鏡と穴あき板で描いた実験の記録（マネッティの伝記）がある。,W-397,1415,推定,Manetti's biography records his experiment painting the Baptistery with a mirror and a pierced panel.
+ALBERTI,LINEAR_PERSPECTIVE,発明,『絵画論』（1435）で作図法を初めて文章で定式化した（理論化としての発明）。,W-397,1435,確定,De pictura (1435) first codified the construction in writing (invention as theory).
+BRUNELLESCHI,DOUBLE_SHELL_DOME,発明,仮枠なしの二重殻とヘリンボーン積みの工法を考案した。,W-397,1420,確定,Devised the double shell and herringbone bonding without centring.
+LEONARDO,SFUMATO,発明,スフマートの確立者として美術史で定説。,W-397,1480,推定,Art history credits Leonardo with establishing sfumato.
+CARAVAGGIO,TENEBRISM,発明,一方向の強い光と暗い背景の明暗法の確立者とされる。,W-397,1600,推定,Credited with establishing strong single-source lighting against darkness.
+ABBOT_SUGER,GOTHIC,確立,サン＝ドニの改築がゴシックの始まりとする定説（発注者として）。,W-397,1144,確定,Consensus dates Gothic's beginning to his rebuilding of Saint-Denis (as patron).
+BRUNELLESCHI,RENAISSANCE_ARCH,確立,ルネサンス建築の創始者とする定説。,W-397,1419,確定,Consensus founder of Renaissance architecture.
+MASACCIO,RENAISSANCE_PAINTING,確立,初期ルネサンス絵画の創始者とする定説（ヴァザーリ以来）。,W-397,1425,推定,Consensus founder of Early Renaissance painting (since Vasari).
+LEONARDO,HIGH_RENAISSANCE,確立,ヴァザーリは「第三の様式」（盛期）をレオナルドから始める。,W-397,1495,推定,Vasari begins the 'third manner' (High Renaissance) with Leonardo.
+CARAVAGGIO,BAROQUE_PAINTING,確立,バロック絵画の創始者の一人とする定説（カラッチと並ぶ）。,W-397,1600,推定,Consensus co-founder of Baroque painting (alongside the Carracci).
+BRAMANTE,RENAISSANCE_ARCH,確立,ローマでの盛期ルネサンス建築の創始者とされる。,W-397,1502,推定,Considered the founder of High Renaissance architecture in Rome.
+DURHAM_CATHEDRAL,ROMANESQUE,帰属,半円アーチと太い柱を持つアングロ・ノルマン・ロマネスクの代表作。,W-397,1133,推定,Exemplar of Anglo-Norman Romanesque with round arches and massive piers.
+SAINT_DENIS_CHOIR,GOTHIC,帰属,ゴシックの最初の作例とする定説。,W-397,1144,確定,Consensus first Gothic work.
+CHARTRES_CATHEDRAL,GOTHIC,帰属,盛期ゴシックの代表作。,W-397,1220,推定,High Gothic exemplar.
+OSPEDALE_INNOCENTI,RENAISSANCE_ARCH,帰属,最初のルネサンス建築とする定説。,W-397,1445,推定,Consensus first Renaissance building.
+TEMPIETTO,RENAISSANCE_ARCH,帰属,盛期ルネサンス建築の典型。,W-397,1502,推定,Typifies High Renaissance architecture.
+HOLY_TRINITY_MASACCIO,RENAISSANCE_PAINTING,帰属,初期ルネサンス絵画の代表作。,W-397,1427,推定,Key Early Renaissance work.
+BAPTISM_OF_CHRIST,RENAISSANCE_PAINTING,帰属,初期ルネサンスのフィレンツェ工房作。,W-397,1475,推定,Florentine Early Renaissance workshop piece.
+LAST_SUPPER,HIGH_RENAISSANCE,帰属,盛期ルネサンスの出発点とされる作。,W-397,1498,確定,Seen as the starting point of the High Renaissance.
+MONA_LISA,HIGH_RENAISSANCE,帰属,盛期ルネサンスの肖像画の代表。,W-397,1506,推定,Representative High Renaissance portrait.
+SISTINE_CEILING,HIGH_RENAISSANCE,帰属,盛期ルネサンスの代表作。,W-397,1512,確定,High Renaissance masterpiece.
+SCHOOL_OF_ATHENS,HIGH_RENAISSANCE,帰属,盛期ルネサンスの代表作。,W-397,1511,推定,High Renaissance masterpiece.
+CALLING_OF_ST_MATTHEW,BAROQUE_PAINTING,帰属,初期バロック絵画の代表作。,W-397,1600,確定,Key early Baroque painting.
+BALDACCHINO,BAROQUE_ARCH,帰属,ローマ・バロックの代表作。,W-397,1633,確定,Key Roman Baroque work.
+ROMANESQUE,GOTHIC,系譜,ゴシックはロマネスクの石造ヴォールトの構法から発展したとする定説。,W-397,1144,確定,Consensus: Gothic developed from Romanesque stone-vault construction.
+RENAISSANCE_PAINTING,HIGH_RENAISSANCE,系譜,初期から盛期への連続した発展とする定説（ヴァザーリの三段階）。,W-397,1495,推定,Consensus continuous development from Early to High (Vasari's three stages).
+HIGH_RENAISSANCE,MANNERISM,系譜,マニエリスムは盛期ルネサンスの「手法」を引き継ぎ誇張した様式とする定説。,W-397,1520,推定,Consensus: Mannerism inherited and exaggerated the High Renaissance 'manner'.
+RENAISSANCE_ARCH,BAROQUE_ARCH,系譜,バロック建築はルネサンスの古典の語彙を動的に組み替えたとする定説（ヴェルフリン『ルネサンスとバロック』1888）。,W-397,1600,推定,"Consensus: Baroque recombined the Renaissance classical vocabulary dynamically (Wölfflin, Renaissance und Barock, 1888)."
+RIB_VAULT,DURHAM_CATHEDRAL,実現,身廊が尖頭リブ・ヴォールトで架けられた初期の大規模例。,W-397,1133,推定,An early large-scale nave covered by pointed rib vaults.
+RIB_VAULT,SAINT_DENIS_CHOIR,実現,周歩廊がリブ・ヴォールトで架けられている。,W-397,1144,確定,Its ambulatory is rib-vaulted.
+POINTED_ARCH,SAINT_DENIS_CHOIR,実現,尖頭アーチで柱間の高さをそろえ、壁を窓に置き換えた。,W-397,1144,確定,Pointed arches equalised bay heights and let windows replace walls.
+FLYING_BUTTRESS,CHARTRES_CATHEDRAL,実現,飛び梁が設計当初から構造に組み込まれている。,W-397,1220,推定,Flying buttresses are integral to the original design.
+DOUBLE_SHELL_DOME,FLORENCE_DOME,実現,二重殻・ヘリンボーン積み・仮枠なしで架けられた。,W-397,1436,確定,"Built with double shells, herringbone bonding and no centring."
+LINEAR_PERSPECTIVE,HOLY_TRINITY_MASACCIO,実現,一点透視で描かれた最初期の作例。,W-397,1427,推定,Among the earliest works in one-point perspective.
+LINEAR_PERSPECTIVE,LAST_SUPPER,実現,消失点がキリストの頭部に置かれている。,W-397,1498,確定,The vanishing point sits at Christ's head.
+LINEAR_PERSPECTIVE,SCHOOL_OF_ATHENS,実現,古典建築の空間を一点透視で構成している。,W-397,1511,推定,Classical architecture composed in one-point perspective.
+SFUMATO,MONA_LISA,実現,スフマートの代表的作例。,W-397,1506,推定,The classic example of sfumato.
+TENEBRISM,CALLING_OF_ST_MATTHEW,実現,一筋の光と暗い背景で場面を構成している。,W-397,1600,確定,Composed with a single beam of light against darkness.
+RIB_VAULT,GOTHIC,可能にした,荷重を柱へ集めることで壁を薄くできた。,W-397,1144,確定,Concentrating loads on piers allowed thinner walls.
+POINTED_ARCH,GOTHIC,可能にした,横に押す力を減らし、柱間の高さを自由にした。,W-397,1144,確定,Reduced outward thrust and freed bay heights.
+FLYING_BUTTRESS,GOTHIC,可能にした,横に押す力を外へ逃がし、さらに高く薄い壁と大窓を可能にした。,W-397,1180,推定,"Carried thrust outward, enabling taller, thinner walls and huge windows."
+LINEAR_PERSPECTIVE,RENAISSANCE_PAINTING,可能にした,絵を「窓の向こうの空間」として構成する前提になった。,W-397,1425,推定,Became the basis for composing the picture as space through a window.

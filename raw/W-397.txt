@@ -1,0 +1,891 @@
+﻿W-397 様式と人の関連地図・第1ラウンド2『中世〜ルネサンス』提案（かなめ）
+作成: 2026-12-15 17:45 JST／担当: かなめ／依頼者: つむぎ
+0. 結論
+* 系譜の幹: ロマネスク → ゴシック（建築）、初期ルネサンス絵画 → 盛期ルネサンス → マニエリスム、ルネサンス建築 → バロック建築。ゴシック → ルネサンス建築は「継承」ではなく古代ローマへの回帰なので線を引きません（見送り）。
+* 技法: 線遠近法（ブルネレスキが実験、アルベルティが理論化）がルネサンス絵画を可能にした、が本命。ゴシックは尖頭アーチ・リブ・ヴォールト・フライング・バットレスの3技法が可能にした形にしました。
+* レオナルドのハブ: ヴェロッキオとの師弟（記録あり）、制作3件、スフマートの発明、盛期ルネサンスの確立。解剖学と土木（閘門）は、このグループ（建築／土木／絵画）に入る正直な線が今は引けないので保留にしました。
+* ミケランジェロとラファエロはそれぞれの師匠（ギルランダイオ／ペルジーノ）と作品・様式を通して並ぶ形で、レオナルドとの直接の線は引いていません。
+* 年は記憶による値で、一次文献との照合は未実施です。
+1. ノード（43件）
+様式（8）
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	ROMANESQUE
+	ロマネスク建築（様式）
+	Romanesque architecture (style)
+	建築
+	1000
+	推定
+	厚い壁と半円アーチ、石造ヴォールトを特徴とする中世西欧の様式。
+	Medieval Western European style of thick walls, round arches and stone vaults.
+	GOTHIC
+	ゴシック建築（様式）
+	Gothic architecture (style)
+	建築
+	1144
+	確定
+	尖頭アーチ・リブ・ヴォールト・飛び梁で壁を薄くし、高さと大きな窓を得た様式。サン＝ドニ修道院の内陣（1144）に始まるとされる。
+	Style using pointed arches, rib vaults and flying buttresses to thin walls and gain height and large windows; conventionally begins with the choir of Saint-Denis (1144).
+	RENAISSANCE_ARCH
+	ルネサンス建築（様式）
+	Renaissance architecture (style)
+	建築
+	1419
+	推定
+	古代ローマの柱式・比例・半円アーチを復興した15世紀フィレンツェに始まる様式。
+	Style beginning in 15th-century Florence that revived Roman orders, proportion and round arches.
+	RENAISSANCE_PAINTING
+	初期ルネサンス絵画（様式）
+	Early Renaissance painting (style)
+	絵画
+	1425
+	推定
+	線遠近法と自然な人体表現で、絵を「窓の向こうの空間」として描く様式。
+	Style depicting the picture as space seen through a window, using linear perspective and naturalistic figures.
+	HIGH_RENAISSANCE
+	盛期ルネサンス（様式）
+	High Renaissance (style)
+	絵画
+	1495
+	推定
+	1490年代〜1520年頃のローマ・フィレンツェで、調和と理想化が頂点に達した時期の様式。
+	Style of c. 1490s–1520 in Rome and Florence, when harmony and idealisation peaked.
+	MANNERISM
+	マニエリスム（様式）
+	Mannerism (style)
+	絵画
+	1520
+	推定
+	盛期ルネサンスの後、引き伸ばした人体や不安定な構図をあえて用いた様式。
+	Post-High Renaissance style using elongated figures and deliberately unstable compositions.
+	BAROQUE_PAINTING
+	バロック絵画（様式）
+	Baroque painting (style)
+	絵画
+	1600
+	推定
+	強い明暗と劇的な瞬間の描写で見る人を引き込む17世紀の様式。
+	17th-century style drawing the viewer in with strong light and dark and dramatic moments.
+	BAROQUE_ARCH
+	バロック建築（様式）
+	Baroque architecture (style)
+	建築
+	1600
+	推定
+	曲面・量感・光の演出でルネサンスの古典の語彙を動的に組み替えた様式。
+	Style recombining the Renaissance classical vocabulary dynamically through curves, mass and light.
+	技法（7）
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	RIB_VAULT
+	リブ・ヴォールト（技法）
+	Rib vault (technique)
+	建築
+	1093
+	推定
+	交差する石のリブで天井の荷重を柱へ集める構法。ダラム大聖堂（1093着工）が初期の大規模例。
+	Vaulting in which crossing stone ribs gather the ceiling load onto piers; Durham Cathedral (begun 1093) is an early large example.
+	POINTED_ARCH
+	尖頭アーチ（技法）
+	Pointed arch (technique)
+	建築
+	1144
+	推定
+	頂部のとがったアーチ。横に押す力が半円より小さく、高さを自由に決められる。年は西欧ゴシックでの体系的使用の始まり。
+	Arch with a pointed crown, exerting less outward thrust than a round arch and allowing free choice of height; year = start of systematic use in Western Gothic.
+	FLYING_BUTTRESS
+	フライング・バットレス（飛び梁）（技法）
+	Flying buttress (technique)
+	建築
+	1180
+	推定
+	外側の控え壁から半アーチで身廊の壁を支え、横に押す力を外へ逃がす構法。
+	A half-arch from an outer pier that carries the nave wall's outward thrust away from the building.
+	LINEAR_PERSPECTIVE
+	線遠近法（一点透視）（技法）
+	Linear perspective (technique)
+	絵画
+	1415
+	推定
+	平行線が一つの消失点に集まるように描き、平面に奥行きを作る作図法。
+	Construction in which parallel lines converge on a vanishing point, producing depth on a flat surface.
+	DOUBLE_SHELL_DOME
+	二重殻ドームの無足場施工（技法）
+	Double-shell dome built without centring (technique)
+	建築
+	1420
+	確定
+	内外2枚の殻とヘリンボーン積みの煉瓦で、木の仮枠なしに大ドームを積み上げた工法。
+	Building a great dome with inner and outer shells and herringbone brickwork, without wooden centring.
+	SFUMATO
+	スフマート（技法）
+	Sfumato (technique)
+	絵画
+	1480
+	推定
+	輪郭線を使わず、薄い層を重ねて明暗を煙のようにぼかす描法。
+	Painting without outlines, blurring light into shadow like smoke by layering thin glazes.
+	TENEBRISM
+	テネブリズム（強い明暗法）（技法）
+	Tenebrism (technique)
+	絵画
+	1600
+	推定
+	暗い背景から人物を一方向の強い光で浮かび上がらせる明暗法。
+	Lighting figures with a strong single light against a dark ground.
+	人物（14）
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	ABBOT_SUGER
+	シュジェール（サン＝ドニ修道院長、人物）
+	Abbot Suger (person)
+	建築
+	1081
+	推定
+	サン＝ドニ修道院の改築を主導し、光に満ちた内陣でゴシックの出発点を作った。設計者ではなく発注者。
+	Led the rebuilding of Saint-Denis, whose light-filled choir began Gothic; patron rather than architect.
+	BRUNELLESCHI
+	フィリッポ・ブルネレスキ（人物）
+	Filippo Brunelleschi (person)
+	建築
+	1377
+	確定
+	フィレンツェ大聖堂のドームを築き、線遠近法の実験を行った建築家。
+	Architect who built Florence Cathedral's dome and performed the linear-perspective experiments.
+	ALBERTI
+	レオン・バッティスタ・アルベルティ（人物）
+	Leon Battista Alberti (person)
+	絵画
+	1404
+	確定
+	『絵画論』（1435）で線遠近法を初めて理論として書いた人文主義者・建築家。
+	Humanist and architect who first set out linear perspective as theory in De pictura (1435).
+	MASACCIO
+	マザッチョ（人物）
+	Masaccio (person)
+	絵画
+	1401
+	確定
+	線遠近法を絵画に本格的に用いた初期ルネサンスの画家。
+	Early Renaissance painter who first fully applied linear perspective in painting.
+	VERROCCHIO
+	アンドレア・デル・ヴェロッキオ（人物）
+	Andrea del Verrocchio (person)
+	絵画
+	1435
+	推定
+	フィレンツェで大工房を営んだ彫刻家・画家。レオナルドの師。
+	Florentine sculptor-painter who ran a large workshop; Leonardo's master.
+	LEONARDO
+	レオナルド・ダ・ヴィンチ（人物）
+	Leonardo da Vinci (person)
+	絵画
+	1452
+	確定
+	画家・技術者。絵画、解剖、土木を横断した盛期ルネサンスの中心人物。
+	Painter and engineer at the centre of the High Renaissance, spanning painting, anatomy and engineering.
+	GHIRLANDAIO
+	ドメニコ・ギルランダイオ（人物）
+	Domenico Ghirlandaio (person)
+	絵画
+	1449
+	推定
+	フレスコの大工房を営んだフィレンツェの画家。ミケランジェロの師。
+	Florentine painter with a large fresco workshop; Michelangelo's master.
+	PERUGINO
+	ペルジーノ（ピエトロ・ヴァンヌッチ）（人物）
+	Perugino (Pietro Vannucci) (person)
+	絵画
+	1448
+	推定
+	穏やかな構図で知られるウンブリアの画家。ラファエロの師とされる。
+	Umbrian painter known for calm compositions; held to be Raphael's master.
+	MICHELANGELO
+	ミケランジェロ・ブオナローティ（人物）
+	Michelangelo Buonarroti (person)
+	絵画
+	1475
+	確定
+	彫刻家・画家・建築家。システィーナ礼拝堂天井画を描いた。
+	Sculptor, painter and architect who painted the Sistine Chapel ceiling.
+	RAPHAEL
+	ラファエロ・サンティ（人物）
+	Raphael (Raffaello Sanzio) (person)
+	絵画
+	1483
+	確定
+	調和の取れた構図で盛期ルネサンスを代表する画家。
+	Painter representing the High Renaissance through harmonious composition.
+	BRAMANTE
+	ドナト・ブラマンテ（人物）
+	Donato Bramante (person)
+	建築
+	1444
+	推定
+	ローマで盛期ルネサンス建築を始めた建築家。テンピエットを設計した。
+	Architect who began High Renaissance architecture in Rome; designed the Tempietto.
+	CARAVAGGIO
+	カラヴァッジョ（人物）
+	Caravaggio (person)
+	絵画
+	1571
+	確定
+	強い明暗と生々しい人物でバロック絵画を開いた画家。
+	Painter who opened Baroque painting with stark light and raw figures.
+	BERNINI
+	ジャン・ロレンツォ・ベルニーニ（人物）
+	Gian Lorenzo Bernini (person)
+	建築
+	1598
+	確定
+	ローマ・バロックを代表する彫刻家・建築家。
+	Sculptor-architect representative of Roman Baroque.
+	GIOTTO
+	ジョット・ディ・ボンドーネ（人物）
+	Giotto di Bondone (person)
+	絵画
+	1267
+	推定
+	量感のある人物と空間で中世絵画を変えた画家。線遠近法以前の「経験的な奥行き」。
+	Painter who transformed medieval painting with solid figures and space; empirical depth before linear perspective.
+	作品（14）
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	DURHAM_CATHEDRAL
+	ダラム大聖堂（作品）
+	Durham Cathedral (work)
+	建築
+	1133
+	推定
+	ロマネスクの大聖堂だが、身廊に初期の尖頭リブ・ヴォールトを持つ。年は主要部の完成。
+	A Romanesque cathedral whose nave carries early pointed rib vaults; year = completion of the main fabric.
+	SAINT_DENIS_CHOIR
+	サン＝ドニ修道院の内陣（作品）
+	Choir of the Abbey of Saint-Denis (work)
+	建築
+	1144
+	確定
+	1144年に献堂。リブ・ヴォールトと尖頭アーチで大きなステンドグラスを開いた最初期のゴシック。
+	Consecrated 1144; among the first Gothic works, opening large stained-glass windows with rib vaults and pointed arches.
+	CHARTRES_CATHEDRAL
+	シャルトル大聖堂（作品）
+	Chartres Cathedral (work)
+	建築
+	1220
+	推定
+	飛び梁を最初から構造に組み込んだ盛期ゴシックの代表作。年は主要部の完成。
+	High Gothic exemplar with flying buttresses integral to the design from the start; year = main fabric completed.
+	OSPEDALE_INNOCENTI
+	捨て子養育院（作品）
+	Ospedale degli Innocenti (work)
+	建築
+	1445
+	推定
+	ブルネレスキ設計のロッジア。最初のルネサンス建築とされる（1419着工）。
+	Brunelleschi's loggia, considered the first Renaissance building (begun 1419).
+	FLORENCE_DOME
+	フィレンツェ大聖堂のドーム（作品）
+	Dome of Florence Cathedral (work)
+	建築
+	1436
+	確定
+	仮枠なしで架けた直径約45mの八角形ドーム。1436年に献堂。
+	Octagonal dome about 45 m across built without centring; consecrated 1436.
+	HOLY_TRINITY_MASACCIO
+	聖三位一体（マザッチョ）（作品）
+	Holy Trinity (Masaccio) (work)
+	絵画
+	1427
+	推定
+	一点透視で礼拝堂の奥行きを描いた壁画。線遠近法の最初期の完全な作例。
+	Fresco depicting a chapel's depth in one-point perspective; among the earliest full applications of linear perspective.
+	BAPTISM_OF_CHRIST
+	キリストの洗礼（ヴェロッキオ工房）（作品）
+	The Baptism of Christ (Verrocchio workshop) (work)
+	絵画
+	1475
+	推定
+	ヴェロッキオ工房の作。左端の天使を若いレオナルドが描いたとされる。
+	Verrocchio workshop painting; the left angel is attributed to the young Leonardo.
+	LAST_SUPPER
+	最後の晩餐（作品）
+	The Last Supper (work)
+	絵画
+	1498
+	確定
+	消失点をキリストの頭に置いた壁画。フレスコでなく乾いた壁に描いたため早くから傷んだ。
+	Mural with the vanishing point at Christ's head; painted on dry plaster rather than true fresco, so it deteriorated early.
+	MONA_LISA
+	モナ・リザ（作品）
+	Mona Lisa (work)
+	絵画
+	1506
+	推定
+	1503年頃に描き始め、レオナルドが晩年まで手を入れた肖像。完成年は確定しない。
+	Portrait begun c. 1503 and reworked by Leonardo into his last years; completion date uncertain.
+	SISTINE_CEILING
+	システィーナ礼拝堂天井画（作品）
+	Sistine Chapel ceiling (work)
+	絵画
+	1512
+	確定
+	ミケランジェロが1508〜1512年に描いたフレスコ。
+	Fresco painted by Michelangelo in 1508–1512.
+	SCHOOL_OF_ATHENS
+	アテナイの学堂（作品）
+	The School of Athens (work)
+	絵画
+	1511
+	推定
+	ラファエロがヴァチカン宮殿に描いたフレスコ。古典建築の空間を一点透視で描く。
+	Raphael's fresco in the Vatican Palace, depicting classical architecture in one-point perspective.
+	TEMPIETTO
+	テンピエット（作品）
+	Tempietto (work)
+	建築
+	1502
+	推定
+	ブラマンテ設計の小さな円堂。盛期ルネサンス建築の出発点とされる。年は伝統的な着工年。
+	Bramante's small round temple, seen as the start of High Renaissance architecture; year = traditional start date.
+	CALLING_OF_ST_MATTHEW
+	聖マタイの召命（作品）
+	The Calling of Saint Matthew (work)
+	絵画
+	1600
+	確定
+	斜めの一筋の光で召命の瞬間を描いたカラヴァッジョの作。
+	Caravaggio's painting of the moment of calling, lit by a single diagonal beam.
+	BALDACCHINO
+	サン・ピエトロの天蓋（バルダッキーノ）（作品）
+	St. Peter's Baldachin (work)
+	建築
+	1633
+	確定
+	ねじれた柱を持つ青銅の大天蓋。ローマ・バロックの代表作。
+	Great bronze canopy with twisted columns, a key Roman Baroque work.
+	2. エッジ（58件）
+師弟（3）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係の年
+	年確度
+	VERROCCHIO
+	LEONARDO
+	師弟
+	レオナルドはヴェロッキオ工房で修業し、1472年に画家組合に登録された後も工房に属した記録がある。
+	Records place Leonardo in Verrocchio's workshop, remaining there after joining the painters' guild in 1472.
+	1466
+	推定
+	GHIRLANDAIO
+	MICHELANGELO
+	師弟
+	1488年にミケランジェロをギルランダイオ兄弟の工房に弟子入りさせる契約が残る（ヴァザーリ所引）。
+	A 1488 contract apprenticing Michelangelo to the Ghirlandaio brothers is recorded (cited by Vasari).
+	1488
+	確定
+	PERUGINO
+	RAPHAEL
+	師弟
+	ヴァザーリはラファエロがペルジーノの下で学んだと記す。弟子か協力者かは研究者で見方が分かれる。
+	Vasari records that Raphael studied under Perugino; scholars differ on whether he was pupil or associate.
+	1500
+	推定
+	制作（13）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係の年
+	年確度
+	BRUNELLESCHI
+	OSPEDALE_INNOCENTI
+	制作
+	ブルネレスキの設計で1419年に着工。
+	Designed by Brunelleschi, begun 1419.
+	1419
+	確定
+	BRUNELLESCHI
+	FLORENCE_DOME
+	制作
+	1418年の設計競技を経てブルネレスキが建設を指揮した。
+	Brunelleschi directed construction after the 1418 competition.
+	1436
+	確定
+	MASACCIO
+	HOLY_TRINITY_MASACCIO
+	制作
+	マザッチョの作として定説。
+	Attributed to Masaccio by consensus.
+	1427
+	推定
+	VERROCCHIO
+	BAPTISM_OF_CHRIST
+	制作
+	ヴェロッキオ工房の作。
+	Product of Verrocchio's workshop.
+	1475
+	推定
+	LEONARDO
+	BAPTISM_OF_CHRIST
+	制作
+	左端の天使はレオナルドとされる（ヴァザーリ、技術調査も支持）。共同制作。
+	The left angel is attributed to Leonardo (Vasari; supported by technical study). Joint work.
+	1475
+	推定
+	LEONARDO
+	LAST_SUPPER
+	制作
+	ミラノのサンタ・マリア・デッレ・グラツィエ修道院食堂に描いた。
+	Painted in the refectory of Santa Maria delle Grazie, Milan.
+	1498
+	確定
+	LEONARDO
+	MONA_LISA
+	制作
+	レオナルドの作として確定。
+	Securely Leonardo's.
+	1503
+	推定
+	MICHELANGELO
+	SISTINE_CEILING
+	制作
+	ユリウス2世の依頼で1508〜1512年に描いた。
+	Painted 1508–1512 for Julius II.
+	1512
+	確定
+	RAPHAEL
+	SCHOOL_OF_ATHENS
+	制作
+	署名の間の壁画としてラファエロが描いた。
+	Painted by Raphael in the Stanza della Segnatura.
+	1511
+	推定
+	BRAMANTE
+	TEMPIETTO
+	制作
+	ブラマンテの設計。
+	Designed by Bramante.
+	1502
+	推定
+	CARAVAGGIO
+	CALLING_OF_ST_MATTHEW
+	制作
+	サン・ルイジ・デイ・フランチェージ聖堂コンタレッリ礼拝堂のために描いた。
+	Painted for the Contarelli Chapel, San Luigi dei Francesi.
+	1600
+	確定
+	BERNINI
+	BALDACCHINO
+	制作
+	ウルバヌス8世の依頼で1624〜1633年に制作。
+	Made 1624–1633 for Urban VIII.
+	1633
+	確定
+	ABBOT_SUGER
+	SAINT_DENIS_CHOIR
+	制作
+	改築を主導した記録（シュジェール自身の著作）がある。設計者名は不明で、発注者としての制作。
+	Suger's own writings record that he led the rebuilding; the architect is unknown, so this is authorship as patron.
+	1144
+	確定
+	発明（5）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係の年
+	年確度
+	BRUNELLESCHI
+	LINEAR_PERSPECTIVE
+	発明
+	洗礼堂を鏡と穴あき板で描いた実験の記録（マネッティの伝記）がある。
+	Manetti's biography records his experiment painting the Baptistery with a mirror and a pierced panel.
+	1415
+	推定
+	ALBERTI
+	LINEAR_PERSPECTIVE
+	発明
+	『絵画論』（1435）で作図法を初めて文章で定式化した（理論化としての発明）。
+	De pictura (1435) first codified the construction in writing (invention as theory).
+	1435
+	確定
+	BRUNELLESCHI
+	DOUBLE_SHELL_DOME
+	発明
+	仮枠なしの二重殻とヘリンボーン積みの工法を考案した。
+	Devised the double shell and herringbone bonding without centring.
+	1420
+	確定
+	LEONARDO
+	SFUMATO
+	発明
+	スフマートの確立者として美術史で定説。
+	Art history credits Leonardo with establishing sfumato.
+	1480
+	推定
+	CARAVAGGIO
+	TENEBRISM
+	発明
+	一方向の強い光と暗い背景の明暗法の確立者とされる。
+	Credited with establishing strong single-source lighting against darkness.
+	1600
+	推定
+	確立（6）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係の年
+	年確度
+	ABBOT_SUGER
+	GOTHIC
+	確立
+	サン＝ドニの改築がゴシックの始まりとする定説（発注者として）。
+	Consensus dates Gothic's beginning to his rebuilding of Saint-Denis (as patron).
+	1144
+	確定
+	BRUNELLESCHI
+	RENAISSANCE_ARCH
+	確立
+	ルネサンス建築の創始者とする定説。
+	Consensus founder of Renaissance architecture.
+	1419
+	確定
+	MASACCIO
+	RENAISSANCE_PAINTING
+	確立
+	初期ルネサンス絵画の創始者とする定説（ヴァザーリ以来）。
+	Consensus founder of Early Renaissance painting (since Vasari).
+	1425
+	推定
+	LEONARDO
+	HIGH_RENAISSANCE
+	確立
+	ヴァザーリは「第三の様式」（盛期）をレオナルドから始める。
+	Vasari begins the 'third manner' (High Renaissance) with Leonardo.
+	1495
+	推定
+	CARAVAGGIO
+	BAROQUE_PAINTING
+	確立
+	バロック絵画の創始者の一人とする定説（カラッチと並ぶ）。
+	Consensus co-founder of Baroque painting (alongside the Carracci).
+	1600
+	推定
+	BRAMANTE
+	RENAISSANCE_ARCH
+	確立
+	ローマでの盛期ルネサンス建築の創始者とされる（ルネサンス建築を1ノードにまとめたので確立として接続）。
+	Considered the founder of High Renaissance architecture in Rome (connected here because Renaissance architecture is one node).
+	1502
+	推定
+	帰属（13）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係の年
+	年確度
+	DURHAM_CATHEDRAL
+	ROMANESQUE
+	帰属
+	半円アーチと太い柱を持つアングロ・ノルマン・ロマネスクの代表作。
+	Exemplar of Anglo-Norman Romanesque with round arches and massive piers.
+	1133
+	推定
+	SAINT_DENIS_CHOIR
+	GOTHIC
+	帰属
+	ゴシックの最初の作例とする定説。
+	Consensus first Gothic work.
+	1144
+	確定
+	CHARTRES_CATHEDRAL
+	GOTHIC
+	帰属
+	盛期ゴシックの代表作。
+	High Gothic exemplar.
+	1220
+	推定
+	OSPEDALE_INNOCENTI
+	RENAISSANCE_ARCH
+	帰属
+	最初のルネサンス建築とする定説。
+	Consensus first Renaissance building.
+	1445
+	推定
+	TEMPIETTO
+	RENAISSANCE_ARCH
+	帰属
+	盛期ルネサンス建築の典型。
+	Typifies High Renaissance architecture.
+	1502
+	推定
+	HOLY_TRINITY_MASACCIO
+	RENAISSANCE_PAINTING
+	帰属
+	初期ルネサンス絵画の代表作。
+	Key Early Renaissance work.
+	1427
+	推定
+	BAPTISM_OF_CHRIST
+	RENAISSANCE_PAINTING
+	帰属
+	初期ルネサンスのフィレンツェ工房作。
+	Florentine Early Renaissance workshop piece.
+	1475
+	推定
+	LAST_SUPPER
+	HIGH_RENAISSANCE
+	帰属
+	盛期ルネサンスの出発点とされる作。
+	Seen as the starting point of the High Renaissance.
+	1498
+	確定
+	MONA_LISA
+	HIGH_RENAISSANCE
+	帰属
+	盛期ルネサンスの肖像画の代表。
+	Representative High Renaissance portrait.
+	1506
+	推定
+	SISTINE_CEILING
+	HIGH_RENAISSANCE
+	帰属
+	盛期ルネサンスの代表作。
+	High Renaissance masterpiece.
+	1512
+	確定
+	SCHOOL_OF_ATHENS
+	HIGH_RENAISSANCE
+	帰属
+	盛期ルネサンスの代表作。
+	High Renaissance masterpiece.
+	1511
+	推定
+	CALLING_OF_ST_MATTHEW
+	BAROQUE_PAINTING
+	帰属
+	初期バロック絵画の代表作。
+	Key early Baroque painting.
+	1600
+	確定
+	BALDACCHINO
+	BAROQUE_ARCH
+	帰属
+	ローマ・バロックの代表作。
+	Key Roman Baroque work.
+	1633
+	確定
+	系譜（4）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係の年
+	年確度
+	ROMANESQUE
+	GOTHIC
+	系譜
+	ゴシックはロマネスクの石造ヴォールトの構法から発展したとする定説。
+	Consensus: Gothic developed from Romanesque stone-vault construction.
+	1144
+	確定
+	RENAISSANCE_PAINTING
+	HIGH_RENAISSANCE
+	系譜
+	初期から盛期への連続した発展とする定説（ヴァザーリの三段階）。
+	Consensus continuous development from Early to High (Vasari's three stages).
+	1495
+	推定
+	HIGH_RENAISSANCE
+	MANNERISM
+	系譜
+	マニエリスムは盛期ルネサンスの「手法」を引き継ぎ誇張した様式とする定説。
+	Consensus: Mannerism inherited and exaggerated the High Renaissance 'manner'.
+	1520
+	推定
+	RENAISSANCE_ARCH
+	BAROQUE_ARCH
+	系譜
+	バロック建築はルネサンスの古典の語彙を動的に組み替えたとする定説（ヴェルフリン『ルネサンスとバロック』1888）。
+	Consensus: Baroque recombined the Renaissance classical vocabulary dynamically (Wölfflin, Renaissance und Barock, 1888).
+	1600
+	推定
+	実現（10）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係の年
+	年確度
+	RIB_VAULT
+	DURHAM_CATHEDRAL
+	実現
+	身廊が尖頭リブ・ヴォールトで架けられた初期の大規模例。
+	An early large-scale nave covered by pointed rib vaults.
+	1133
+	推定
+	RIB_VAULT
+	SAINT_DENIS_CHOIR
+	実現
+	周歩廊がリブ・ヴォールトで架けられている。
+	Its ambulatory is rib-vaulted.
+	1144
+	確定
+	POINTED_ARCH
+	SAINT_DENIS_CHOIR
+	実現
+	尖頭アーチで柱間の高さをそろえ、壁を窓に置き換えた。
+	Pointed arches equalised bay heights and let windows replace walls.
+	1144
+	確定
+	FLYING_BUTTRESS
+	CHARTRES_CATHEDRAL
+	実現
+	飛び梁が設計当初から構造に組み込まれている。
+	Flying buttresses are integral to the original design.
+	1220
+	推定
+	DOUBLE_SHELL_DOME
+	FLORENCE_DOME
+	実現
+	二重殻・ヘリンボーン積み・仮枠なしで架けられた。
+	Built with double shells, herringbone bonding and no centring.
+	1436
+	確定
+	LINEAR_PERSPECTIVE
+	HOLY_TRINITY_MASACCIO
+	実現
+	一点透視で描かれた最初期の作例。
+	Among the earliest works in one-point perspective.
+	1427
+	推定
+	LINEAR_PERSPECTIVE
+	LAST_SUPPER
+	実現
+	消失点がキリストの頭部に置かれている。
+	The vanishing point sits at Christ's head.
+	1498
+	確定
+	LINEAR_PERSPECTIVE
+	SCHOOL_OF_ATHENS
+	実現
+	古典建築の空間を一点透視で構成している。
+	Classical architecture composed in one-point perspective.
+	1511
+	推定
+	SFUMATO
+	MONA_LISA
+	実現
+	スフマートの代表的作例。
+	The classic example of sfumato.
+	1506
+	推定
+	TENEBRISM
+	CALLING_OF_ST_MATTHEW
+	実現
+	一筋の光と暗い背景で場面を構成している。
+	Composed with a single beam of light against darkness.
+	1600
+	確定
+	可能にした（4）
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係の年
+	年確度
+	RIB_VAULT
+	GOTHIC
+	可能にした
+	荷重を柱へ集めることで壁を薄くできた。
+	Concentrating loads on piers allowed thinner walls.
+	1144
+	確定
+	POINTED_ARCH
+	GOTHIC
+	可能にした
+	横に押す力を減らし、柱間の高さを自由にした。
+	Reduced outward thrust and freed bay heights.
+	1144
+	確定
+	FLYING_BUTTRESS
+	GOTHIC
+	可能にした
+	横に押す力を外へ逃がし、さらに高く薄い壁と大窓を可能にした。
+	Carried thrust outward, enabling taller, thinner walls and huge windows.
+	1180
+	推定
+	LINEAR_PERSPECTIVE
+	RENAISSANCE_PAINTING
+	可能にした
+	絵を「窓の向こうの空間」として構成する前提になった（設計メモの例）。
+	Became the basis for composing the picture as space through a window (the design memo's example).
+	1425
+	推定
+	
+
+内訳: 師弟3・制作13・発明5・確立6・帰属13・系譜4・実現10・可能にした4＝58件。
+3. 見送り・保留
+見送り（線を引かない）
+* GOTHIC → RENAISSANCE_ARCH（系譜）: ルネサンス建築はゴシックを継がず、古代ローマへ回帰した。継承でなく断絶なので引かない。
+* LEONARDO ↔ RAPHAEL／MICHELANGELO（直接の線）: 『アテナイの学堂』のプラトンがレオナルドの顔とされる話、ラファエロがレオナルドの構図を学んだ話などは「影響」なので、依頼どおり引かない。両者は HIGH_RENAISSANCE を経由して並ぶ。
+* FLORENCE_DOME → RENAISSANCE_ARCH（帰属）: 尖頭形の八角ドームはゴシック的な形で、施工技術と頂塔（ランタン）が新しい。帰属は研究者で分かれるので保留ではなく見送りにし、ドームは技法と人物の線だけでつなぐ。
+* SFUMATO → HIGH_RENAISSANCE（可能にした）: 様式の前提とまでは言えない。作品への実現だけにした。
+* MANNERISM → BAROQUE_PAINTING（系譜）: バロックはマニエリスムへの反発の面が強く、継承とは言いにくい。
+保留（次ラウンドや他依頼と合わせて判断）
+* 古代ローマ建築（W-396 なぎの様式ノード）→ ROMANESQUE／RENAISSANCE_ARCH（系譜）: 両方とも定説として引ける本命。W-396 の id が決まってから接続する。
+* ROMAN_CONCRETE の喪失と DOUBLE_SHELL_DOME: パンテオン（125）の後、ブルネレスキはパンテオンを実測したと伝わるが、コンクリートではなく煉瓦で架けた。「再発明」ではないので ROMAN_CONCRETE からの線は引かず、断絶のまま残すのが正直。
+* レオナルドの土木（ミラノの運河のマイター式閘門扉、1497年頃）: レオナルドの考案とする説は有力だが議論がある。発明の線は保留。W-398（みお）の材料・構造の範囲とも重なる。
+* レオナルドの解剖素描: このグループ（建築／土木／絵画）に入る技法として立てにくい。「数と法則」側の生物・医学グループとの地図間の橋として検討する価値はある。
+* ヴィトルウィウス的人体図（1490頃）: 古代のヴィトルウィウス『建築十書』（W-396 側）との橋になるが、作品→作品の種別がないので保留。
+* GIOTTO: 人物ノードだけ入れたが、ゴシック絵画／プロト・ルネサンスの様式ノードがないので線がない。師弟（チマブーエ→ジョット）はヴァザーリの逸話で記録が弱いので引かない。次ラウンドで「国際ゴシック」「プロト・ルネサンス」を立てるなら接続する。
+* VERROCCHIO → PERUGINO（師弟）: ヴァザーリの記述はあるが確度が低い。
+* フレスコ技法（ブオン・フレスコ）: 古代からある技法で W-396 と重なりうる。『最後の晩餐』がフレスコでなかったため傷んだ、という「技法の失敗」の話はエポックの物語として使える。
+* 油彩技法（ファン・エイク、1430年代）: 北方ルネサンスを含めるかの範囲判断が要る。
+4. エポック候補
+* 1144 SAINT_DENIS_CHOIR: 「シュジェールは『光こそ神』と考え、壁を窓に変えた。石の天井をリブで支える工夫が、ゴシックの大聖堂を空へ伸ばしていく。」
+* 1415 LINEAR_PERSPECTIVE: 「ブルネレスキは板に穴をあけ、鏡越しに洗礼堂を覗かせた。描いた絵と本物がぴたりと重なり、絵は『窓』になった。」
+* 1436 FLORENCE_DOME: 「誰も架け方を知らなかった直径45mの穴に、ブルネレスキは木の仮枠なしでドームを架けた。パンテオンから1300年ぶりの大ドームだった。」
+* 1452 LEONARDO（同年複数可）: 「ヴィンチ村に生まれた少年は、やがてヴェロッキオの工房で天使を一人描き、師を驚かせたと伝えられる。」
+* 1498 LAST_SUPPER: 「すべての線がキリストの頭に集まる。ただしレオナルドは乾いた壁に描いたため、名作は完成直後から剥がれ始めた。」
+* 1512 SISTINE_CEILING: 「本人は自分を彫刻家だと言い張ったミケランジェロが、4年かけて天井一面を描き切った。」
+* 1600 CALLING_OF_ST_MATTHEW: 「暗がりに一筋の光が差し込み、徴税人が顔を上げる。カラヴァッジョの光がバロックを開いた。」
+5. 未確認事項
+* 年はすべて記憶による値で、一次文献・Wikipedia との照合は未実施（このセッションから Wikipedia に接続できない）。特に様式の始まりの年（ROMANESQUE 1000、RENAISSANCE_PAINTING 1425、HIGH_RENAISSANCE 1495、MANNERISM 1520、BAROQUE 1600）は慣用の区切りで、推定としている。
+* DESIGN.md（main、2026-12-15 時点）とシード3件（GREAT_PYRAMID／ROMAN_CONCRETE／PANTHEON）を確認し、重複はない。リポジトリのノード CSV そのものは読めていない（ファイル名不明）。

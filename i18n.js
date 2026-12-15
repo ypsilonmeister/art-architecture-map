@@ -176,6 +176,7 @@ const GROUP_LABELS = {
 
 const CONF_LABELS = {
   '確実': { ja: '確実', en: 'Verified' },
+  '確定': { ja: '確定', en: 'Verified' },
   '推定': { ja: '推定', en: 'Estimated' },
   'プロジェクト': { ja: 'プロジェクト', en: 'Project' },
   '表示用ハブ': { ja: '表示用ハブ', en: 'Display hub' },
