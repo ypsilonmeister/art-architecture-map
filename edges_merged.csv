@@ -471,3 +471,31 @@ STRUCTURAL_IRON,INDUSTRIAL_CIVIL_ENG,可能にした,鋳鉄・錬鉄を構造材
 HYDRAULIC_LIME,INDUSTRIAL_CIVIL_ENG,可能にした,水中で硬化するモルタルの再発明が、港湾や運河など産業革命期の土木工事を可能にした。,手動,1779,推定,The reinvention of mortar that hardens under water made possible the harbor and canal works of the industrial era.
 BROOKLYN_BRIDGE,INDUSTRIAL_CIVIL_ENG,帰属,鋼線ケーブルの吊橋として、産業革命期に発達した鉄と鋼の土木技術の到達点に位置する。,手動,1883,確定,"As a steel-wire suspension bridge, it stands as a culmination of the iron-and-steel civil engineering of the industrial era."
 AKASHI_KAIKYO_BRIDGE,MODERN_MEGA_INFRA,帰属,中央支間長1991mの大海峡を横断する吊橋として、現代大規模インフラ土木の代表作。,手動,1998,確定,"A strait-crossing suspension bridge with a 1991 m main span, it is a representative work of modern mega-infrastructure civil engineering."
+MEGALITHIC_TRILITHON,PREHISTORIC_MEGALITH_STYLE,可能にした,巨石の立柱・横架構法が各地のドルメンや環状列石などの先史巨石記念物建築を可能にした。,W-432,-9000,推定,Megalithic post-and-lintel engineering made prehistoric standing-stone monuments possible.
+GOBEKI_TEPE,PREHISTORIC_MEGALITH_STYLE,帰属,ギョベクリ・テペは先史巨石記念物建築の最初期かつ最古級の遺構である。,W-432,-9500,推定,Göbekli Tepe represents the earliest known monument of prehistoric megalithic architecture.
+MEGALITHIC_TRILITHON,GOBEKI_TEPE,実現,T字型石灰岩柱の彫り出しと立柱構法がギョベクリ・テペの円形聖域を実現した。,W-432,-9500,推定,Carved limestone megalithic pillar erection realized the enclosures of Göbekli Tepe.
+DOLMEN_POULNABRONE,PREHISTORIC_MEGALITH_STYLE,帰属,ドルメン（支石墓）群は新石器時代の先史巨石記念物建築を代表する墓制である。,W-432,-4200,推定,Dolmens are a characteristic funerary monument type of prehistoric megalithic architecture.
+MEGALITHIC_TRILITHON,DOLMEN_POULNABRONE,実現,巨大な天井石を複数の立石で支える巨石構法がドルメンの構築を実現した。,W-432,-4200,推定,Megalithic capstone-and-orthostat construction realized Neolithic dolmens.
+STONEHENGE_MONUMENT,PREHISTORIC_MEGALITH_STYLE,帰属,ストーンヘンジは先史巨石記念物建築の天文・祭祀空間における到達点である。,W-432,-2500,推定,Stonehenge stands as the culminating monument of prehistoric megalithic architecture.
+MEGALITHIC_TRILITHON,STONEHENGE_MONUMENT,実現,ほぞ継ぎを用いたトリリトン巨石構法がストーンヘンジの環状列石を実現した。,W-432,-2500,推定,Mortise-and-tenon megalithic trilithon construction realized Stonehenge.
+MUDBRICK_MASONRY,CATALHOYUK_SETTLEMENT,実現,日干し泥土煉瓦の組積構法がチャタル・ヒュユクの重層密集集落を実現した。,W-432,-7100,推定,Mudbrick masonry realized the dense multi-house settlement of Çatalhöyük.
+MUDBRICK_MASONRY,TELL_ES_SULTAN_JERICHO,実現,石積みと日干し煉瓦の併用構法がジェリコの初期防御壁と石塔を実現した。,W-432,-8000,推定,Stone and mudbrick masonry realized the Neolithic defensive walls and tower of Jericho.
+PIT_DWELLING_TECH,JOMON_SETTLEMENT_ARCH,可能にした,竪穴住居構法の定着が寒冷・温暖双方に適応した縄文集落・掘立柱建築の発展を可能にした。,W-432,-3900,推定,Pit-dwelling construction enabled long-term sedentary Jōmon settlement architecture.
+PIT_DWELLING_TECH,SANNAI_MARUYAMA,実現,竪穴住居と大型掘立柱の併用技術が三内丸山遺跡の大規模長期集落を実現した。,W-432,-3900,推定,Pit-dwelling and raised-pillar timber techniques realized the Sannai-Maruyama settlement.
+SANNAI_MARUYAMA,JOMON_SETTLEMENT_ARCH,帰属,三内丸山遺跡は縄文集落・掘立柱建築の規模と構造を示す代表例である。,W-432,-3900,推定,Sannai-Maruyama is the flagship archaeological site of Jōmon settlement architecture.
+JOMON_SETTLEMENT_ARCH,YAYOI_MOATED_SETTLEMENT,系譜,縄文時代の竪穴・掘立柱建築の伝統を基盤に、大陸渡来の環濠・高床倉を取り入れて弥生環濠集落へと展開した。,W-432,-300,推定,Yayoi moated settlements built upon Jōmon pit-dwelling traditions while adding defensive ditches and raised granaries.
+YOSHINOGARI_SITE,YAYOI_MOATED_SETTLEMENT,帰属,吉野ヶ里遺跡は弥生環濠集落・高床建築の全体像を伝える代表遺構である。,W-432,-300,推定,Yoshinogari Site is the premier monument of Yayoi moated settlement architecture.
+PIT_DWELLING_TECH,YOSHINOGARI_SITE,実現,竪穴住居構法と高床木造構法の併用が吉野ヶ里遺跡の居住域・倉庫域を実現した。,W-432,-300,推定,Pit-dwelling and raised-timber building realized the residential and storage zones of Yoshinogari.
+MUDBRICK_MASONRY,MESOPOTAMIAN_ZIGGURAT_ARCH,可能にした,日干し煉瓦の大量生産と組積技法が、石材の乏しいメソポタミアで巨大なジッグラト建築を可能にした。,W-432,-3000,推定,Mudbrick masonry enabled monumental stepped ziggurat construction in stone-scarce Mesopotamia.
+IRRIGATION_CANAL_TECH,MESOPOTAMIAN_ZIGGURAT_ARCH,可能にした,大河灌漑・治水土木による都市余剰と地盤整備がメソポタミアの聖塔・都市建築を可能にした。,W-432,-3000,推定,Large-scale river irrigation supported the urban surpluses behind Mesopotamian ziggurat architecture.
+MUDBRICK_MASONRY,ZIGGURAT_OF_UR,実現,日干し煉瓦の芯材と焼成煉瓦の防水外装構法がウルの大ジッグラトを実現した。,W-432,-2100,推定,Mudbrick core masonry clad in baked brick realized the Great Ziggurat of Ur.
+ZIGGURAT_OF_UR,MESOPOTAMIAN_ZIGGURAT_ARCH,帰属,ウルの大ジッグラトはメソポタミア・ジッグラト建築の現存最良の代表作である。,W-432,-2100,推定,The Great Ziggurat of Ur is the quintessential monument of Mesopotamian ziggurat architecture.
+GRID_URBAN_DRAINAGE,INDUS_VALLEY_URBAN_ARCH,可能にした,格子状街路と焼成煉瓦下水道の計画土木技術がインダス文明の衛生的な煉瓦都市建築を可能にした。,W-432,-2600,推定,Grid street planning and covered brick drainage enabled Indus Valley urban architecture.
+GRID_URBAN_DRAINAGE,MOHENJO_DARO_CITY,実現,直交街路・公共浴場・暗渠排水の統合土木技術がモヘンジョ＝ダロの計画都市を実現した。,W-432,-2500,推定,Integrated grid planning and brick sewer engineering realized the planned city of Mohenjo-daro.
+MOHENJO_DARO_CITY,INDUS_VALLEY_URBAN_ARCH,帰属,モヘンジョ＝ダロはインダス文明焼成煉瓦都市建築を象徴する代表都市である。,W-432,-2500,推定,Mohenjo-daro is the flagship urban monument of Indus Valley architecture.
+KNOSSOS_PALACE,MINOAN_PALACE_ARCH,帰属,クノッソス宮殿はミノア宮殿建築様式の複雑かつ洗練された空間構成を代表する遺構である。,W-432,-1900,推定,The Palace of Knossos is the defining monument of Minoan palace architecture.
+MINOAN_PALACE_ARCH,MYCENAEAN_CITADEL_ARCH,系譜,クレタ島のミノア宮殿建築の石工・壁画・列柱技術がギリシャ本土のミケーネ巨石城塞建築へと継承された。,W-432,-1400,推定,Minoan palace craftsmanship and architectural forms influenced Mycenaean citadel architecture on mainland Greece.
+ASHLAR_CYCLOPEAN,MYCENAEAN_CITADEL_ARCH,可能にした,巨石積（サイクロピアン・メーソンリー）の石造構法がミケーネの堅固な城塞建築を可能にした。,W-432,-1400,推定,Cyclopean stone masonry enabled the fortified citadels of Mycenaean Greece.
+ASHLAR_CYCLOPEAN,LION_GATE_MYCENAE,実現,巨石まぐさと持ち送り軽減三角形の構法がミケーネの獅子門と城壁を実現した。,W-432,-1250,推定,Cyclopean masonry and a corbeled relieving triangle realized the Lion Gate of Mycenae.
+LION_GATE_MYCENAE,MYCENAEAN_CITADEL_ARCH,帰属,ミケーネの獅子門と城壁はミケーネ巨石城塞建築様式を象徴する記念碑である。,W-432,-1250,推定,The Lion Gate is the iconic monument of Mycenaean citadel architecture.
+MYCENAEAN_CITADEL_ARCH,GREEK_ARCHAIC_ARCH,系譜,ミケーネ城塞のメガロン平面と石造技術は、暗黒時代を経てアルカイック期ギリシャ神殿建築へと継承された。,W-432,-700,推定,Mycenaean megaron plans and stone-building traditions carried into Archaic Greek temple architecture.
