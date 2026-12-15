@@ -1,0 +1,62 @@
+﻿W-410｜中国絵画の画家と作品
+W-409との統合用提案。様式3件は帰属先を確保する暫定ID。W-409の同義ノードが採用されたら置換し重複登録しない。wiki列は実在を確認した専用ページだけ記載し、空欄には所蔵館の資料を別途添付。人物画の作者伝承と現存本の制作を区別する。
+① ノード一覧（TSV）
+id        名前        分野        種別        一言        年        年確度        英語名        英語説明        wikiリンク
+GU_KAIZHI        顧愷之        絵画        人物        東晋の人物画の大家。344・345頃の説があり345を採用。現存女史箴図の作者とは確定しない。 [1]        345        推定        Gu Kaizhi        Eastern Jin figure painter, born c.344–345; authorship of the extant Admonitions scroll is uncertain.        https://en.wikipedia.org/wiki/Gu_Kaizhi
+FAN_KUAN        范寛        絵画        人物        北宋の巨碑的山水画家。故宮の生年推定ca.950を採用。 [2]        950        推定        Fan Kuan        Northern Song monumental landscape painter, born c.950 according to NPM.        https://en.wikipedia.org/wiki/Fan_Kuan
+GUO_XI        郭熙        絵画        人物        北宋宮廷画家。故宮はca.1023、メトはca.1000とするため前者採用。 [2,3]        1023        推定        Guo Xi        Northern Song court painter; NPM dates birth c.1023, Met c.1000; former adopted.        https://en.wikipedia.org/wiki/Guo_Xi
+LI_TANG        李唐        絵画        人物        北宋末から南宋初の画家。1049頃・1070頃などの説があり故宮展の1049を採用。 [2]        1049        推定        Li Tang        Painter active across the Song transition; birth estimates vary, c.1049 from NPM adopted.        https://en.wikipedia.org/wiki/Li_Tang_(painter)
+ZHAO_MENGFU        趙孟頫        絵画        人物        書と絵を統合し元代文人画の新展開を主導した。 [4]        1254        確定        Zhao Mengfu        Led the Yuan reorientation of painting through calligraphic brushwork.        https://en.wikipedia.org/wiki/Zhao_Mengfu
+HUANG_GONGWANG        黄公望        絵画        人物        元末四大家の一人。山水の筆墨表現を発展。 [5]        1269        確定        Huang Gongwang        One of the Four Masters of the late Yuan; developed expressive landscape brushwork.        https://en.wikipedia.org/wiki/Huang_Gongwang
+NI_ZAN        倪瓚        絵画        人物        元末四大家の一人。簡潔な構図と疎らな樹木による山水。 [6]        1306        確定        Ni Zan        Late Yuan master known for sparse landscape compositions.        https://en.wikipedia.org/wiki/Ni_Zan
+WANG_MENG        王蒙        絵画        人物        元末四大家の一人。生年はメトのca.1308を採用。 [7]        1308        推定        Wang Meng        Late Yuan master, born c.1308 per the Met.        https://en.wikipedia.org/wiki/Wang_Meng_(painter)
+ADMONITIONS_SCROLL        女史箴図（大英博物館本）        絵画        作品        絹本の教訓的な人物画巻。現存本は6〜8世紀とされるため650を代理値とする。 [1]        650        推定        Admonitions Scroll (British Museum version)        Didactic figure handscroll on silk; surviving version dated to the sixth–eighth centuries, represented by 650.        https://en.wikipedia.org/wiki/Admonitions_Scroll
+TRAVELERS_MOUNTAINS_STREAMS        谿山行旅図        絵画        作品        范寛の署名が確認された山水画。年記なし、1000頃を代理値にする。 [2,8]        1000        推定        Travelers Among Mountains and Streams        Fan Kuan's signed monumental landscape; no dated inscription, c.1000 proxy.        
+EARLY_SPRING_GUO_XI        早春図        絵画        作品        郭熙の署名と壬子年の年記。雲霧に包まれた巨大な山。 [3]        1072        確定        Early Spring        Guo Xi's signed and dated landscape of mist-enveloped mountains.        
+WIND_IN_PINES_LI_TANG        万壑松風図        絵画        作品        李唐の年記作。そびえる岩山と松の精緻な描写。 [2]        1124        確定        Wind in Pines Among a Myriad Valleys        Li Tang's dated landscape of rocky peaks and pines.        
+QIAO_HUA_AUTUMN        鵲華秋色図        絵画        作品        趙孟頫が友人周密のために描いた山水巻。 [9]        1295        確定        Autumn Colors on the Qiao and Hua Mountains        Landscape scroll Zhao painted for his friend Zhou Mi.        
+TWIN_PINES_LEVEL_DISTANCE        双松平遠図        絵画        作品        書法の筆使いで山水を再構成した作品。メトのca.1310。 [10]        1310        推定        Twin Pines, Level Distance        Landscape recast in calligraphic brushwork, dated c.1310 by the Met.        
+FUCHUN_MOUNTAINS        富春山居図（無用師巻）        絵画        作品        黄公望の代表的山水巻。故宮所蔵部分は1350年完成と記録。 [11]        1350        確定        Dwelling in the Fuchun Mountains (Master Wuyong Scroll)        Huang's landmark landscape handscroll; NPM dates completion to 1350.        https://en.wikipedia.org/wiki/Dwelling_in_the_Fuchun_Mountains
+WOODS_VALLEYS_MOUNT_YU        虞山林壑図        絵画        作品        倪瓚晩年の山水。メトの年記作。 [6]        1372        確定        Woods and Valleys of Mount Yu        Ni Zan's dated late landscape.        
+SIMPLE_RETREAT_WANG_MENG        素庵図        絵画        作品        王蒙の山水。元末明初、メトのca.1370。 [7]        1370        推定        Simple Retreat        Wang Meng's landscape of a secluded dwelling, c.1370.        
+EARLY_CHINESE_FIGURE_PAINTING        中国古代人物画        絵画        様式        漢から唐にかけての人物画伝統のうち東晋の画史的展開を代表する代理値。 [1]        300        推定        Early Chinese figure painting        Early Chinese figure-painting tradition, anchored to its Eastern Jin development.        
+NORTHERN_SONG_LANDSCAPE        北宋巨碑的山水画        絵画        様式        10世紀に独立した山水が北宋で巨大な山の構図に成熟。960は王朝開始を代理値にしたもの。 [12]        960        推定        Northern Song monumental landscape        Monumental landscape matured in the Northern Song; 960 is a dynastic anchor.        
+YUAN_LITERATI_LANDSCAPE        元代文人山水画        絵画        様式        元代初期の文人による筆墨・書法を重視した山水の展開。年は時期の代理値。 [4,12]        1280        推定        Yuan literati landscape        Yuan scholar landscapes emphasizing expressive calligraphic brushwork; approximate onset.        https://en.wikipedia.org/wiki/Southern_School
+② エッジ一覧（TSV）
+始点        終点        種別        根拠        関係年        年確度        英語根拠
+FAN_KUAN        TRAVELERS_MOUNTAINS_STREAMS        制作        故宮が真筆として認める署名作。 [8]        1000        推定        NPM accepts the signed work as authentic.
+GUO_XI        EARLY_SPRING_GUO_XI        制作        署名と1072年の年記あり。 [3]        1072        確定        Signed and dated 1072.
+LI_TANG        WIND_IN_PINES_LI_TANG        制作        故宮の1124年の年記作。 [2]        1124        確定        NPM identifies the dated work.
+ZHAO_MENGFU        QIAO_HUA_AUTUMN        制作        故宮が趙孟頫の1295年作として記録。 [9]        1295        確定        NPM identifies Zhao's 1295 work.
+ZHAO_MENGFU        TWIN_PINES_LEVEL_DISTANCE        制作        メトが趙孟頫作として収蔵。 [10]        1310        推定        Met attributes the work to Zhao.
+HUANG_GONGWANG        FUCHUN_MOUNTAINS        制作        故宮の作品記録に黄公望と1350年。 [11]        1350        確定        NPM records Huang and completion in 1350.
+NI_ZAN        WOODS_VALLEYS_MOUNT_YU        制作        メトの倪瓚年記作。 [6]        1372        確定        Met's dated Ni Zan work.
+WANG_MENG        SIMPLE_RETREAT_WANG_MENG        制作        メトの王蒙作、1370頃。 [7]        1370        推定        Met's Wang Meng work dated c.1370.
+ADMONITIONS_SCROLL        EARLY_CHINESE_FIGURE_PAINTING        帰属        古い人物画の線描伝統の現存例。 [1]        650        推定        Surviving example of early linear figure painting.
+TRAVELERS_MOUNTAINS_STREAMS        NORTHERN_SONG_LANDSCAPE        帰属        故宮の北宋山水三大名品。 [2]        1000        推定        One of NPM's three major Northern Song landscapes.
+EARLY_SPRING_GUO_XI        NORTHERN_SONG_LANDSCAPE        帰属        故宮の北宋巨碑的山水の代表作。 [3]        1072        確定        NPM identifies a monumental Northern Song masterpiece.
+WIND_IN_PINES_LI_TANG        NORTHERN_SONG_LANDSCAPE        帰属        故宮の北宋山水三大名品の一つ。 [2]        1124        確定        One of NPM's three major Northern Song landscapes.
+ZHAO_MENGFU        YUAN_LITERATI_LANDSCAPE        確立        メトが元代の新しい書画の方向の主導者と位置づける。 [4]        1295        推定        Met identifies Zhao as the principal architect of the Yuan reorientation.
+QIAO_HUA_AUTUMN        YUAN_LITERATI_LANDSCAPE        帰属        文人同士のための山水巻。 [4,9]        1295        確定        Landscape made within a scholar-official friendship.
+TWIN_PINES_LEVEL_DISTANCE        YUAN_LITERATI_LANDSCAPE        帰属        書法により山水表現を転換する代表例。 [10]        1310        推定        Exemplifies the calligraphic redirection of landscape.
+FUCHUN_MOUNTAINS        YUAN_LITERATI_LANDSCAPE        帰属        道教の友人と共有した隠逸の山水。 [11]        1350        確定        Scholar landscape expressing an ideal of reclusion.
+WOODS_VALLEYS_MOUNT_YU        YUAN_LITERATI_LANDSCAPE        帰属        元末文人画の倪瓚の様式の晩年作。 [6]        1372        確定        Late example of Ni Zan's Yuan literati idiom.
+SIMPLE_RETREAT_WANG_MENG        YUAN_LITERATI_LANDSCAPE        帰属        元末の文人山水の伝統を明初に実現。 [7]        1370        推定        Continues the Yuan scholar-landscape idiom at the dynastic transition.
+③ エポック候補（2件）
+1072 EARLY_SPRING_GUO_XI：雲が山を隠し、また姿を現す。墨が大地の呼吸を描く。1350 FUCHUN_MOUNTAINS：四年の筆跡が一巻に重なり、山水は風景から心の居場所へと広がる。
+④ 保留・見送り
+顧愷之→女史箴図の制作線は作者未確定のため引かない。顧愷之は孤立を許容し、W-409側の確立関係の検討に委ねる。范寛・郭熙・李唐を直接師弟にしない。北宋山水→元文人山水の系譜は宮廷画と文人画の区別があり単純に結ばない。中国山水→既存SUIBOKU_GAもW-409側の定義・時期と合わせて検討。wiki専用ページが確認できない行は空欄（所蔵館資料優先）。
+根拠資料
+[1] British Museum寄稿 https://smarthistory.org/admonitions-scroll-gu-kaizhi/ ; https://www.si.edu/object/admonitions-scroll-jan-stuart%3Asiris_sil_1035751
+[2] 国立故宮博物院 https://www.npm.gov.tw/Exhibition-Content.aspx?l=2&sno=04011674
+[3] 国立故宮博物院 https://digitalarchive.npm.gov.tw/Collection/Detail/47?dep=P ; Met https://www.metmuseum.org/art/collection/search/40002
+[4] Met https://www.metmuseum.org/exhibitions/listings/2010/yuan-revolution
+[5] Met https://www.metmuseum.org/art/collection/search/45683
+[6] Met https://www.metmuseum.org/art/collection/search/45636
+[7] Met https://www.metmuseum.org/art/collection/search/39550
+[8] 国立故宮博物院 https://www.npm.gov.tw/Exhibition-Content.aspx?l=2&sno=04006295 ; https://digitalarchive.npm.gov.tw/Collection/Detail/1195?dep=P
+[9] 国立故宮博物院 https://digitalarchive.npm.gov.tw/Collection/Detail/909?dep=P
+[10] Met https://www.metmuseum.org/art/collection/search/40508
+[11] 国立故宮博物院 https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=1194
+[12] Met https://www.metmuseum.org/essays/landscape-painting-in-chinese-art ; https://www.metmuseum.org/de/essays/northern-song-dynasty-960-1127
+構造検証：正本234ノード（5b9942b1a093d2eba1a475e018a4a50d8d47de3b）、新規20ノード、18エッジ、ID・重複・型・端点の機械検査エラー0。顧愷之のみ意図的孤立。repo未変更。
