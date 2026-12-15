@@ -4479,6 +4479,26 @@
    "nobel": null,
    "nobel_en": null,
    "desc_en": "Giotto's fresco cycle in the chapel in Padua, consecrated in 1305, telling stories with solid, weighty figures."
+  },
+  {
+   "id": "ALTAMIRA_CAVE",
+   "name": "アルタミラ洞窟の壁画（作品）",
+   "field": "絵画",
+   "group": "絵画",
+   "desc": "スペイン北部の洞窟の天井に描かれた野牛の群れ。赤と黒の顔料で、岩の膨らみそのものを体の丸みに使った旧石器時代の絵画。",
+   "year": -15000,
+   "yearConf": "推定",
+   "source": "手動",
+   "step": 1,
+   "wiki": "https://ja.wikipedia.org/wiki/アルタミラ洞窟",
+   "wiki_en": "https://en.wikipedia.org/wiki/Cave_of_Altamira",
+   "field_en": null,
+   "name_en": "Altamira Cave Paintings",
+   "epoch": "洞窟の天井いっぱいに、野牛の群れが描かれた。岩の膨らみを体の丸みに使い、赤と黒の顔料で息づかせた絵は、文字よりはるか前に人が「見ること」を手に入れた証しである。発見は1879年。あまりの完成度に、長く贋作と疑われた。",
+   "epoch_en": "Across a cave ceiling, a herd of bison was painted — the bulges of the rock used as the roundness of their bodies, brought to life in red and black pigment. Long before writing, humans had already learned to see. Found in 1879, it was so accomplished that it was long suspected to be a forgery.",
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A herd of bison painted on a cave ceiling in northern Spain, in red and black pigment, using the bulges of the rock itself as the roundness of the animals. Palaeolithic painting."
   }
  ],
  "edges": [
