@@ -1,7 +1,35 @@
-// 英語版（i18n）の文字列定義と純関数群（DOM / three.js 非依存）
+// 様式と人の関連地図の設定: 色・線種・文案・ラベルはここに寄せ、描画エンジンは engine/ (map-engine) が持つ。
+export const PLAY_STEP = 25;
+export const EDGE_DEFAULT = '系譜';
+export const EDGE_DIMMED = '帰属';
 
-export const LANGS = ['ja', 'en'];
+export const GROUP_COLORS = {
+  '数学': 0x4da3ff,
+  '物理': 0xffb84d,
+  '化学': 0x7dd87d,
+  'プロジェクト': 0xff7dd8,
+  'ハブ': 0xd8d8d8,
+  '数秘術': 0xc96f4a,
+  '計測・実験': 0xf2e394,
+  '技術': 0x9d6bff,
+  '建築': 0xffa26b,
+  '土木': 0x8fb8dd,
+  '絵画': 0xf28bb4,
+};
+
+export const EDGE_STYLES = {
+  '師弟':     { color: 0xffd166, opacity: 0.9,  dash: null,   guideWidth: 5, guideDash: null,   lineStyle: 'solid' },
+  '制作':     { color: 0xe8eaf2, opacity: 0.85, dash: null,   guideWidth: 4, guideDash: null,   lineStyle: 'solid' },
+  '発明':     { color: 0x6ee7d8, opacity: 0.85, dash: null,   guideWidth: 4, guideDash: null,   lineStyle: 'solid' },
+  '確立':     { color: 0xf28bb4, opacity: 0.85, dash: null,   guideWidth: 4, guideDash: null,   lineStyle: 'solid' },
+  '帰属':     { color: 0xb39ddb, opacity: 0.65, dash: [3, 2], guideWidth: 3, guideDash: [3, 2], lineStyle: 'dashed' },
+  '系譜':     { color: 0x8fb8dd, opacity: 0.8,  dash: null,   guideWidth: 4, guideDash: null,   lineStyle: 'solid' },
+  '実現':     { color: 0xffa26b, opacity: 0.85, dash: null,   guideWidth: 4, guideDash: null,   lineStyle: 'solid' },
+  '可能にした': { color: 0x7dd87d, opacity: 0.7,  dash: [4, 2], guideWidth: 3, guideDash: [4, 2], lineStyle: 'dashed' },
+};
+
 export const STORAGE_KEY = 'art-architecture-map:lang';
+
 export const EN_GUIDE_CHARS_PER_SEC = 16;
 
 export const STRINGS = {
@@ -133,7 +161,7 @@ export const STRINGS = {
   },
 };
 
-const TYPE_LABELS = {
+export const TYPE_LABELS = {
   '師弟': { ja: '師弟', en: 'Mentorship' },
   '制作': { ja: '制作', en: 'Created' },
   '発明': { ja: '発明', en: 'Invented' },
@@ -144,7 +172,7 @@ const TYPE_LABELS = {
   '可能にした': { ja: '可能にした', en: 'Enabled' },
 };
 
-const GROUP_LABELS = {
+export const GROUP_LABELS = {
   '数学': { ja: '数学', en: 'Math' },
   '物理': { ja: '物理', en: 'Physics' },
   '化学': { ja: '化学', en: 'Chemistry' },
@@ -158,111 +186,10 @@ const GROUP_LABELS = {
   '絵画': { ja: '絵画', en: 'Painting' },
 };
 
-const CONF_LABELS = {
+export const CONF_LABELS = {
   '確実': { ja: '確実', en: 'Verified' },
   '確定': { ja: '確定', en: 'Verified' },
   '推定': { ja: '推定', en: 'Estimated' },
   'プロジェクト': { ja: 'プロジェクト', en: 'Project' },
   '表示用ハブ': { ja: '表示用ハブ', en: 'Display hub' },
 };
-
-function assertLang(lang) {
-  if (!Object.hasOwn(STRINGS, lang)) {
-    throw new Error(`Unknown language: ${String(lang)}`);
-  }
-}
-
-export function pickLang({ saved, browser } = {}) {
-  if (saved === 'ja' || saved === 'en') return saved;
-  if (typeof browser === 'string' && /^en(?:-|$)/i.test(browser.trim())) return 'en';
-  return 'ja';
-}
-
-export function t(lang, key, ...args) {
-  assertLang(lang);
-  const table = STRINGS[lang];
-  if (!Object.hasOwn(table, key)) {
-    throw new Error(`Unknown i18n key: ${String(key)}`);
-  }
-  const val = table[key];
-  return typeof val === 'function' ? val(...args) : val;
-}
-
-export function typeLabel(lang, type) {
-  assertLang(lang);
-  if (!Object.hasOwn(TYPE_LABELS, type)) {
-    throw new Error(`Unknown edge type: ${String(type)}`);
-  }
-  return TYPE_LABELS[type][lang];
-}
-
-export function groupLabel(lang, group) {
-  assertLang(lang);
-  if (!Object.hasOwn(GROUP_LABELS, group)) {
-    throw new Error(`Unknown group: ${String(group)}`);
-  }
-  return GROUP_LABELS[group][lang];
-}
-
-export function confLabel(lang, conf) {
-  assertLang(lang);
-  if (!Object.hasOwn(CONF_LABELS, conf)) {
-    throw new Error(`Unknown yearConf: ${String(conf)}`);
-  }
-  return CONF_LABELS[conf][lang];
-}
-
-export function sourceLabel(lang, source) {
-  assertLang(lang);
-  if (source === null || source === undefined || source === '') return '';
-  const s = String(source);
-  if (lang === 'ja') return s;
-  return s.replace(/(\d{4}-\d{2}-\d{2})補遺/g, '$1 addendum');
-}
-
-export function nodeText(lang, n) {
-  assertLang(lang);
-  if (!n) {
-    return { name: '', desc: '', field: '', epoch: null, nobel: null, source: '', wiki: null };
-  }
-  if (lang === 'ja') {
-    return {
-      name: n.name ?? n.id ?? '',
-      desc: n.desc ?? '',
-      field: n.field ?? '',
-      epoch: n.epoch || null,
-      nobel: n.nobel || null,
-      source: sourceLabel('ja', n.source),
-      wiki: n.wiki || null,
-    };
-  }
-  return {
-    name: n.name_en || n.id || '',
-    desc: n.desc_en || '',
-    field: n.field_en || '',
-    epoch: n.epoch_en || null,
-    nobel: n.nobel_en || null,
-    source: sourceLabel('en', n.source),
-    wiki: n.wiki_en || null,
-  };
-}
-
-export function edgeBasis(lang, e) {
-  assertLang(lang);
-  if (!e) return '';
-  if (lang === 'ja') return e.basis || '';
-  return e.basis_en || '';
-}
-
-export function localizeStories(stories, lang) {
-  assertLang(lang);
-  if (lang === 'ja') {
-    return stories.map(s => ({ ...s }));
-  }
-  return stories.map(s => ({
-    ...s,
-    title: s.title_en,
-    text: s.text_en,
-    charsPerSec: EN_GUIDE_CHARS_PER_SEC,
-  }));
-}
