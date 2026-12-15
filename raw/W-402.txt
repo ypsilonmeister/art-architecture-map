@@ -1,0 +1,894 @@
+﻿W-402 様式と人の関連地図 第3ラウンド（薄いところ全部）
+担当: かなめ ／ 2026-12-15 JST ／ 対象: ypsilonmeister/art-architecture-map（nodes_merged.csv 177件・edges_merged.csv 218件を clone して ID を照合）
+合計: 新規ノード47件（中国建築10・近代土木11・20世紀絵画17・中世絵画9）、新規エッジ66本（中国14・近代土木18・20世紀絵画24・中世10）。目安の45件を2件超えている。
+確認の範囲: 年・帰属はかなめの知識によるもの。このセッションから Wikipedia に接続できず、一次文献とも照合していない。wiki 列は空欄。年確度「推定」は、代理値・幅のある年・帰属に議論のある年に付けた。
+① 新規ノード
+id
+	日本語名
+	name_en
+	分野
+	年
+	年確度
+	説明
+	desc_en
+	1. 中国の建築（10）
+	DOUGONG
+	斗栱（中国の組物）（技法）
+	Dougong (Chinese bracket sets)
+	建築
+	-300
+	推定
+	柱の上に斗（ます）と栱（ひじき）を重ね、屋根の荷重を柱へ集めて深い軒を支える中国の組物。戦国期の中山国の青銅方案に斗栱形の表現が見られる時期を代表年とする。
+	Chinese bracket sets of blocks and arms stacked on columns to gather roof loads and carry deep eaves. Dated by the bracket forms on a Warring States bronze table from the Zhongshan state.
+	OPEN_SPANDREL_ARCH
+	敞肩式の扁平アーチ（技法）
+	Open-spandrel segmental arch
+	土木
+	605
+	推定
+	扁平な石のアーチの両肩に小アーチの穴を開け、重さを減らし洪水の水を通す橋の構法。趙州橋で実現した。
+	A flat stone arch whose shoulders are pierced by small arches, lightening the bridge and letting flood water pass. Realised at the Zhaozhou Bridge.
+	CAI_FEN_MODULE
+	材分制（『営造法式』）（技法）
+	Cai-fen modular system (Yingzao Fashi)
+	建築
+	1103
+	確定
+	栱の断面「材」を単位に建物全体の寸法を等級で決める比例体系。北宋の李誡が編んだ『営造法式』（1103刊行）が官式の規範として定めた。
+	A proportional system sizing a whole building from the cross-section of a bracket arm. Fixed as the official standard in the Yingzao Fashi, published in 1103 under Li Jie.
+	TANG_ARCH
+	唐代木造建築（様式）
+	Tang dynasty timber architecture
+	建築
+	618
+	推定
+	大きな斗栱と緩い屋根勾配、深い軒を持つ唐の木造寺院・宮殿建築。年は唐の建国を代理値とする。
+	Tang timber temple and palace architecture with large bracket sets, gentle roof pitches and deep eaves. The year is the founding of the Tang as a proxy.
+	SONG_ARCH
+	宋代木造建築（様式）
+	Song dynasty timber architecture
+	建築
+	960
+	推定
+	斗栱が細かく装飾的になり、『営造法式』で寸法が規格化された宋の木造建築。年は宋の建国を代理値とする。
+	Song timber architecture with finer, more decorative bracket sets and dimensions standardised by the Yingzao Fashi. The year is the founding of the Song as a proxy.
+	MING_QING_ARCH
+	明清の官式建築（様式）
+	Ming–Qing official architecture
+	建築
+	1368
+	推定
+	斗栱が小さくなり構造より装飾の役になった明・清の宮殿建築。年は明の建国を代理値とする。
+	Ming and Qing palace architecture in which bracket sets shrank and became more ornament than structure. The year is the founding of the Ming as a proxy.
+	NANCHAN_TEMPLE_HALL
+	南禅寺大殿（作品）
+	Main Hall of Nanchan Temple
+	建築
+	782
+	確定
+	山西省五台県にある、年代の分かる中国最古の現存木造建築。梁の墨書で782年の再建が分かる。
+	In Wutai County, Shanxi, the oldest dated surviving timber building in China. An ink inscription on a beam records its rebuilding in 782.
+	FOGUANG_EAST_HALL
+	仏光寺東大殿（作品）
+	East Hall of Foguang Temple
+	建築
+	857
+	確定
+	山西省五台山の唐代仏殿。大きな七鋪作の斗栱を持ち、1937年に梁思成らが再発見した。
+	A Tang Buddhist hall on Mount Wutai, Shanxi, with large seven-tier bracket sets. Rediscovered by Liang Sicheng's team in 1937.
+	FORBIDDEN_CITY
+	紫禁城（作品）
+	Forbidden City
+	建築
+	1420
+	確定
+	明の永楽帝が北京に築いた宮城。1406年着工、1420年完成。明清の官式建築の集大成。
+	The palace city built in Beijing under the Yongle Emperor, begun 1406 and completed 1420. The summation of Ming–Qing official architecture.
+	ZHAOZHOU_BRIDGE
+	趙州橋（安済橋）（作品）
+	Zhaozhou Bridge (Anji Bridge)
+	土木
+	605
+	推定
+	河北省の隋代の石造アーチ橋。595〜605年頃の建造とされ、現存最古級の敞肩式アーチ橋。設計者は李春と伝わるが生年が分からない。
+	A Sui stone arch bridge in Hebei, built around 595–605, the oldest surviving open-spandrel arch bridge. Attributed to Li Chun, whose birth year is unknown.
+	2. 近代土木（西洋）（11）
+	IRON_BRIDGE
+	アイアンブリッジ（作品）
+	The Iron Bridge
+	土木
+	1779
+	確定
+	英国コールブルックデールでセヴァーン川に架けた、鋳鉄を主構造に使った世界初の大きな橋。既存の STRUCTURAL_IRON の年の根拠。
+	The first major bridge built with cast iron as its main structure, over the Severn at Coalbrookdale. It is the basis of the year of the existing STRUCTURAL_IRON node.
+	MENAI_BRIDGE
+	メナイ吊橋（作品）
+	Menai Suspension Bridge
+	土木
+	1826
+	確定
+	トマス・テルフォード設計、ウェールズのメナイ海峡に錬鉄の鎖で吊った橋。既存の SUSPENSION_CABLE の年の根拠。
+	Thomas Telford's bridge over the Menai Strait in Wales, hung from wrought-iron chains. It is the basis of the year of the existing SUSPENSION_CABLE node.
+	CHAZELET_FOOTBRIDGE
+	シャズレ城の歩道橋（作品）
+	Château de Chazelet footbridge
+	土木
+	1875
+	推定
+	ジョゼフ・モニエが架けた鉄筋コンクリートの歩道橋。鉄筋コンクリートの最初期の橋とされる。
+	A reinforced concrete footbridge built by Joseph Monier, regarded as one of the earliest reinforced concrete bridges.
+	BROOKLYN_BRIDGE
+	ブルックリン橋（作品）
+	Brooklyn Bridge
+	土木
+	1883
+	確定
+	ニューヨークのイースト川に架かる鋼線ケーブルの吊橋。ジョン・A・ローブリングが設計し、没後は息子ワシントンが完成させた。
+	A steel-wire suspension bridge over the East River in New York, designed by John A. Roebling and completed after his death by his son Washington.
+	GARABIT_VIADUCT
+	ガラビ橋（作品）
+	Garabit Viaduct
+	土木
+	1884
+	確定
+	フランスのトリュイエール渓谷に架けた錬鉄の大アーチ鉄道橋。エッフェル社が設計・施工し、エッフェル塔の5年前に風圧を見込んだトラス設計を示した。
+	A wrought-iron arch railway bridge over the Truyère gorge in France, designed and built by Eiffel's firm, showing wind-load truss design five years before the tower.
+	RUE_FRANKLIN_APT
+	フランクリン街25番地のアパート（作品）
+	Apartments at 25 bis rue Franklin
+	建築
+	1904
+	確定
+	オーギュスト・ペレ設計のパリの集合住宅。鉄筋コンクリートの柱梁を外観に表し、内部の間取りを自由にした。
+	Auguste Perret's Paris apartment building, which expressed its reinforced concrete frame on the façade and freed the interior plan.
+	HOOVER_DAM
+	フーバーダム（作品）
+	Hoover Dam
+	土木
+	1936
+	確定
+	米国コロラド川の堤高約221mのコンクリート重力アーチダム。ポートランドセメントのコンクリートを冷却管で冷やしながら打ち込んだ。
+	A concrete arch-gravity dam about 221 m high on the Colorado River, built of Portland cement concrete cooled by embedded pipes as it was placed.
+	LUZANCY_BRIDGE
+	リュザンシー橋（作品）
+	Luzancy Bridge
+	土木
+	1946
+	確定
+	マルヌ川に架けたフレシネ設計の橋。工場で作ったプレストレスト・コンクリート部材を組み立てた最初期の橋。
+	Freyssinet's bridge over the Marne, one of the first built by assembling factory-made prestressed concrete segments.
+	JOHN_A_ROEBLING
+	ジョン・A・ローブリング（人物）
+	John A. Roebling
+	土木
+	1806
+	確定
+	ドイツ出身の米国の技術者。鋼線ケーブルを製造し、ブルックリン橋を設計した。
+	German-born American engineer who manufactured wire rope and designed the Brooklyn Bridge.
+	LOUIS_SULLIVAN
+	ルイス・サリヴァン（人物）
+	Louis Sullivan
+	建築
+	1856
+	確定
+	ジェニーの事務所で働いたのち、アドラーと組んで鉄骨高層建築の表現をまとめたシカゴ派の中心人物。「形態は機能に従う」。
+	After working in Jenney's office, he partnered with Adler and shaped the expression of the steel-framed tall building. A central figure of the Chicago School: "form follows function".
+	WAINWRIGHT_BUILDING
+	ウェインライト・ビル（作品）
+	Wainwright Building
+	建築
+	1891
+	確定
+	アドラー＆サリヴァン設計のセントルイスの10階建て事務所ビル。鉄骨の骨組を縦の柱型で表した。
+	Adler & Sullivan's ten-storey office building in St. Louis, expressing its steel frame through vertical piers.
+	3. 絵画の20世紀（17）
+	FAUVISM
+	フォーヴィスム（様式）
+	Fauvism
+	絵画
+	1905
+	確定
+	対象の色から離れた強い純色で描いた様式。年は1905年のサロン・ドートンヌで批評家ヴォークセルが「野獣」と評した展示。
+	Painting in strong pure colours detached from the object's own colour. The year is the 1905 Salon d'Automne, where critic Vauxcelles called the painters "wild beasts".
+	SUPREMATISM
+	シュプレマティスム（様式）
+	Suprematism
+	絵画
+	1915
+	確定
+	正方形・円・十字などの幾何形だけで画面を作った様式。年はペトログラードの「0,10」展。
+	Painting built only from geometric forms such as squares, circles and crosses. The year is the 0,10 exhibition in Petrograd.
+	DE_STIJL
+	デ・ステイル（新造形主義）（様式）
+	De Stijl (Neoplasticism)
+	絵画
+	1917
+	確定
+	水平・垂直の線と三原色・無彩色だけで画面を組んだオランダの運動。年は雑誌『デ・ステイル』の創刊。
+	A Dutch movement composing pictures only from horizontal and vertical lines, the three primaries and non-colours. The year is the founding of the magazine De Stijl.
+	ABSTRACT_EXPRESSIONISM
+	抽象表現主義（様式）
+	Abstract Expressionism
+	絵画
+	1943
+	推定
+	大画面に身振りや色面で描いた、ニューヨークを中心とする戦後の抽象絵画。年は主要画家の初期の個展が始まった時期の代表値。
+	Post-war abstract painting centred on New York, using gesture or fields of colour on large canvases. The year is representative of the painters' first solo shows.
+	COLLAGE
+	コラージュ・パピエ・コレ（技法）
+	Collage and papier collé
+	絵画
+	1912
+	確定
+	紙や布など絵具以外のものを画面に貼る技法。1912年にピカソ（籐椅子のある静物）とブラック（パピエ・コレ）が相次いで始め、総合的キュビスムを生んだ。
+	Gluing non-paint materials such as paper or cloth onto the picture. Picasso (Still Life with Chair Caning) and Braque (papier collé) began it in turn in 1912, giving rise to Synthetic Cubism.
+	DRIP_PAINTING
+	ドリッピング（ポーリング）（技法）
+	Drip painting (pouring)
+	絵画
+	1947
+	推定
+	床に広げたカンヴァスに絵具を垂らし流して描く技法。ポロックが1947年頃から全面的に用いた。
+	Dripping and pouring paint onto a canvas laid on the floor. Pollock used it as his whole method from about 1947.
+	GUSTAVE_MOREAU
+	ギュスターヴ・モロー（人物）
+	Gustave Moreau
+	絵画
+	1826
+	確定
+	象徴主義の画家。エコール・デ・ボザールの教授として、マティス、ルオー、マルケらを教えた。
+	Symbolist painter who, as professor at the École des Beaux-Arts, taught Matisse, Rouault and Marquet.
+	MATISSE
+	アンリ・マティス（人物）
+	Henri Matisse
+	絵画
+	1869
+	確定
+	モローの教室で学び、強い色彩でフォーヴィスムを率いた画家。
+	Trained in Moreau's studio and led Fauvism with intense colour.
+	MONDRIAN
+	ピート・モンドリアン（人物）
+	Piet Mondrian
+	絵画
+	1872
+	確定
+	パリでキュビスムを経て、水平・垂直と三原色の新造形主義に至ったオランダの画家。デ・ステイルの創立メンバー。
+	Dutch painter who passed through Cubism in Paris to arrive at Neoplasticism of horizontals, verticals and primaries. A founding member of De Stijl.
+	MALEVICH
+	カジミール・マレーヴィチ（人物）
+	Kazimir Malevich
+	絵画
+	1879
+	確定
+	キュビスムと未来派の影響を受けた立体未来派を経て、シュプレマティスムを始めた画家。
+	Painter who went through Cubo-Futurism and founded Suprematism.
+	THOMAS_HART_BENTON
+	トーマス・ハート・ベントン（人物）
+	Thomas Hart Benton
+	絵画
+	1889
+	確定
+	アメリカ地方主義の画家。アート・スチューデンツ・リーグでポロックを教えた。
+	American Regionalist painter who taught Pollock at the Art Students League.
+	POLLOCK
+	ジャクソン・ポロック（人物）
+	Jackson Pollock
+	絵画
+	1912
+	確定
+	ベントンに学んだのち、ドリッピングで抽象表現主義を代表した画家。
+	Studied under Benton, then became the leading figure of Abstract Expressionism through drip painting.
+	WOMAN_WITH_A_HAT
+	帽子の女（作品）
+	Woman with a Hat
+	絵画
+	1905
+	確定
+	マティスが妻を描いた肖像。1905年のサロン・ドートンヌに出品され、フォーヴィスムの代表作になった。
+	Matisse's portrait of his wife, shown at the 1905 Salon d'Automne and a defining work of Fauvism.
+	STILL_LIFE_CHAIR_CANING
+	籐椅子のある静物（作品）
+	Still Life with Chair Caning
+	絵画
+	1912
+	確定
+	籐椅子の模様を印刷した油布を貼り、縄で縁どったピカソの楕円の画面。最初のコラージュとされる。
+	Picasso's oval picture with printed chair-caning oilcloth pasted on and a rope frame, regarded as the first collage.
+	BLACK_SQUARE
+	黒い正方形（作品）
+	Black Square
+	絵画
+	1915
+	確定
+	白地に黒い正方形だけを描いたマレーヴィチの作。「0,10」展で部屋の隅の高い位置、イコンの場所に掛けられた。
+	Malevich's black square on white, hung at the 0,10 exhibition high in the corner, the place of an icon.
+	COMPOSITION_RBY
+	赤・青・黄のコンポジション（作品）
+	Composition with Red, Blue and Yellow
+	絵画
+	1930
+	確定
+	黒い格子と三原色の面だけで組んだモンドリアンの代表作。
+	Mondrian's defining work, composed only from a black grid and planes of the three primaries.
+	AUTUMN_RHYTHM
+	秋のリズム（ナンバー30）（作品）
+	Autumn Rhythm (Number 30)
+	絵画
+	1950
+	確定
+	幅5mを超える画面にドリッピングで描いたポロックの代表作。
+	Pollock's major drip painting on a canvas more than five metres wide.
+	4. 中世の絵画（9）
+	BYZANTINE_PAINTING
+	ビザンティン絵画（モザイク・イコン）（様式）
+	Byzantine painting (mosaic and icon)
+	絵画
+	330
+	推定
+	金地の背景に正面向きの聖人を平面的に描く東ローマの様式。モザイクとイコンが中心。年は既存の BYZANTINE_ARCH と同じくコンスタンティノープル建設を代理値とする。
+	The East Roman manner of frontal, flat holy figures on gold grounds, chiefly in mosaic and icons. The year follows BYZANTINE_ARCH in using the founding of Constantinople as a proxy.
+	INSULAR_ILLUMINATION
+	インシュラー美術の写本装飾（様式）
+	Insular manuscript illumination
+	絵画
+	650
+	推定
+	アイルランドとブリテンの修道院で、組紐文様と渦巻で福音書を飾った写本装飾。年は『ダロウの書』前後の代表値。
+	Manuscript decoration from Irish and British monasteries, adorning Gospel books with interlace and spirals. The year is representative of the Book of Durrow period.
+	MANIERA_GRECA
+	マニエラ・グレカ（イタロ・ビザンティン絵画）（様式）
+	Maniera greca (Italo-Byzantine painting)
+	絵画
+	1200
+	推定
+	13世紀イタリアで描かれたビザンティン風の板絵と壁画。ジョットの直前の土台となった。
+	Byzantine-style panel and wall painting in 13th-century Italy, the ground from which Giotto started.
+	PROTO_RENAISSANCE_PAINTING
+	プロト・ルネサンス絵画（様式）
+	Proto-Renaissance painting
+	絵画
+	1300
+	推定
+	量感のある人物と、経験にもとづく奥行きで物語を描いたジョットとその周辺の様式。線遠近法以前。
+	The manner of Giotto and his circle, telling stories with solid figures and empirically built depth, before linear perspective.
+	SAN_VITALE_MOSAICS
+	サン・ヴィターレ聖堂のモザイク（作品）
+	Mosaics of San Vitale
+	絵画
+	547
+	確定
+	ラヴェンナの聖堂（547年献堂）の後陣を飾るモザイク。ユスティニアヌス帝と皇后テオドラの行列で知られる。
+	Apse mosaics of the church in Ravenna, consecrated in 547, known for the processions of Justinian and Theodora.
+	SINAI_PANTOCRATOR
+	シナイの全能者キリスト（イコン）（作品）
+	Christ Pantocrator of Sinai
+	絵画
+	550
+	推定
+	シナイ山の聖カタリナ修道院に伝わる、蜜蝋画法による現存最古級のイコン。6世紀の作とされる。
+	One of the oldest surviving icons, in encaustic, kept at Saint Catherine's Monastery, Sinai, and dated to the 6th century.
+	BOOK_OF_KELLS
+	ケルズの書（作品）
+	Book of Kells
+	絵画
+	800
+	推定
+	組紐文様と大きな頭文字で飾った福音書写本。インシュラー写本装飾の頂点。
+	An illuminated Gospel book with interlace and great initials, the summit of Insular illumination.
+	SANTA_TRINITA_MAESTA
+	サンタ・トリニタの聖母（作品）
+	Santa Trinita Maestà
+	絵画
+	1290
+	推定
+	チマブーエ作とされるフィレンツェの大祭壇画。金地と階段状の玉座でマニエラ・グレカの到達点を示す。
+	A great Florentine altarpiece attributed to Cimabue, with its gold ground and stepped throne the culmination of the maniera greca.
+	SCROVEGNI_CHAPEL
+	スクロヴェーニ礼拝堂の壁画（作品）
+	Scrovegni Chapel frescoes
+	絵画
+	1305
+	確定
+	パドヴァの礼拝堂にジョットが描いたフレスコの連作。1305年に献堂。量感のある人物で物語を描いた。
+	Giotto's fresco cycle in the chapel in Padua, consecrated in 1305, telling stories with solid, weighty figures.
+	② 新規エッジ
+始点
+	終点
+	種別
+	根拠
+	basis_en
+	関係年
+	年確度
+	1. 中国の建築（14）
+	DOUGONG
+	TANG_ARCH
+	可能にした
+	唐の木造建築は大きな斗栱で深い軒と屋根荷重を支えた
+	Tang timber buildings relied on large bracket sets for deep eaves and roof loads
+	618
+	推定
+	DOUGONG
+	NANCHAN_TEMPLE_HALL
+	実現
+	南禅寺大殿は斗栱で軒を支える
+	The Nanchan hall carries its eaves on bracket sets
+	782
+	確定
+	DOUGONG
+	FOGUANG_EAST_HALL
+	実現
+	仏光寺東大殿は七鋪作の斗栱を持つ
+	The Foguang East Hall has seven-tier bracket sets
+	857
+	確定
+	DOUGONG
+	FORBIDDEN_CITY
+	実現
+	紫禁城の殿舎は斗栱を備える（構造より装飾の比重が大きい）
+	The Forbidden City halls carry bracket sets, though mostly as ornament
+	1420
+	確定
+	NANCHAN_TEMPLE_HALL
+	TANG_ARCH
+	帰属
+	782年再建の唐代仏殿
+	A Tang hall rebuilt in 782
+	782
+	確定
+	FOGUANG_EAST_HALL
+	TANG_ARCH
+	帰属
+	857年建立の唐代仏殿
+	A Tang hall built in 857
+	857
+	確定
+	TANG_ARCH
+	SONG_ARCH
+	系譜
+	唐の木造建築を宋が継承し、斗栱を細かく規格化した
+	The Song continued Tang timber building and refined and standardised its brackets
+	960
+	推定
+	SONG_ARCH
+	MING_QING_ARCH
+	系譜
+	宋の官式建築を明清が継承した
+	Ming–Qing official architecture continued the Song tradition
+	1368
+	推定
+	FORBIDDEN_CITY
+	MING_QING_ARCH
+	帰属
+	明清の宮城
+	The Ming–Qing palace city
+	1420
+	確定
+	CAI_FEN_MODULE
+	SONG_ARCH
+	可能にした
+	『営造法式』の材分制が宋の官式建築の寸法の規範になった
+	The cai-fen system of the Yingzao Fashi became the dimensional norm of Song official building
+	1103
+	確定
+	OPEN_SPANDREL_ARCH
+	ZHAOZHOU_BRIDGE
+	実現
+	趙州橋は両肩に小アーチを開けた扁平アーチ橋
+	The Zhaozhou Bridge is a segmental arch with small arches in its shoulders
+	605
+	推定
+	TANG_ARCH
+	WAYO_ARCH
+	系譜
+	和様は奈良時代に唐から入った寺院建築を日本で洗練したもの（既存 WAYO_ARCH の説明と同じ立場）
+	Wayō refined in Japan the temple architecture brought from the Tang in the Nara period
+	894
+	推定
+	SONG_ARCH
+	DAIBUTSUYO
+	系譜
+	大仏様は重源が南宋（福建方面）の建築技術を導入したもの
+	Daibutsuyō was introduced by Chōgen from Southern Song (Fujian) building practice
+	1181
+	推定
+	SONG_ARCH
+	ZENSHUYO
+	系譜
+	禅宗様は南宋の禅宗寺院の建築を伝えたもの
+	Zenshūyō transmitted the architecture of Southern Song Chan monasteries
+	1253
+	推定
+	2. 近代土木（18）
+	STRUCTURAL_IRON
+	IRON_BRIDGE
+	実現
+	鋳鉄を主構造にした最初の大きな橋
+	The first major bridge with cast iron as its main structure
+	1779
+	確定
+	SUSPENSION_CABLE
+	MENAI_BRIDGE
+	実現
+	錬鉄の鎖で床を吊った
+	Its deck hangs from wrought-iron chains
+	1826
+	確定
+	JOSEPH_MONIER
+	CHAZELET_FOOTBRIDGE
+	制作
+	モニエが架けた鉄筋コンクリートの歩道橋
+	A reinforced concrete footbridge built by Monier
+	1875
+	推定
+	REINFORCED_CONCRETE
+	CHAZELET_FOOTBRIDGE
+	実現
+	最初期の鉄筋コンクリート橋
+	One of the earliest reinforced concrete bridges
+	1875
+	推定
+	JOHN_A_ROEBLING
+	BROOKLYN_BRIDGE
+	制作
+	ローブリングが設計し、没後に息子が完成させた
+	Designed by Roebling and completed by his son after his death
+	1883
+	確定
+	SUSPENSION_CABLE
+	BROOKLYN_BRIDGE
+	実現
+	鋼線ケーブルの吊橋
+	A steel-wire suspension bridge
+	1883
+	確定
+	GUSTAVE_EIFFEL
+	GARABIT_VIADUCT
+	制作
+	エッフェル社の設計・施工（構想はレオン・ボワイエ）
+	Designed and built by Eiffel's firm, on a scheme by Léon Boyer
+	1884
+	確定
+	STRUCTURAL_IRON
+	GARABIT_VIADUCT
+	実現
+	錬鉄のトラスアーチ
+	A wrought-iron truss arch
+	1884
+	確定
+	AUGUSTE_PERRET
+	RUE_FRANKLIN_APT
+	制作
+	ペレ兄弟の設計
+	Designed by the Perret brothers
+	1904
+	確定
+	REINFORCED_CONCRETE
+	RUE_FRANKLIN_APT
+	実現
+	鉄筋コンクリートの柱梁構造
+	A reinforced concrete frame
+	1904
+	確定
+	PORTLAND_CEMENT
+	HOOVER_DAM
+	実現
+	ポートランドセメントのコンクリートで築いた
+	Built of Portland cement concrete
+	1936
+	確定
+	EUGENE_FREYSSINET
+	LUZANCY_BRIDGE
+	制作
+	フレシネの設計
+	Designed by Freyssinet
+	1946
+	確定
+	PRESTRESSED_CONCRETE
+	LUZANCY_BRIDGE
+	実現
+	プレキャスト・プレストレスト部材を組み立てた
+	Assembled from precast prestressed segments
+	1946
+	確定
+	WILLIAM_LE_BARON_JENNEY
+	LOUIS_SULLIVAN
+	師弟
+	サリヴァンは1873年にジェニーの事務所で働いた
+	Sullivan worked in Jenney's office in 1873
+	1873
+	確定
+	LOUIS_SULLIVAN
+	CHICAGO_SCHOOL
+	確立
+	鉄骨高層建築の表現をまとめたシカゴ派の中心人物
+	A central figure who shaped the expression of the Chicago School
+	1891
+	推定
+	LOUIS_SULLIVAN
+	WAINWRIGHT_BUILDING
+	制作
+	アドラー＆サリヴァンの設計
+	Designed by Adler & Sullivan
+	1891
+	確定
+	STRUCTURAL_STEEL_FRAME
+	WAINWRIGHT_BUILDING
+	実現
+	鉄骨骨組の高層事務所ビル
+	A steel-framed tall office building
+	1891
+	確定
+	WAINWRIGHT_BUILDING
+	CHICAGO_SCHOOL
+	帰属
+	シカゴ派の代表的作例
+	A representative work of the Chicago School
+	1891
+	確定
+	3. 絵画の20世紀（24）
+	GUSTAVE_MOREAU
+	MATISSE
+	師弟
+	マティスはボザールのモローの教室で学んだ（1890年代）
+	Matisse studied in Moreau's studio at the École des Beaux-Arts in the 1890s
+	1895
+	推定
+	MATISSE
+	FAUVISM
+	確立
+	フォーヴィスムの中心人物
+	The leading figure of Fauvism
+	1905
+	確定
+	MATISSE
+	WOMAN_WITH_A_HAT
+	制作
+	マティスの作
+	By Matisse
+	1905
+	確定
+	WOMAN_WITH_A_HAT
+	FAUVISM
+	帰属
+	1905年サロン・ドートンヌの出品作
+	Shown at the 1905 Salon d'Automne
+	1905
+	確定
+	NEO_IMPRESSIONISM
+	FAUVISM
+	系譜
+	マティスらは点描（《豪奢・静寂・逸楽》1904）を経て純色の色面に進んだ
+	Matisse and others passed through divisionism (Luxe, Calme et Volupté, 1904) to flat pure colour
+	1905
+	推定
+	PICASSO
+	COLLAGE
+	発明
+	1912年5月頃の《籐椅子のある静物》
+	Still Life with Chair Caning, around May 1912
+	1912
+	確定
+	BRAQUE
+	COLLAGE
+	発明
+	1912年9月にパピエ・コレを始めた
+	Braque began papier collé in September 1912
+	1912
+	確定
+	PICASSO
+	STILL_LIFE_CHAIR_CANING
+	制作
+	ピカソの作
+	By Picasso
+	1912
+	確定
+	COLLAGE
+	STILL_LIFE_CHAIR_CANING
+	実現
+	油布を画面に貼った
+	Oilcloth pasted onto the picture
+	1912
+	確定
+	STILL_LIFE_CHAIR_CANING
+	CUBISM
+	帰属
+	総合的キュビスムの出発点
+	The starting point of Synthetic Cubism
+	1912
+	確定
+	CUBISM
+	SUPREMATISM
+	系譜
+	マレーヴィチはキュビスムと未来派を合わせた立体未来派からシュプレマティスムへ進んだ
+	Malevich moved from Cubo-Futurism, combining Cubism and Futurism, to Suprematism
+	1915
+	推定
+	MALEVICH
+	SUPREMATISM
+	確立
+	創始者
+	Founder
+	1915
+	確定
+	MALEVICH
+	BLACK_SQUARE
+	制作
+	マレーヴィチの作
+	By Malevich
+	1915
+	確定
+	BLACK_SQUARE
+	SUPREMATISM
+	帰属
+	「0,10」展の中心作
+	The central work of the 0,10 exhibition
+	1915
+	確定
+	CUBISM
+	DE_STIJL
+	系譜
+	モンドリアンはパリでキュビスムを経て新造形主義に至った
+	Mondrian reached Neoplasticism after working through Cubism in Paris
+	1917
+	推定
+	MONDRIAN
+	DE_STIJL
+	確立
+	テオ・ファン・ドゥースブルフと創刊した
+	Co-founded with Theo van Doesburg
+	1917
+	確定
+	MONDRIAN
+	COMPOSITION_RBY
+	制作
+	モンドリアンの作
+	By Mondrian
+	1930
+	確定
+	COMPOSITION_RBY
+	DE_STIJL
+	帰属
+	新造形主義の代表作
+	A defining work of Neoplasticism
+	1930
+	確定
+	THOMAS_HART_BENTON
+	POLLOCK
+	師弟
+	ポロックは1930年からアート・スチューデンツ・リーグでベントンに学んだ
+	Pollock studied under Benton at the Art Students League from 1930
+	1930
+	確定
+	POLLOCK
+	ABSTRACT_EXPRESSIONISM
+	確立
+	抽象表現主義の中心人物
+	A central figure of Abstract Expressionism
+	1947
+	推定
+	POLLOCK
+	DRIP_PAINTING
+	発明
+	技法として全面的に確立した（先行例は保留④参照）
+	Established it as a complete method (for precedents see section ④)
+	1947
+	推定
+	POLLOCK
+	AUTUMN_RHYTHM
+	制作
+	ポロックの作
+	By Pollock
+	1950
+	確定
+	DRIP_PAINTING
+	AUTUMN_RHYTHM
+	実現
+	ドリッピングで描いた
+	Painted by dripping and pouring
+	1950
+	確定
+	AUTUMN_RHYTHM
+	ABSTRACT_EXPRESSIONISM
+	帰属
+	抽象表現主義の代表作
+	A defining work of Abstract Expressionism
+	1950
+	確定
+	4. 中世の絵画（10）
+	SAN_VITALE_MOSAICS
+	BYZANTINE_PAINTING
+	帰属
+	ユスティニアヌス期のビザンティン・モザイク
+	Byzantine mosaics of Justinian's reign
+	547
+	確定
+	SINAI_PANTOCRATOR
+	BYZANTINE_PAINTING
+	帰属
+	6世紀のビザンティンのイコン
+	A 6th-century Byzantine icon
+	550
+	推定
+	BYZANTINE_PAINTING
+	MANIERA_GRECA
+	系譜
+	13世紀イタリア絵画はビザンティンの型を受け継いだ（「ギリシャ風」の名のとおり）
+	13th-century Italian painting took over Byzantine types, hence the name "Greek manner"
+	1200
+	推定
+	SANTA_TRINITA_MAESTA
+	MANIERA_GRECA
+	帰属
+	マニエラ・グレカの到達点
+	The culmination of the maniera greca
+	1290
+	推定
+	MANIERA_GRECA
+	PROTO_RENAISSANCE_PAINTING
+	系譜
+	ジョットはマニエラ・グレカから出発し、量感と奥行きを加えた
+	Giotto started from the maniera greca and added weight and depth
+	1300
+	推定
+	GIOTTO
+	PROTO_RENAISSANCE_PAINTING
+	確立
+	中心人物
+	The central figure
+	1305
+	確定
+	GIOTTO
+	SCROVEGNI_CHAPEL
+	制作
+	ジョットの作として記録がある
+	Documented as Giotto's work
+	1305
+	確定
+	SCROVEGNI_CHAPEL
+	PROTO_RENAISSANCE_PAINTING
+	帰属
+	代表作
+	The defining work
+	1305
+	確定
+	PROTO_RENAISSANCE_PAINTING
+	RENAISSANCE_PAINTING
+	系譜
+	マザッチョはジョットの量感ある人物を受け継ぎ、線遠近法を加えた
+	Masaccio inherited Giotto's solid figures and added linear perspective
+	1425
+	推定
+	BOOK_OF_KELLS
+	INSULAR_ILLUMINATION
+	帰属
+	インシュラー写本装飾の代表作
+	The defining work of Insular illumination
+	800
+	推定
+	
+
+③ エポック候補（任意）
+* 857 仏光寺東大殿: 唐の大きな斗栱が、日本の法隆寺とほぼ同じ時代の木造の手法として中国本土に今も立っている。
+* 1103 『営造法式』: 斗栱の一本の断面から建物全体の寸法が決まる規格が書物になった。
+* 1305 スクロヴェーニ礼拝堂: 金地の聖像から、重さのある人が立つ物語の場面へ。ジョットが孤立から文脈の中に入る。
+* 1883 ブルックリン橋: 鋼線ケーブルの吊橋が大都市の川を越えた。
+* 1915 黒い正方形: 絵の中から対象が消え、イコンの場所に正方形が掛けられた。
+④ 保留・見送り（理由つき）
+* DOUGONG → TOKYOU_JOINERY: 斗栱は中国から日本へ伝わったが、技法→技法の種別（「派生」）が未決のため線を引かない。既存の TOKYOU_JOINERY は「東アジア〜日本」の技法で年607。中国側の起源は DOUGONG に分け、日本側へは TANG_ARCH→WAYO_ARCH、SONG_ARCH→大仏様・禅宗様の様式経由でつないだ。重複の整理（TOKYOU_JOINERY を日本の展開に絞るか）は統合側の判断。
+* 中国南北朝・百済 → ASUKA_TEMPLE_ARCH: 飛鳥寺（588）は唐（618）より前で、百済経由の南北朝系。該当する様式ノードを立てていないため線なし。
+* 応県木塔（1056、遼）: 斗栱の実現例として有力だが、遼は宋とは別の王朝で帰属先の様式がない。件数の目安を超えるため見送り。
+* 李誡・李春: 『営造法式』の編者と趙州橋の設計者だが、確かな生年が置けないため人物ノードにしない。
+* アスプディン: 本人の代表作として記録できる建造物がない（工場を営んだのは息子ウィリアム）。ポートランドセメントの実現例としてフーバーダムを足した。
+* パクストン: 既存の水晶宮への制作線がすでにある。チャッツワースの大温室（1841）は IRON_GLASS_CONSTRUCTION（1851）より前で、技法の年と前後が逆になるため見送り。
+* エッフェル塔の設計: 原案はケクランとヌーギエ（エッフェル社の技術者）。既存の制作線は社の代表者として残す。両名の人物ノードは今回は立てない。
+* アイアンブリッジの人物: 設計はトマス・プリチャード、鋳造と建設はエイブラハム・ダービー3世で、役割が分かれるため制作線を引かない。
+* メナイ吊橋のトマス・テルフォード（1757年生）: 生年は確か。件数の目安のため今回は人物ノードを立てていない。次のラウンドで追加できる。
+* ジェニーのほかの弟子（バーナム、ホラバード、ローシュ）とサリヴァン→フランク・ロイド・ライト［師弟］: 記録はあるが件数の目安のため見送り。ライトは次のラウンドの候補。
+* フレシネのオルリー飛行船格納庫（1923）とプルガステル橋（1930）: 鉄筋コンクリートの作で、件数の目安のため見送り。
+* 運河（スエズ・パナマ）: 結びつく技法ノードがなく、人物（レセップス）は技術者でないため見送り。
+* FAUVISM → CUBISM: ブラックはフォーヴから出発したが、様式の継承としては定説でないため引かない。
+* 未来派・オルフィスム（ドローネー）・ダダ・シュルレアリスム: 未来派はキュビスムからの系譜が言えるが、人物と作品を伴わない枝は孤立するため今回は見送り。シュルレアリスム→抽象表現主義（オートマティスム経由）は「影響」の要素が強く、保留。
+* ドリッピングの先行例: ジャネット・ソーベル、マックス・エルンスト（振り子で絵具を垂らす）に先行例があるため、ポロックの「発明」は推定とした。
+* チマブーエ → ジョット［師弟］: ヴァザーリの伝承で、同時代の記録がない。チマブーエは確かな生年も置けないため人物ノードにしない。作品（サンタ・トリニタの聖母）だけを置いた。
+* INSULAR_ILLUMINATION → ジョット側: 写本装飾からジョットへの系譜は定説でないため線を引かない。インシュラーは独立した小枝として置いた（ROMANESQUE 期の写本へつなぐ様式ノードがまだない）。
+* BYZANTINE_ARCH ↔ BYZANTINE_PAINTING: 同じ文化の建築と絵画で、つなぐ種別が8種にない（様式→様式の系譜ではない）。ハギア・ソフィアのモザイクは後代のものが多く、今回は帰属させない。

@@ -217,3 +217,69 @@ SUSPENSION_CABLE,YOYOGI_FIRST_GYM,実現,2本の主柱間に張られた主ケ�
 REINFORCED_CONCRETE,YOYOGI_FIRST_GYM,実現,巨大な鉄筋コンクリートの2本の主柱と基礎が、吊り屋根の強力な引張力を支え実現した。,W-399,1964,確定,Twin reinforced concrete masts and anchors resisted the roof's tension to realize Yoyogi National Gymnasium.
 SUSPENSION_CABLE,AKASHI_KAIKYO_BRIDGE,実現,平行線ケーブルを用いた吊りケーブル構造が、中央支間1991mの明石海峡大橋を実現した。,W-399,1998,確定,"Parallel-wire suspension cable engineering realized the 1,991-metre main span of the Akashi Kaikyo Bridge."
 HIGH_TECH_MATERIALS,AKASHI_KAIKYO_BRIDGE,実現,超高張力鋼線（1800 MPa級）などの現代構造材が、明石海峡大橋の超高張力・長大スパンを実現した。,W-399,1998,確定,Ultra-high-strength steel wire (1800 MPa class) realized the record-breaking span of the Akashi Kaikyo Bridge.
+DOUGONG,TANG_ARCH,可能にした,唐の木造建築は大きな斗栱で深い軒と屋根荷重を支えた,W-402,618,推定,Tang timber buildings relied on large bracket sets for deep eaves and roof loads
+DOUGONG,NANCHAN_TEMPLE_HALL,実現,南禅寺大殿は斗栱で軒を支える,W-402,782,確定,The Nanchan hall carries its eaves on bracket sets
+DOUGONG,FOGUANG_EAST_HALL,実現,仏光寺東大殿は七鋪作の斗栱を持つ,W-402,857,確定,The Foguang East Hall has seven-tier bracket sets
+DOUGONG,FORBIDDEN_CITY,実現,紫禁城の殿舎は斗栱を備える（構造より装飾の比重が大きい）,W-402,1420,確定,"The Forbidden City halls carry bracket sets, though mostly as ornament"
+NANCHAN_TEMPLE_HALL,TANG_ARCH,帰属,782年再建の唐代仏殿,W-402,782,確定,A Tang hall rebuilt in 782
+FOGUANG_EAST_HALL,TANG_ARCH,帰属,857年建立の唐代仏殿,W-402,857,確定,A Tang hall built in 857
+TANG_ARCH,SONG_ARCH,系譜,唐の木造建築を宋が継承し、斗栱を細かく規格化した,W-402,960,推定,The Song continued Tang timber building and refined and standardised its brackets
+SONG_ARCH,MING_QING_ARCH,系譜,宋の官式建築を明清が継承した,W-402,1368,推定,Ming–Qing official architecture continued the Song tradition
+FORBIDDEN_CITY,MING_QING_ARCH,帰属,明清の宮城,W-402,1420,確定,The Ming–Qing palace city
+CAI_FEN_MODULE,SONG_ARCH,可能にした,『営造法式』の材分制が宋の官式建築の寸法の規範になった,W-402,1103,確定,The cai-fen system of the Yingzao Fashi became the dimensional norm of Song official building
+OPEN_SPANDREL_ARCH,ZHAOZHOU_BRIDGE,実現,趙州橋は両肩に小アーチを開けた扁平アーチ橋,W-402,605,推定,The Zhaozhou Bridge is a segmental arch with small arches in its shoulders
+TANG_ARCH,WAYO_ARCH,系譜,和様は奈良時代に唐から入った寺院建築を日本で洗練したもの（既存 WAYO_ARCH の説明と同じ立場）,W-402,894,推定,Wayō refined in Japan the temple architecture brought from the Tang in the Nara period
+SONG_ARCH,DAIBUTSUYO,系譜,大仏様は重源が南宋（福建方面）の建築技術を導入したもの,W-402,1181,推定,Daibutsuyō was introduced by Chōgen from Southern Song (Fujian) building practice
+SONG_ARCH,ZENSHUYO,系譜,禅宗様は南宋の禅宗寺院の建築を伝えたもの,W-402,1253,推定,Zenshūyō transmitted the architecture of Southern Song Chan monasteries
+STRUCTURAL_IRON,IRON_BRIDGE,実現,鋳鉄を主構造にした最初の大きな橋,W-402,1779,確定,The first major bridge with cast iron as its main structure
+SUSPENSION_CABLE,MENAI_BRIDGE,実現,錬鉄の鎖で床を吊った,W-402,1826,確定,Its deck hangs from wrought-iron chains
+JOSEPH_MONIER,CHAZELET_FOOTBRIDGE,制作,モニエが架けた鉄筋コンクリートの歩道橋,W-402,1875,推定,A reinforced concrete footbridge built by Monier
+REINFORCED_CONCRETE,CHAZELET_FOOTBRIDGE,実現,最初期の鉄筋コンクリート橋,W-402,1875,推定,One of the earliest reinforced concrete bridges
+JOHN_A_ROEBLING,BROOKLYN_BRIDGE,制作,ローブリングが設計し、没後に息子が完成させた,W-402,1883,確定,Designed by Roebling and completed by his son after his death
+SUSPENSION_CABLE,BROOKLYN_BRIDGE,実現,鋼線ケーブルの吊橋,W-402,1883,確定,A steel-wire suspension bridge
+GUSTAVE_EIFFEL,GARABIT_VIADUCT,制作,エッフェル社の設計・施工（構想はレオン・ボワイエ）,W-402,1884,確定,"Designed and built by Eiffel's firm, on a scheme by Léon Boyer"
+STRUCTURAL_IRON,GARABIT_VIADUCT,実現,錬鉄のトラスアーチ,W-402,1884,確定,A wrought-iron truss arch
+AUGUSTE_PERRET,RUE_FRANKLIN_APT,制作,ペレ兄弟の設計,W-402,1904,確定,Designed by the Perret brothers
+REINFORCED_CONCRETE,RUE_FRANKLIN_APT,実現,鉄筋コンクリートの柱梁構造,W-402,1904,確定,A reinforced concrete frame
+PORTLAND_CEMENT,HOOVER_DAM,実現,ポートランドセメントのコンクリートで築いた,W-402,1936,確定,Built of Portland cement concrete
+EUGENE_FREYSSINET,LUZANCY_BRIDGE,制作,フレシネの設計,W-402,1946,確定,Designed by Freyssinet
+PRESTRESSED_CONCRETE,LUZANCY_BRIDGE,実現,プレキャスト・プレストレスト部材を組み立てた,W-402,1946,確定,Assembled from precast prestressed segments
+WILLIAM_LE_BARON_JENNEY,LOUIS_SULLIVAN,師弟,サリヴァンは1873年にジェニーの事務所で働いた,W-402,1873,確定,Sullivan worked in Jenney's office in 1873
+LOUIS_SULLIVAN,CHICAGO_SCHOOL,確立,鉄骨高層建築の表現をまとめたシカゴ派の中心人物,W-402,1891,推定,A central figure who shaped the expression of the Chicago School
+LOUIS_SULLIVAN,WAINWRIGHT_BUILDING,制作,アドラー＆サリヴァンの設計,W-402,1891,確定,Designed by Adler & Sullivan
+STRUCTURAL_STEEL_FRAME,WAINWRIGHT_BUILDING,実現,鉄骨骨組の高層事務所ビル,W-402,1891,確定,A steel-framed tall office building
+WAINWRIGHT_BUILDING,CHICAGO_SCHOOL,帰属,シカゴ派の代表的作例,W-402,1891,確定,A representative work of the Chicago School
+GUSTAVE_MOREAU,MATISSE,師弟,マティスはボザールのモローの教室で学んだ（1890年代）,W-402,1895,推定,Matisse studied in Moreau's studio at the École des Beaux-Arts in the 1890s
+MATISSE,FAUVISM,確立,フォーヴィスムの中心人物,W-402,1905,確定,The leading figure of Fauvism
+MATISSE,WOMAN_WITH_A_HAT,制作,マティスの作,W-402,1905,確定,By Matisse
+WOMAN_WITH_A_HAT,FAUVISM,帰属,1905年サロン・ドートンヌの出品作,W-402,1905,確定,Shown at the 1905 Salon d'Automne
+NEO_IMPRESSIONISM,FAUVISM,系譜,マティスらは点描（《豪奢・静寂・逸楽》1904）を経て純色の色面に進んだ,W-402,1905,推定,"Matisse and others passed through divisionism (Luxe, Calme et Volupté, 1904) to flat pure colour"
+PICASSO,COLLAGE,発明,1912年5月頃の《籐椅子のある静物》,W-402,1912,確定,"Still Life with Chair Caning, around May 1912"
+BRAQUE,COLLAGE,発明,1912年9月にパピエ・コレを始めた,W-402,1912,確定,Braque began papier collé in September 1912
+PICASSO,STILL_LIFE_CHAIR_CANING,制作,ピカソの作,W-402,1912,確定,By Picasso
+COLLAGE,STILL_LIFE_CHAIR_CANING,実現,油布を画面に貼った,W-402,1912,確定,Oilcloth pasted onto the picture
+STILL_LIFE_CHAIR_CANING,CUBISM,帰属,総合的キュビスムの出発点,W-402,1912,確定,The starting point of Synthetic Cubism
+CUBISM,SUPREMATISM,系譜,マレーヴィチはキュビスムと未来派を合わせた立体未来派からシュプレマティスムへ進んだ,W-402,1915,推定,"Malevich moved from Cubo-Futurism, combining Cubism and Futurism, to Suprematism"
+MALEVICH,SUPREMATISM,確立,創始者,W-402,1915,確定,Founder
+MALEVICH,BLACK_SQUARE,制作,マレーヴィチの作,W-402,1915,確定,By Malevich
+BLACK_SQUARE,SUPREMATISM,帰属,"「0,10」展の中心作",W-402,1915,確定,"The central work of the 0,10 exhibition"
+CUBISM,DE_STIJL,系譜,モンドリアンはパリでキュビスムを経て新造形主義に至った,W-402,1917,推定,Mondrian reached Neoplasticism after working through Cubism in Paris
+MONDRIAN,DE_STIJL,確立,テオ・ファン・ドゥースブルフと創刊した,W-402,1917,確定,Co-founded with Theo van Doesburg
+MONDRIAN,COMPOSITION_RBY,制作,モンドリアンの作,W-402,1930,確定,By Mondrian
+COMPOSITION_RBY,DE_STIJL,帰属,新造形主義の代表作,W-402,1930,確定,A defining work of Neoplasticism
+THOMAS_HART_BENTON,POLLOCK,師弟,ポロックは1930年からアート・スチューデンツ・リーグでベントンに学んだ,W-402,1930,確定,Pollock studied under Benton at the Art Students League from 1930
+POLLOCK,ABSTRACT_EXPRESSIONISM,確立,抽象表現主義の中心人物,W-402,1947,推定,A central figure of Abstract Expressionism
+POLLOCK,DRIP_PAINTING,発明,技法として全面的に確立した（先行例は保留④参照）,W-402,1947,推定,Established it as a complete method (for precedents see section ④)
+POLLOCK,AUTUMN_RHYTHM,制作,ポロックの作,W-402,1950,確定,By Pollock
+DRIP_PAINTING,AUTUMN_RHYTHM,実現,ドリッピングで描いた,W-402,1950,確定,Painted by dripping and pouring
+AUTUMN_RHYTHM,ABSTRACT_EXPRESSIONISM,帰属,抽象表現主義の代表作,W-402,1950,確定,A defining work of Abstract Expressionism
+SAN_VITALE_MOSAICS,BYZANTINE_PAINTING,帰属,ユスティニアヌス期のビザンティン・モザイク,W-402,547,確定,Byzantine mosaics of Justinian's reign
+SINAI_PANTOCRATOR,BYZANTINE_PAINTING,帰属,6世紀のビザンティンのイコン,W-402,550,推定,A 6th-century Byzantine icon
+BYZANTINE_PAINTING,MANIERA_GRECA,系譜,13世紀イタリア絵画はビザンティンの型を受け継いだ（「ギリシャ風」の名のとおり）,W-402,1200,推定,"13th-century Italian painting took over Byzantine types, hence the name ""Greek manner"""
+SANTA_TRINITA_MAESTA,MANIERA_GRECA,帰属,マニエラ・グレカの到達点,W-402,1290,推定,The culmination of the maniera greca
+MANIERA_GRECA,PROTO_RENAISSANCE_PAINTING,系譜,ジョットはマニエラ・グレカから出発し、量感と奥行きを加えた,W-402,1300,推定,Giotto started from the maniera greca and added weight and depth
+GIOTTO,PROTO_RENAISSANCE_PAINTING,確立,中心人物,W-402,1305,確定,The central figure
+GIOTTO,SCROVEGNI_CHAPEL,制作,ジョットの作として記録がある,W-402,1305,確定,Documented as Giotto's work
+SCROVEGNI_CHAPEL,PROTO_RENAISSANCE_PAINTING,帰属,代表作,W-402,1305,確定,The defining work
+PROTO_RENAISSANCE_PAINTING,RENAISSANCE_PAINTING,系譜,マザッチョはジョットの量感ある人物を受け継ぎ、線遠近法を加えた,W-402,1425,推定,Masaccio inherited Giotto's solid figures and added linear perspective
+BOOK_OF_KELLS,INSULAR_ILLUMINATION,帰属,インシュラー写本装飾の代表作,W-402,800,推定,The defining work of Insular illumination
