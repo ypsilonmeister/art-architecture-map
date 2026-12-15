@@ -306,3 +306,42 @@ TWIN_PINES_LEVEL_DISTANCE,YUAN_LITERATI_LANDSCAPE,帰属,書法により山水�
 FUCHUN_MOUNTAINS,YUAN_LITERATI_LANDSCAPE,帰属,道教の友人と共有した隠逸の山水,W-410,1350,確定,A scholar landscape expressing an ideal of reclusion.
 WOODS_VALLEYS_MOUNT_YU,YUAN_LITERATI_LANDSCAPE,帰属,元末文人画の倪瓚の様式の晩年作,W-410,1372,確定,A late example of Ni Zan’s Yuan literati idiom.
 SIMPLE_RETREAT_WANG_MENG,YUAN_LITERATI_LANDSCAPE,帰属,元末の文人山水の伝統を明初に実現,W-410,1370,推定,Continues the Yuan scholar-landscape idiom at the dynastic transition.
+ZONG_BING,HUA_SHANSHUI_XU,制作,宗炳が書いた山水画論,W-409,440,推定,The essay on landscape written by Zong Bing.
+HUA_SHANSHUI_XU,SHANSHUI,帰属,山水を描く意味を正面から論じた最古の文章で、山水画という分野の最初の理論,W-409,440,推定,The earliest text to argue the purpose of painting landscape; the first theory of the genre.
+SIX_PRINCIPLES,LITERATI_PAINTING,可能にした,第一の「気韻生動」は、北宋の郭若虚が「気韻は学べず人品による」と論じたことで文人画の価値基準になった,W-409,1070,推定,"The first principle, spirit resonance, became the literati standard once Guo Ruoxu argued that it comes from character and cannot be taught."
+LI_SIXUN,BLUE_GREEN_LANDSCAPE,確立,李思訓・李昭道父子が金碧青緑の山水を代表する,W-409,700,推定,Li Sixun and his son Li Zhaodao are the representative painters of gold-and-blue-green landscape.
+BLUE_GREEN_LANDSCAPE,SHANSHUI,帰属,唐代の着色山水,W-409,700,推定,Coloured landscape of the Tang.
+WANG_WEI,INK_LANDSCAPE,確立,水墨の山水を始めた人物と伝えられる（真筆は残らず、後代の帰属による）,W-409,750,推定,Traditionally credited with beginning ink landscape (no authentic work survives; the attribution is later).
+INK_LANDSCAPE,SHANSHUI,帰属,墨だけで描く山水,W-409,750,推定,Landscape in ink alone.
+INK_LANDSCAPE,NORTHERN_SONG_LANDSCAPE,系譜,五代の荊浩・関仝を経て、北宋の水墨山水へ受け継がれた,W-409,960,推定,Passed through Jing Hao and Guan Tong in the Five Dynasties into Northern Song ink landscape.
+CUNFA,NORTHERN_SONG_LANDSCAPE,可能にした,岩肌を型の筆で描き分けることで、巨大な主山の量感と質感を表せた,W-409,960,推定,Set texture strokes made it possible to render the mass and surface of a huge central peak.
+SANYUAN,NORTHERN_SONG_LANDSCAPE,可能にした,三つの視点を一つの画面に組み合わせ、巨碑的山水の奥行きを作った,W-409,1080,推定,Combining three viewpoints in one picture created the depth of monumental landscape.
+SU_SHI,LITERATI_PAINTING,確立,形似より筆意と人格を重んじる文人の絵画観を言葉にした,W-409,1070,推定,Put into words the literati view that values brush and character over likeness.
+NORTHERN_SONG_LANDSCAPE,MA_XIA_STYLE,系譜,北宋の院体山水が南宋の宮廷で、片隅に寄せた構図と余白へ変わった,W-409,1190,推定,"Northern Song academy landscape turned, at the Southern Song court, into one-corner compositions with empty space."
+INK_LANDSCAPE,CHAN_INK_PAINTING,系譜,水墨の技法が禅林で速い筆と省略の表現になった,W-409,1250,推定,"Ink technique became quick, abbreviated expression in Chan circles."
+LITERATI_PAINTING,YUAN_LITERATI_LANDSCAPE,系譜,北宋の文人画の理念が、元代に山水の主流になった,W-409,1271,推定,The Northern Song literati ideal became the mainstream of landscape in the Yuan.
+YUAN_LITERATI_LANDSCAPE,WU_SCHOOL,系譜,沈周・文徵明は元末四大家の作風を学んで描いた,W-409,1470,推定,Shen Zhou and Wen Zhengming painted after the manner of the Four Masters of the late Yuan.
+SHEN_ZHOU,WU_SCHOOL,確立,呉派の祖とされる,W-409,1470,推定,Regarded as founder of the Wu school.
+SHEN_ZHOU,WEN_ZHENGMING,師弟,文徵明は若い頃に沈周に絵を学んだ,W-409,1489,推定,Wen Zhengming studied painting with Shen Zhou as a young man.
+MA_XIA_STYLE,ZHE_SCHOOL,系譜,浙派は南宋院体の馬夏様式を復興した,W-409,1420,推定,The Zhe school revived the Southern Song Ma-Xia manner.
+DAI_JIN,ZHE_SCHOOL,確立,浙派の祖とされる,W-409,1420,推定,Regarded as founder of the Zhe school.
+DONG_QICHANG,NORTH_SOUTH_SCHOOLS,発明,画論で山水画史を南北二宗に分けた,W-409,1600,推定,Divided the history of landscape into two schools in his writings.
+MA_XIA_STYLE,SUIBOKU_GA,系譜,室町の水墨画は南宋院体の馬遠・夏珪を手本とした。雪舟にも夏珪様の倣古作がある,W-409,1400,推定,Muromachi ink painting took Ma Yuan and Xia Gui of the Southern Song academy as models; Sesshu painted works after Xia Gui.
+CHAN_INK_PAINTING,SUIBOKU_GA,系譜,牧谿・玉澗らの作品が禅寺を通じて日本に渡り、室町水墨画の規範になった,W-409,1400,推定,"Works by Muqi, Yujian and others reached Japan through Zen temples and became models for Muromachi ink painting."
+GUO_XI,SANYUAN,発明,郭熙の画論『林泉高致』に三遠法が記された,W-409,1080,推定,The three distances are recorded in Guo Xi's treatise Linquan gaozhi.
+SANCHI_GREAT_STUPA,INDIAN_STUPA_ARCH,帰属,成熟したストゥーパの作例,W-412,-50,推定,Mature example of stupa architecture.
+AJANTA_CAVE_1,INDIAN_ROCK_CUT_ARCH,帰属,岩盤を掘削した僧院窟,W-412,475,推定,Rock-excavated vihara.
+ELLORA_KAILASA,INDIAN_ROCK_CUT_ARCH,帰属,岩山から掘り出された寺院,W-412,750,推定,Temple excavated from living rock.
+AJANTA_PADMAPANI,AJANTA_BUDDHIST_MURAL,帰属,第1窟の代表壁画,W-412,475,推定,Representative Cave 1 Buddhist mural.
+BOROBUDUR,CENTRAL_JAVANESE_TEMPLE_ARCH,帰属,8〜9世紀ジャワ仏教建築,W-412,825,推定,Eighth–ninth-century Javanese Buddhist monument.
+PRAMBANAN,CENTRAL_JAVANESE_TEMPLE_ARCH,帰属,同地域のヒンドゥー教寺院。直接継承とはしない,W-412,900,推定,"Hindu stone temple in the same region, not direct descent."
+ANGKOR_WAT,ANGKOR_KHMER_ARCH,帰属,UNESCOの代表的クメール建築,W-412,1150,推定,UNESCO exemplar of Khmer architecture.
+BAYON_TEMPLE,ANGKOR_KHMER_ARCH,帰属,アンコール期の中心寺院,W-412,1200,推定,Angkor-period state temple.
+BRIHADISVARA_THANJAVUR,CHOLA_TEMPLE_ARCH,帰属,大チョーラ朝寺院群の代表,W-412,1010,確定,Principal Great Living Chola Temple.
+LOKAH_TEIK_PAN_EAST_MURAL,BAGAN_BUDDHIST_MURALS,帰属,専門研究のバガン仏教壁画,W-412,1120,推定,Specialist study of a Bagan Buddhist mural program.
+HUMAYUN_TOMB,MUGHAL_ARCH,帰属,ムガル朝庭園墓廟の先例,W-412,1570,確定,Major precedent for Mughal garden-tombs.
+TAJ_MAHAL,MUGHAL_ARCH,帰属,代表的ムガル墓廟,W-412,1648,確定,Landmark Mughal mausoleum.
+TAJ_MAHAL,ISLAMIC_ARCH,帰属,UNESCOがインドのイスラーム美術の代表とする。広義の帰属,W-412,1648,確定,UNESCO masterpiece of Muslim art in India; broad affiliation.
+HAMZANAMA_SUPPLICANT,MUGHAL_PAINTING,帰属,初期ムガル融合様式の実例,W-412,1570,推定,Example of the early Mughal hybrid idiom.
+RAJA_BIKRAMAJIT_PORTRAIT,MUGHAL_PAINTING,帰属,ムガル宮廷アルバムの肖像,W-412,1620,推定,Portrait in a Mughal imperial album.
+SHIVA_PARVATI_CHAUPAR,PAHARI_PAINTING,帰属,バソーリー宮廷の作例,W-412,1695,推定,Basohli court work.

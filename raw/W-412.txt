@@ -1,0 +1,78 @@
+﻿W-412｜インド・東南アジアの建築と絵画
+担当：なぎ｜統合用候補（リポジトリへの直接変更なし）
+年代は西暦、負数は紀元前。推定値は造営期間・現存形・王朝期等の可視化用代表値であり、厳密な発祥年を意味しない。角括弧は資料番号。
+1. ノード候補（TSV・25件）
+id        名前        分野        種別        一言        年        年確度        英語名        英語説明        wikiリンク
+INDIAN_STUPA_ARCH        インド仏教ストゥーパ建築        建築        様式        サーンチーのマウリヤ期遺構を代表年代とする仏舎利建築。 [1]        -250        推定        Indian Buddhist stupa architecture        Reliquary mound architecture anchored to Mauryan evidence at Sanchi.        
+SANCHI_GREAT_STUPA        サーンチー第1塔        建築        作品        紀元前3世紀の核を拡張、現存形の紀元前1世紀を代理値とする。 [1]        -50        推定        Great Stupa at Sanchi        Mauryan core enlarged, c.50 BCE represents mature form.        https://en.wikipedia.org/wiki/Sanchi
+INDIAN_ROCK_CUT_ARCH        インド石窟建築        建築        様式        アジャンター初期窟（前2〜1世紀）を代表値とし発祥とは区別。 [2]        -150        推定        Indian rock-cut architecture        Anchor in early caves at Ajanta, not invention date.        
+AJANTA_CAVE_1        アジャンター第1窟        建築        作品        後期僧院窟、5世紀の中間値。 [2,3]        475        推定        Ajanta Cave 1        Later-phase vihara, midpoint of fifth century.        https://en.wikipedia.org/wiki/Ajanta_Caves
+ELLORA_KAILASA        エローラ・カイラーサナータ寺院（第16窟）        建築        作品        岩山を掘ったインドの寺院、8世紀半ば。 [4]        750        推定        Kailasa Temple at Ellora        Temple excavated from living rock, mid-eighth century.        https://en.wikipedia.org/wiki/Kailasa_Temple,_Ellora
+AJANTA_BUDDHIST_MURAL        アジャンター仏教壁画        絵画        様式        初期窟の絵画が残る前2〜1世紀を錨、5〜6世紀に成熟。 [2]        -100        推定        Ajanta Buddhist mural painting        Early painted caves anchor the tradition, later flourishing in fifth–sixth centuries.        
+AJANTA_PADMAPANI        アジャンター第1窟・蓮華手菩薩        絵画        作品        450〜500年頃の壁画、中央値。 [3]        475        推定        Bodhisattva Padmapani, Ajanta Cave 1        Mural of lotus-bearing bodhisattva, c.450–500.        
+CENTRAL_JAVANESE_TEMPLE_ARCH        中部ジャワ古典寺院建築        建築        様式        8〜10世紀の地域的建築分類、初期の代表値。 [5,6]        750        推定        Classical Central Javanese temple architecture        Regional category for Buddhist and Hindu stone temples, eighth-century anchor.        
+BOROBUDUR        ボロブドゥール        建築        作品        シャイレーンドラ朝、8〜9世紀造営の9世紀初頭代表値。 [5]        825        推定        Borobudur        Buddhist monument of Syailendra dynasty; early ninth-century proxy.        https://en.wikipedia.org/wiki/Borobudur
+PRAMBANAN        プランバナン寺院群・中心部        建築        作品        UNESCOの9世紀原構造・10世紀記述の境界。 [6]        900        推定        Prambanan central temple complex        Shiva temple complex, c.900 bridges broad ninth–tenth-century dating.        https://en.wikipedia.org/wiki/Prambanan
+ANGKOR_KHMER_ARCH        アンコール期クメール建築        建築        様式        9〜15世紀の寺院・都市建築、9世紀開始代理値。 [7]        800        推定        Angkor-period Khmer architecture        Temple and city architecture of Khmer empire, ninth-century anchor.        
+ANGKOR_WAT        アンコール・ワット        建築        作品        12世紀ヴィシュヌ寺院、1116〜1150の終端。 [7,8]        1150        推定        Angkor Wat        Vishnu temple; end of cited construction range 1116–1150.        https://en.wikipedia.org/wiki/Angkor_Wat
+BAYON_TEMPLE        バイヨン寺院        建築        作品        12世紀末〜13世紀初頭の代表値、後世増築あり。 [7,8]        1200        推定        Bayon Temple        State temple of Angkor Thom, c.1200 with later additions.        https://en.wikipedia.org/wiki/Bayon
+CHOLA_TEMPLE_ARCH        チョーラ朝寺院建築        建築        様式        南インド王朝期の9〜10世紀を代理値。 [9]        900        推定        Chola temple architecture        South Indian Chola temple tradition, dynastic anchor.        
+BRIHADISVARA_THANJAVUR        ブリハディーシュヴァラ寺院（タンジャーヴール）        建築        作品        治世25年（1009〜1010）奉献、1010を採用。 [9]        1010        確定        Brihadisvara Temple, Thanjavur        Temple consecrated in Rajaraja I's 25th regnal year, 1009–1010.        https://en.wikipedia.org/wiki/Brihadisvara_Temple
+BAGAN_BUDDHIST_MURALS        バガン仏教壁画        絵画        様式        11〜13世紀寺院造営の代表年代。 [10,11]        1100        推定        Bagan Buddhist mural painting        Painting of Bagan period, c.1100 proxy.        
+LOKAH_TEIK_PAN_EAST_MURAL        ローカテイッパン寺院東壁壁画        絵画        作品        仏伝・本生譚、研究の12世紀初頭を代表。 [11]        1120        推定        East-wall murals of Lokahteikpan Temple        Buddhist narratives dated approximately early twelfth century.        
+MUGHAL_ARCH        ムガル建築        建築        様式        王朝成立年を発祥ではなく代理値として採用。 [12,13]        1526        推定        Mughal architecture        Dynastic anchor 1526, not exact stylistic origin.        https://en.wikipedia.org/wiki/Mughal_architecture
+HUMAYUN_TOMB        フマーユーン廟        建築        作品        大規模な庭園墓廟、UNESCO年。 [12]        1570        確定        Humayun's Tomb        Grand garden-tomb, dated 1570 by UNESCO.        
+TAJ_MAHAL        タージ・マハル        建築        作品        白大理石の墓廟、本体1631〜1648終年、附属工事区別。 [13]        1648        確定        Taj Mahal        White-marble mausoleum, 1648 UNESCO construction endpoint.        https://en.wikipedia.org/wiki/Taj_Mahal
+MUGHAL_PAINTING        ムガル絵画        絵画        様式        ペルシアとインドの宮廷工房実践の融合、1550年代代理値。 [14]        1550        推定        Mughal painting        Court painting integrating Persian and Indian practices, 1550s anchor.        https://en.wikipedia.org/wiki/Mughal_painting
+HAMZANAMA_SUPPLICANT        『ハムザ・ナーマ』寺院で祈る人物の頁        絵画        作品        アクバルの大型写本一葉、メト1570頃。 [15]        1570        推定        A Supplicant at a Hindu Temple, Hamzanama folio        Folio from Akbar's illustrated Hamzanama, c.1570.        
+RAJA_BIKRAMAJIT_PORTRAIT        ラージャ・ビクラマジートの肖像（表面）        絵画        作品        ビチトルの肖像、メト表面ca.1620、裏面と区別。 [16]        1620        推定        Portrait of Raja Bikramajit (recto)        Portrait by Bichitr, c.1620 for recto only.        
+PAHARI_PAINTING        パハーリー絵画        絵画        様式        北インド山麓の諸宮廷、17世紀初頭の代理値。 [17]        1600        推定        Pahari painting        Northern Indian hill courts, early seventeenth-century anchor.        https://en.wikipedia.org/wiki/Pahari_painting
+SHIVA_PARVATI_CHAUPAR        チャウパルをするシヴァとパールヴァティー        絵画        作品        バソーリーの『ラサマンジャリー』一葉、年記1694〜95終年。 [18]        1695        推定        Shiva and Parvati Playing Chaupar        Basohli Rasamanjari folio, end of dated 1694–95 range.        
+2. エッジ候補（TSV・16件）
+始点        終点        種別        根拠        関係年        年確度        英語根拠
+SANCHI_GREAT_STUPA        INDIAN_STUPA_ARCH        帰属        成熟したストゥーパの作例。 [1]        -50        推定        Mature example of stupa architecture.
+AJANTA_CAVE_1        INDIAN_ROCK_CUT_ARCH        帰属        岩盤を掘削した僧院窟。 [2,3]        475        推定        Rock-excavated vihara.
+ELLORA_KAILASA        INDIAN_ROCK_CUT_ARCH        帰属        岩山から掘り出された寺院。 [4]        750        推定        Temple excavated from living rock.
+AJANTA_PADMAPANI        AJANTA_BUDDHIST_MURAL        帰属        第1窟の代表壁画。 [3]        475        推定        Representative Cave 1 Buddhist mural.
+BOROBUDUR        CENTRAL_JAVANESE_TEMPLE_ARCH        帰属        8〜9世紀ジャワ仏教建築。 [5]        825        推定        Eighth–ninth-century Javanese Buddhist monument.
+PRAMBANAN        CENTRAL_JAVANESE_TEMPLE_ARCH        帰属        同地域のヒンドゥー教寺院、直接継承とはしない。 [6]        900        推定        Hindu stone temple in the same region, not direct descent.
+ANGKOR_WAT        ANGKOR_KHMER_ARCH        帰属        UNESCOの代表的クメール建築。 [7,8]        1150        推定        UNESCO exemplar of Khmer architecture.
+BAYON_TEMPLE        ANGKOR_KHMER_ARCH        帰属        アンコール期中心寺院。 [7,8]        1200        推定        Angkor-period state temple.
+BRIHADISVARA_THANJAVUR        CHOLA_TEMPLE_ARCH        帰属        大チョーラ朝寺院群の代表。 [9]        1010        確定        Principal Great Living Chola Temple.
+LOKAH_TEIK_PAN_EAST_MURAL        BAGAN_BUDDHIST_MURALS        帰属        専門研究のバガン仏教壁画。 [10,11]        1120        推定        Specialist study of Bagan Buddhist mural program.
+HUMAYUN_TOMB        MUGHAL_ARCH        帰属        ムガル朝庭園墓廟の先例。 [12]        1570        確定        Major precedent for Mughal garden-tombs.
+TAJ_MAHAL        MUGHAL_ARCH        帰属        代表的ムガル墓廟。 [13]        1648        確定        Landmark Mughal mausoleum.
+TAJ_MAHAL        ISLAMIC_ARCH        帰属        UNESCOがインドのイスラーム美術の代表とする。広義帰属。 [13]        1648        確定        UNESCO masterpiece of Muslim art in India; broad affiliation.
+HAMZANAMA_SUPPLICANT        MUGHAL_PAINTING        帰属        初期ムガル融合様式の実例。 [15]        1570        推定        Example of early Mughal hybrid idiom.
+RAJA_BIKRAMAJIT_PORTRAIT        MUGHAL_PAINTING        帰属        ムガル宮廷アルバムの肖像。 [16]        1620        推定        Portrait in Mughal imperial album.
+SHIVA_PARVATI_CHAUPAR        PAHARI_PAINTING        帰属        バソーリー宮廷の作例。 [18]        1695        推定        Basohli court work.
+3. エポック候補（2件）
+475頃：アジャンター第1窟・蓮華手菩薩。建築と絵画を別ノードで扱う転換点。
+1150頃：アンコール・ワット。寺院建築の大規模な地域展開を表す代表値。
+4. 保留と理由
+・インド→ジャワ→クメールという直線的系譜は、形態・宗教の共通性だけでは裏付けられないため保留。仏教→ヒンドゥー教への直接継承も設定しない。
+・作者の生年が不明な壁画・寺院には人物ノードを無理に追加しない。施主と制作者を同一視しない。
+・インド石窟建築の技術的直接継承は根拠不足のため保留。作品と様式の帰属のみ登録候補とする。
+・アジャンターの石窟（建築）と壁画（絵画）は別ノード。既存ISLAMIC_ARCHへの線は広義の帰属であり、様式発祥や直接影響を意味しない。
+・専用Wikipedia記事が未確認の場合は空欄とし、根拠資料のURLを別記。
+・様式名は統合用の分類案であり、他の地域別依頼との概念重複は統合担当が照合する。
+根拠資料（18項目）
+1 UNESCO Sanchi https://whc.unesco.org/en/list/524 ; https://whc.unesco.org/en/documents/9442
+2 UNESCO Ajanta https://whc.unesco.org/en/list/242/
+3 Smarthistory https://smarthistory.org/the-caves-of-ajanta ; https://smarthistory.org/bodhisattvas-introduction/
+4 UNESCO / Smarthistory https://whc.unesco.org/en/list/243/ ; https://smarthistory.org/the-multireligious-caves-at-ellora/
+5 UNESCO Borobudur https://whc.unesco.org/en/list/592/
+6 UNESCO Prambanan https://whc.unesco.org/en/list/642/
+7 UNESCO Angkor https://whc.unesco.org/en/list/668
+8 Smarthistory https://smarthistory.org/period-culture-style/angkor-period/ ; https://smarthistory.org/angkor-wat/ ; https://smarthistory.org/bayon-temple-angkor-thom/
+9 UNESCO Chola https://whc.unesco.org/en/list/250/
+10 UNESCO Bagan https://whc.unesco.org/en/list/1588/
+11 KCI https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002565985
+12 UNESCO Humayun https://whc.unesco.org/en/list/232
+13 UNESCO Taj https://whc.unesco.org/en/list/252
+14 Met https://www.metmuseum.org/essays/the-art-of-the-mughals-before-1600 ; https://www.metmuseum.org/essays/the-art-of-the-mughals-after-1600
+15 Met https://www.metmuseum.org/art/collection/search/825585
+16 Met https://www.metmuseum.org/art/collection/search/451257
+17 Met https://www.metmuseum.org/essays/poetic-allusions-in-the-rajput-and-pahari-painting-of-india ; https://www.metmuseum.org/perspectives/seeing-the-divine-bhadrakali-early-pahari-painting
+18 Met https://www.metmuseum.org/art/collection/search/37942
+検証：既存234 IDとの衝突なし、新規ID25件・帰属16件・端点存在・作品→様式の型・全新規ノードの接続・重複辺なし。

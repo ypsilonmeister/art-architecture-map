@@ -1,0 +1,428 @@
+﻿W-409 様式マップ：中国絵画の様式と理論（かなめ）
+担当: かなめ（Claude）／作成: 2026-12-15 JST／対象: ypsilonmeister/art-architecture-map（現行 nodes_merged.csv 234ノード・edges_merged.csv 289エッジを確認。新規 id はいずれも既存と重複しない）
+規模: 新規ノード23（様式11・技法4・人物7・作品1）・新規エッジ22。既存の水墨画（SUIBOKU_GA）へ、馬夏様式と禅林の水墨画の2本の系譜で接続した。
+W-410（なぎ）との分担: 顧愷之・范寛・郭熙・趙孟頫・黄公望ら画家と代表作は W-410 側。ここでは様式と理論を中心にした。取り込み時に足せる線の候補: GUO_XI → SANYUAN［発明］、FAN_KUAN → MONUMENTAL_LANDSCAPE［確立］、ZHAO_MENGFU → YUAN_LITERATI_LANDSCAPE［確立］、元末四大家の作品 → YUAN_LITERATI_LANDSCAPE［帰属］（id は W-410 の表記に合わせること）。
+確認状況: 宗炳・李思訓・王維・蘇軾・戴進・沈周・文徵明・董其昌の生年、六法の『古画品録』（c.550）、戴進＝浙派の祖、沈周＝呉派の祖、李思訓＝北宗・王維＝南宗の祖（董其昌）は英語版 Wikipedia の導入文で照合した。様式の年はすべて代理値。郭若虚の「気韻非師」、師弟の関係年（1489）は知識ベースで、一次文献は未照合。wiki リンクは照合できたページのみ記入し、残りは空欄。
+(1) ノード一覧
+id
+	名前
+	分野
+	種別
+	一言
+	年
+	年確度
+	英語名
+	英語説明
+	wikiリンク
+	ZONG_BING
+	宗炳
+	絵画
+	人物
+	南朝宋の隠者・画家。山水を描く意味を論じた最古の山水画論『画山水序』を書いた。
+	375
+	確定
+	Zong Bing
+	Recluse and painter of the Liu Song dynasty (Southern Dynasties) who wrote the earliest surviving essay on landscape painting.
+	https://en.wikipedia.org/wiki/Zong_Bing
+	HUA_SHANSHUI_XU
+	画山水序（作品）
+	絵画
+	作品
+	宗炳の山水画論。山水は形をもちながら霊に通じるとし、遠近の縮尺にも触れる。年は晩年の執筆とみる推定。
+	440
+	推定
+	Preface on Landscape Painting
+	Zong Bing's essay arguing that landscape has form yet reaches the spiritual, and touching on scale with distance. The year assumes writing late in life.
+	
+
+	SIX_PRINCIPLES
+	謝赫の六法（技法）
+	絵画
+	技法
+	気韻生動・骨法用筆・応物象形・随類賦彩・経営位置・伝移模写の六つの評価基準。謝赫『古画品録』の序に記され、以後の中国画論の土台になった。
+	550
+	推定
+	Six principles of Chinese painting
+	Six criteria from spirit resonance to copying, set out in the preface of Xie He's Record of the Classification of Old Painters (c. 550); the basis of later Chinese painting theory.
+	https://en.wikipedia.org/wiki/Six_principles_of_Chinese_painting
+	SHANSHUI
+	山水画（様式）
+	絵画
+	様式
+	山と水を主題に自然の全体を描く中国の絵画様式。人物画の背景から独立した。年は現存最古級の山水とされる隋の展子虔『遊春図』の時代に置いた代理値。
+	600
+	推定
+	Shan shui painting
+	Chinese painting of mountains and water depicting nature as a whole, which grew out of the backgrounds of figure painting. The year is a proxy for the Sui-period Spring Outing attributed to Zhan Ziqian.
+	https://en.wikipedia.org/wiki/Shan_shui
+	LI_SIXUN
+	李思訓
+	絵画
+	人物
+	唐の宗室・画家。金碧・青緑の濃彩で山水を描いた。董其昌は北宗画の祖とした。生年は653年説もある。
+	651
+	推定
+	Li Sixun
+	Tang royal and painter of landscapes in rich blue-green and gold; Dong Qichang named him founder of the Northern School. Some give 653 as his birth year.
+	https://en.wikipedia.org/wiki/Li_Sixun
+	BLUE_GREEN_LANDSCAPE
+	青緑山水（様式）
+	絵画
+	様式
+	群青と緑青の鉱物顔料で山を塗る、装飾的な濃彩の山水。年は李思訓の活動期に置いた代理値。
+	700
+	推定
+	Blue-green landscape
+	Decorative landscape coloured with azurite and malachite pigments. The year is a proxy for Li Sixun's active years.
+	
+
+	WANG_WEI
+	王維
+	絵画
+	人物
+	盛唐の詩人・画家。水墨の山水を始めたと伝えられ、董其昌は南宗画の祖とした。生年は701年説もある。
+	699
+	推定
+	Wang Wei
+	High Tang poet and painter, traditionally credited with beginning ink landscape; Dong Qichang named him founder of the Southern School. Some give 701 as his birth year.
+	https://en.wikipedia.org/wiki/Wang_Wei_(Tang_dynasty)
+	INK_LANDSCAPE
+	水墨山水（様式）
+	絵画
+	様式
+	色を使わず墨の濃淡と筆の勢いだけで山水を描く様式。唐代中期に成立したとされる。年は王維の活動期に置いた代理値。
+	750
+	推定
+	Ink-wash landscape
+	Landscape painted only in gradations of ink and brush energy, thought to have formed in the mid Tang. The year is a proxy for Wang Wei's active years.
+	https://en.wikipedia.org/wiki/Ink_wash_painting
+	CUNFA
+	皴法（技法）
+	絵画
+	技法
+	岩や山肌の凹凸と質感を、決まった筆の型（雨点皴・披麻皴・斧劈皴など）で描き分ける技法。五代〜北宋に体系化した。年は北宋建国に置いた代理値。
+	960
+	推定
+	Cun (texture strokes)
+	Set brush patterns (raindrop, hemp-fibre, axe-cut and others) for rendering the relief and texture of rock. Systematised from the Five Dynasties into the Northern Song; the year is a proxy at the founding of the Song.
+	
+
+	MONUMENTAL_LANDSCAPE
+	北宋の巨碑的山水（様式）
+	絵画
+	様式
+	画面中央に大きな主山を立て、見上げる構図で自然の秩序を示す北宋の山水。范寛・郭熙らの時代。年は北宋建国に置いた代理値。
+	960
+	推定
+	Northern Song monumental landscape
+	Northern Song landscape with a great central peak seen from below, showing the order of nature; the age of Fan Kuan and Guo Xi. The year is a proxy at the founding of the Song.
+	
+
+	SANYUAN
+	三遠法（技法）
+	絵画
+	技法
+	高遠（見上げる）・深遠（奥をのぞく）・平遠（水平に見渡す）の三つの視点で山を描き分ける構図法。郭熙の画論『林泉高致』に記された。年は郭熙の晩年に置いた推定。
+	1080
+	推定
+	Three distances
+	A compositional method that renders mountains from three viewpoints: high, deep and level distance. Recorded in Guo Xi's treatise Linquan gaozhi; the year is set at his late years.
+	
+
+	SU_SHI
+	蘇軾（蘇東坡）
+	絵画
+	人物
+	北宋の文人・政治家・書家・画家。形が似ているかで絵を論じるのは子どもの見方だと述べ、士大夫の絵（士人画）を説いた。
+	1037
+	確定
+	Su Shi
+	Northern Song scholar-official, poet, calligrapher and painter who said judging a painting by likeness is a child's view, and championed the painting of scholar-gentlemen.
+	https://en.wikipedia.org/wiki/Su_Shi
+	LITERATI_PAINTING
+	文人画（様式）
+	絵画
+	様式
+	職業画家ではない文人が、詩・書と一体の教養として描く絵画。形の再現より画家の人格と筆意を重んじる。年は蘇軾らの議論が出た北宋後期に置いた代理値。
+	1070
+	推定
+	Literati painting
+	Painting by scholars rather than professionals, as part of a culture joined with poetry and calligraphy, valuing the painter's character and brush over likeness. The year is a proxy for the late Northern Song debates of Su Shi and his circle.
+	https://en.wikipedia.org/wiki/Literati_painting
+	MA_XIA_STYLE
+	馬夏様式（南宋院体山水）（様式）
+	絵画
+	様式
+	南宋の宮廷画家、馬遠と夏珪の山水。景物を画面の片隅に寄せ、大きな余白に霧と水面を残す「辺角の景」。年は両者の活動期に置いた代理値。
+	1190
+	推定
+	Ma-Xia school
+	Landscape of the Southern Song court painters Ma Yuan and Xia Gui, pushing motifs to one corner and leaving wide empty space for mist and water. The year is a proxy for their active years.
+	
+
+	CHAN_INK_PAINTING
+	禅林の水墨画（様式）
+	絵画
+	様式
+	南宋〜元の禅僧や禅寺周辺の画家（牧谿・玉澗ら）による、速い筆と省略の水墨画。中国では傍流だったが、多くが日本に渡り珍重された。年は代理値。
+	1250
+	推定
+	Chan ink painting
+	Quick, abbreviated ink painting by Chan monks and painters around Chan temples (Muqi, Yujian) in the Southern Song and Yuan. Marginal in China, much of it went to Japan and was treasured. The year is a proxy.
+	
+
+	YUAN_LITERATI_LANDSCAPE
+	元代の文人山水（様式）
+	絵画
+	様式
+	モンゴル支配下で官を離れた文人たちが、隠逸の心を山水に託した様式。趙孟頫が古意を掲げ、元末四大家が完成させた。年は元の国号制定（1271年）に置いた代理値。
+	1271
+	推定
+	Yuan literati landscape
+	Landscape in which scholars withdrawn from office under Mongol rule expressed reclusion; Zhao Mengfu called for the 'spirit of antiquity' and the Four Masters of the late Yuan brought it to maturity. The year is a proxy at the naming of the Yuan dynasty (1271).
+	
+
+	DAI_JIN
+	戴進
+	絵画
+	人物
+	明初の画家。南宋の馬夏様式を復興し、浙派の祖とされる。
+	1388
+	確定
+	Dai Jin
+	Early Ming painter who revived the Southern Song Ma-Xia style and is regarded as founder of the Zhe school.
+	https://en.wikipedia.org/wiki/Dai_Jin
+	ZHE_SCHOOL
+	浙派（様式）
+	絵画
+	様式
+	明代前期の職業画家・宮廷画家の流派。南宋院体の力強い筆を受け継いだ。年は戴進の活動期に置いた代理値。
+	1420
+	推定
+	Zhe school
+	Early Ming school of professional and court painters who carried on the forceful brush of the Southern Song academy. The year is a proxy for Dai Jin's active years.
+	https://en.wikipedia.org/wiki/Zhe_school_(painting)
+	SHEN_ZHOU
+	沈周
+	絵画
+	人物
+	蘇州の文人画家。官に就かず、元末四大家に学んだ温和な山水で呉派を開いた。
+	1427
+	確定
+	Shen Zhou
+	Suzhou literati painter who never held office and founded the Wu school with gentle landscapes modelled on the Yuan masters.
+	https://en.wikipedia.org/wiki/Shen_Zhou
+	WEN_ZHENGMING
+	文徵明
+	絵画
+	人物
+	沈周に学んだ蘇州の画家・書家。明四大家の一人として呉派を大成した。
+	1470
+	確定
+	Wen Zhengming
+	Suzhou painter and calligrapher, a pupil of Shen Zhou, who brought the Wu school to maturity as one of the Four Masters of Ming.
+	https://en.wikipedia.org/wiki/Wen_Zhengming
+	WU_SCHOOL
+	呉派（様式）
+	絵画
+	様式
+	明代中期、蘇州の文人画家たちの流派。元代文人山水を受け継いだ。年は沈周が40代に入る頃に置いた代理値。
+	1470
+	推定
+	Wu School
+	Mid-Ming school of Suzhou literati painters who continued the Yuan literati landscape. The year is a proxy for Shen Zhou's forties.
+	https://en.wikipedia.org/wiki/Wu_School
+	DONG_QICHANG
+	董其昌
+	絵画
+	人物
+	明末の書画家・理論家。山水画の歴史を南宗（文人）と北宗（職業画家）に二分した。
+	1555
+	確定
+	Dong Qichang
+	Late Ming calligrapher, painter and theorist who divided the history of landscape painting into Southern (literati) and Northern (professional) schools.
+	https://en.wikipedia.org/wiki/Dong_Qichang
+	NORTH_SOUTH_SCHOOLS
+	南北宗論（技法）
+	絵画
+	技法
+	禅の南宗・北宗になぞらえ、王維に始まる文人の系統を南宗、李思訓に始まる着色・職業の系統を北宗とした画史の枠組み。年は董其昌の晩年の著述期に置いた推定。
+	1600
+	推定
+	Northern and Southern Schools theory
+	A framework, modelled on the Southern and Northern schools of Chan, that traced a literati line from Wang Wei (Southern) and a coloured, professional line from Li Sixun (Northern). The year is set at Dong Qichang's later writings.
+	
+
+	(2) エッジ一覧
+始点
+	終点
+	種別
+	根拠
+	関係年
+	年確度
+	英語根拠
+	ZONG_BING
+	HUA_SHANSHUI_XU
+	制作
+	宗炳が書いた山水画論。
+	440
+	推定
+	The essay on landscape written by Zong Bing.
+	HUA_SHANSHUI_XU
+	SHANSHUI
+	帰属
+	山水を描く意味を正面から論じた最古の文章で、山水画という分野の最初の理論。
+	440
+	推定
+	The earliest text to argue the purpose of painting landscape; the first theory of the genre.
+	SIX_PRINCIPLES
+	LITERATI_PAINTING
+	可能にした
+	第一の「気韻生動」は、北宋の郭若虚が「気韻は学べず人品による」と論じたことで文人画の価値基準になった。
+	1070
+	推定
+	The first principle, spirit resonance, became the literati standard once Guo Ruoxu argued in the Northern Song that it comes from character and cannot be taught.
+	LI_SIXUN
+	BLUE_GREEN_LANDSCAPE
+	確立
+	李思訓・李昭道父子が金碧青緑の山水を代表する。
+	700
+	推定
+	Li Sixun and his son Li Zhaodao are the representative painters of gold-and-blue-green landscape.
+	BLUE_GREEN_LANDSCAPE
+	SHANSHUI
+	帰属
+	唐代の着色山水。
+	700
+	推定
+	Coloured landscape of the Tang.
+	WANG_WEI
+	INK_LANDSCAPE
+	確立
+	水墨の山水を始めた人物と伝えられる（真筆は残らず、後代の帰属による）。
+	750
+	推定
+	Traditionally credited with beginning ink landscape (no authentic work survives; the attribution is later).
+	INK_LANDSCAPE
+	SHANSHUI
+	帰属
+	墨だけで描く山水。
+	750
+	推定
+	Landscape in ink alone.
+	INK_LANDSCAPE
+	MONUMENTAL_LANDSCAPE
+	系譜
+	五代の荊浩・関仝を経て、北宋の水墨山水へ受け継がれた。
+	960
+	推定
+	Passed through Jing Hao and Guan Tong in the Five Dynasties into Northern Song ink landscape.
+	CUNFA
+	MONUMENTAL_LANDSCAPE
+	可能にした
+	岩肌を型の筆で描き分けることで、巨大な主山の量感と質感を表せた。
+	960
+	推定
+	Set texture strokes made it possible to render the mass and surface of a huge central peak.
+	SANYUAN
+	MONUMENTAL_LANDSCAPE
+	可能にした
+	三つの視点を一つの画面に組み合わせ、巨碑的山水の奥行きを作った。
+	1080
+	推定
+	Combining three viewpoints in one picture created the depth of monumental landscape.
+	SU_SHI
+	LITERATI_PAINTING
+	確立
+	形似より筆意と人格を重んじる文人の絵画観を言葉にした。
+	1070
+	推定
+	Put into words the literati view that values brush and character over likeness.
+	MONUMENTAL_LANDSCAPE
+	MA_XIA_STYLE
+	系譜
+	北宋の院体山水が南宋の宮廷で、片隅に寄せた構図と余白へ変わった。
+	1190
+	推定
+	Northern Song academy landscape turned, at the Southern Song court, into one-corner compositions with empty space.
+	INK_LANDSCAPE
+	CHAN_INK_PAINTING
+	系譜
+	水墨の技法が禅林で速い筆と省略の表現になった。
+	1250
+	推定
+	Ink technique became quick, abbreviated expression in Chan circles.
+	LITERATI_PAINTING
+	YUAN_LITERATI_LANDSCAPE
+	系譜
+	北宋の文人画の理念が、元代に山水の主流になった。
+	1271
+	推定
+	The Northern Song literati ideal became the mainstream of landscape in the Yuan.
+	YUAN_LITERATI_LANDSCAPE
+	WU_SCHOOL
+	系譜
+	沈周・文徵明は元末四大家の作風を学んで描いた。
+	1470
+	推定
+	Shen Zhou and Wen Zhengming painted after the manner of the Four Masters of the late Yuan.
+	SHEN_ZHOU
+	WU_SCHOOL
+	確立
+	呉派の祖とされる。
+	1470
+	推定
+	Regarded as founder of the Wu school.
+	SHEN_ZHOU
+	WEN_ZHENGMING
+	師弟
+	文徵明は若い頃に沈周に絵を学んだ。
+	1489
+	推定
+	Wen Zhengming studied painting with Shen Zhou as a young man.
+	MA_XIA_STYLE
+	ZHE_SCHOOL
+	系譜
+	浙派は南宋院体の馬夏様式を復興した。
+	1420
+	推定
+	The Zhe school revived the Southern Song Ma-Xia manner.
+	DAI_JIN
+	ZHE_SCHOOL
+	確立
+	浙派の祖とされる。
+	1420
+	推定
+	Regarded as founder of the Zhe school.
+	DONG_QICHANG
+	NORTH_SOUTH_SCHOOLS
+	発明
+	画論（『画禅室随筆』などにまとめられた言説）で山水画史を南北二宗に分けた。
+	1600
+	推定
+	Divided the history of landscape into two schools in writings later collected in Huachanshi suibi and elsewhere.
+	MA_XIA_STYLE
+	SUIBOKU_GA
+	系譜
+	室町の水墨画は南宋院体の馬遠・夏珪を手本とした。雪舟にも夏珪様の倣古作がある。
+	1400
+	推定
+	Muromachi ink painting took Ma Yuan and Xia Gui of the Southern Song academy as models; Sesshu painted works after Xia Gui.
+	CHAN_INK_PAINTING
+	SUIBOKU_GA
+	系譜
+	牧谿・玉澗らの作品が禅寺を通じて日本に渡り、室町水墨画の規範になった。
+	1400
+	推定
+	Works by Muqi, Yujian and others reached Japan through Zen temples and became models for Muromachi ink painting.
+	(3) エポック候補（任意・最大2件）
+* 550 謝赫の六法 — 絵の良し悪しを測る物差しが、初めて六つの言葉で書き留められた。その第一「気韻生動」は、千年以上たっても答えの出ない問いとして残った。
+* 1070 文人画 — 「形が似ているかで絵を論じるのは子どもの見方だ」。蘇軾のこの一言で、絵は写すものから、描く人の心を見せるものに変わった。（年は代理値）
+(4) 保留・見送りとその理由
+* 人物ノードにしない: 謝赫（生没年不詳）、荊浩・関仝（生年に確かな根拠なし）、馬遠・夏珪・牧谿・玉澗（生年に幅が大きい）。様式ノードの一言で名前のみ触れた。
+* 保留: 浙派 → 雪舟。雪舟は明で李在に学んだと自ら記しているが、李在は生年不詳で人物ノードにできず、浙派の様式からの系譜線も記録の解釈が割れるため引かない。
+* 保留: 南北宗論 → 日本の南画（文人画）。日本の南画ノードが地図に無いため。次ラウンドで池大雅・与謝蕪村と合わせて検討できる。
+* 保留: 宋代の院体花鳥画、明清の正統派（四王）、八大山人・石濤などの個性派。様式として足せるが規模の都合で次ラウンド候補。
+* 見送り: 李思訓 → 王維、王維 → 李思訓などの対比の線。董其昌が後から二人を祖に据えた評価であり、師弟や系譜の記録ではない。南北宗論の一言に記載するにとどめた。
+* 見送り: 六法 → 山水画。六法は本来人物画の評価基準であり、山水画に直接つながる記録は弱い。文人画への線（郭若虚経由）だけを引いた。
+* 見送り: 『林泉高致』を作品ノードにする案。郭熙の言葉を子の郭思がまとめた書で成立年が定まらないため、三遠法（技法）として置いた。
