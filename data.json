@@ -1,0 +1,77 @@
+{
+ "nodes": [
+  {
+   "id": "GREAT_PYRAMID",
+   "name": "ギザの大ピラミッド",
+   "field": "建築",
+   "group": "建築",
+   "desc": "クフ王の墓として築かれた最大のピラミッド。石積みだけで146mを積み上げた。",
+   "year": -2560,
+   "yearConf": "推定",
+   "source": "",
+   "step": 1,
+   "wiki": "ギザの大ピラミッド",
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Great Pyramid of Giza",
+   "epoch": "エジプトの王は、石を146mの高さまで積み上げた。正確な直線と方位で組まれた墓は、以後4000年の建築の出発点になった。",
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "The largest pyramid, built as the tomb of Khufu. 146 metres raised with masonry alone."
+  },
+  {
+   "id": "ROMAN_CONCRETE",
+   "name": "ローマン・コンクリート",
+   "field": "土木",
+   "group": "土木",
+   "desc": "火山灰と石灰と骨材を混ぜ、水中でも固まるローマの建材。パンテオンのドームを支えた。",
+   "year": -150,
+   "yearConf": "推定",
+   "source": "",
+   "step": 1,
+   "wiki": "古代ローマのコンクリート",
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Roman concrete",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Rome's building material of volcanic ash, lime and aggregate, which set even under water. It carried the dome of the Pantheon."
+  },
+  {
+   "id": "PANTHEON",
+   "name": "パンテオン",
+   "field": "建築",
+   "group": "建築",
+   "desc": "ローマに現存する古代神殿。直径43mの無筋コンクリートドームは今も世界最大級。",
+   "year": 125,
+   "yearConf": "確定",
+   "source": "",
+   "step": 1,
+   "wiki": "パンテオン (ローマ)",
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Pantheon",
+   "epoch": "ローマの神殿に、直径43mのドームが架かった。支えの柱なしに石とコンクリートだけで作られた天井は、以後1800年、誰にも超えられなかった。",
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A surviving ancient temple in Rome. Its 43-metre unreinforced concrete dome is still among the world's largest."
+  }
+ ],
+ "edges": [
+  {
+   "s": "ROMAN_CONCRETE",
+   "t": "PANTHEON",
+   "type": "実現",
+   "basis": "パンテオンのドームはローマン・コンクリートで築かれた",
+   "basis_en": "The dome of the Pantheon was built with Roman concrete",
+   "source": "",
+   "year": 125,
+   "yearConf": "確定",
+   "step": 1
+  }
+ ]
+}
