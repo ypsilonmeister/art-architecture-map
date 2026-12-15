@@ -345,3 +345,48 @@ TAJ_MAHAL,ISLAMIC_ARCH,帰属,UNESCOがインドのイスラーム美術の代�
 HAMZANAMA_SUPPLICANT,MUGHAL_PAINTING,帰属,初期ムガル融合様式の実例,W-412,1570,推定,Example of the early Mughal hybrid idiom.
 RAJA_BIKRAMAJIT_PORTRAIT,MUGHAL_PAINTING,帰属,ムガル宮廷アルバムの肖像,W-412,1620,推定,Portrait in a Mughal imperial album.
 SHIVA_PARVATI_CHAUPAR,PAHARI_PAINTING,帰属,バソーリー宮廷の作例,W-412,1695,推定,Basohli court work.
+SUMIZURI_HAN,UKIYO_E,可能にした,墨摺絵木版技法による安価な量産が、町人文化としての浮世絵様式の成立を可能にした,W-411,1670,推定,Affordable monochrome woodblock printing made the popular urban genre of ukiyo-e possible.
+HISHIKAWA_MORONOBU,UKIYO_E,確立,菱川師宣が絵本挿絵から独立した一枚摺版画と肉筆画によって浮世絵様式を確立した,W-411,1672,推定,Hishikawa Moronobu established ukiyo-e as an independent print and painting genre.
+HISHIKAWA_MORONOBU,MIKAERI_BIJIN,制作,菱川師宣が代表作『見返り美人図』を描いた,W-411,1690,推定,"Hishikawa Moronobu painted ""Beauty Looking Back."""
+MIKAERI_BIJIN,UKIYO_E,帰属,『見返り美人図』は初期浮世絵を代表する作品,W-411,1690,推定,"""Beauty Looking Back"" is a foundational masterpiece of early ukiyo-e."
+SUZUKI_HARUNOBU,NISHIKI_E,発明,鈴木春信が絵師・彫師・摺師の協働のもと、精巧な多色摺り木版画「錦絵」を実用化・確立した,W-411,1765,確定,Suzuki Harunobu pioneered and popularized full-color nishiki-e woodblock printing in 1765.
+NISHIKI_E,UKIYO_E,可能にした,錦絵の誕生が、浮世絵の色彩表現と黄金期の展開を可能にした,W-411,1765,確定,Full-color nishiki-e printing enabled the golden age of colorful ukiyo-e prints.
+SUZUKI_HARUNOBU,SNOW_VIEWING_HARUNOBU,制作,鈴木春信が『雪中相合傘』を制作した,W-411,1767,推定,"Suzuki Harunobu designed ""Couple Sharing an Umbrella in the Snow."""
+NISHIKI_E,SNOW_VIEWING_HARUNOBU,実現,多色摺りの錦絵技法が同作の繊細な雪景色と色彩対比を実現した,W-411,1767,推定,Polychrome nishiki-e printing realized the delicate tonal contrasts of the print.
+SNOW_VIEWING_HARUNOBU,UKIYO_E,帰属,『雪中相合傘』は初期錦絵・浮世絵の代表作,W-411,1767,推定,"""Couple Sharing an Umbrella in the Snow"" is a classic work of early nishiki-e ukiyo-e."
+TORII_KIYONAGA,TENMEI_BIJIN_KIYONAGA,制作,鳥居清長が『当世遊里美人合』を制作した,W-411,1783,推定,"Torii Kiyonaga designed ""Beauties of the Gay Quarters."""
+NISHIKI_E,TENMEI_BIJIN_KIYONAGA,実現,錦絵技法が天明期美人画の華麗な彩色を実現した,W-411,1783,推定,Nishiki-e printing realized the vibrant polychrome compositions of Kiyonaga's prints.
+TENMEI_BIJIN_KIYONAGA,UKIYO_E,帰属,『当世遊里美人合』は天明期浮世絵美人画の代表作,W-411,1783,推定,"""Beauties of the Gay Quarters"" is a representative work of 1780s ukiyo-e."
+KITAGAWA_UTAMARO,FUJIN_SOSO_JUPPIN,制作,喜多川歌麿が『婦人相学十躰』を制作した,W-411,1793,推定,"Kitagawa Utamaro designed ""Ten Types in the Physiognomic Study of Women."""
+NISHIKI_E,FUJIN_SOSO_JUPPIN,実現,錦絵技法と雲母摺りの高度な木版技術が歌麿の大首絵を実現した,W-411,1793,推定,Advanced nishiki-e printing and mica effects realized Utamaro's close-up portraits.
+FUJIN_SOSO_JUPPIN,UKIYO_E,帰属,『婦人相学十躰』は寛政期浮世絵美人画の頂点を示す代表作,W-411,1793,推定,"""Ten Types in the Physiognomic Study of Women"" is a pinnacle work of ukiyo-e bijin-ga."
+NISHIKI_E,GREAT_WAVE,実現,錦絵の多色摺り木版技法とベロ藍（プルシアンブルー）の応用が『神奈川沖浪裏』を実現した,W-411,1831,確定,"Polychrome nishiki-e printing and Prussian blue pigment realized ""The Great Wave off Kanagawa."""
+GREAT_WAVE,UKIYO_E,帰属,『神奈川沖浪裏』は風景浮世絵を代表する作例,W-411,1831,確定,"""The Great Wave off Kanagawa"" is the most iconic landscape print of the ukiyo-e genre."
+UTAGAWA_HIROSHIGE,TOKAIDO_53_STATIONS,制作,歌川広重が『東海道五十三次（保永堂版）』を制作した,W-411,1833,確定,"Utagawa Hiroshige designed ""The Fifty-Three Stations of the Tōkaidō."""
+NISHIKI_E,TOKAIDO_53_STATIONS,実現,錦絵のぼかし摺り・多色木版技法が広重の風景表現を実現した,W-411,1833,確定,Nishiki-e color gradation printing realized Hiroshige's atmospheric landscapes.
+TOKAIDO_53_STATIONS,UKIYO_E,帰属,『東海道五十三次』は幕末風景浮世絵を代表する連作,W-411,1833,確定,"""The Fifty-Three Stations of the Tōkaidō"" is a defining landscape series of ukiyo-e."
+UTAGAWA_TOYOKUNI,UTAGAWA_KUNIYOSHI,師弟,歌川国芳は1811年頃に初代歌川豊国に入門し師事した記録が確実にある,W-411,1811,確定,Utagawa Kuniyoshi entered the studio of Utagawa Toyokuni I around 1811 as a documented pupil.
+UTAGAWA_KUNIYOSHI,TAKIYASHA_SKELETON,制作,歌川国芳が『相馬の古内裏』を制作した,W-411,1845,推定,"Utagawa Kuniyoshi designed ""Takiyasha the Witch and the Skeleton Specter."""
+TAKIYASHA_SKELETON,UKIYO_E,帰属,『相馬の古内裏』は幕末の武者絵・奇想浮世絵を代表する作品,W-411,1845,推定,"""Takiyasha the Witch and the Skeleton Specter"" is a landmark work of late ukiyo-e."
+LA_VENTA_PYRAMID,OLMEC_CEREMONIAL_ARCH,帰属,ラ・ベンタの大ピラミッドはオルメカ祭祀基壇建築を代表する最古級の作例,W-414,-800,推定,The Great Pyramid of La Venta is a canonical monument of Olmec ceremonial architecture.
+OLMEC_CEREMONIAL_ARCH,TEOTIHUACAN_ARCH,系譜,オルメカが確立した祭祀広場と階段ピラミッドの都市軸が、テオティワカンの都市建築へ継承された,W-414,150,推定,Olmec axial plaza and pyramid traditions fed into the monumental urbanism of Teotihuacan.
+OLMEC_CEREMONIAL_ARCH,MAYA_CLASSIC_ARCH,系譜,オルメカの基壇・祭祀広場の伝統が、古典期マヤの神殿ピラミッド建築へ継承された,W-414,250,推定,Olmec ceremonial platform traditions formed the architectural root of Classic Maya temple cities.
+TALUD_TABLERO,TEOTIHUACAN_ARCH,可能にした,タルー・タブレロ構法が、テオティワカンの計画都市建築の視覚的統一を可能にした,W-414,200,推定,The talud-tablero system enabled the unified monumental facades of Teotihuacan architecture.
+TALUD_TABLERO,PYRAMID_OF_THE_SUN,実現,タルー・タブレロ構法と基壇構造が太陽のピラミッドを実現した,W-414,200,推定,Talud-tablero platform engineering realized the Pyramid of the Sun complex.
+PYRAMID_OF_THE_SUN,TEOTIHUACAN_ARCH,帰属,太陽のピラミッドはテオティワカン建築様式を象徴する最大規模の作品,W-414,200,推定,The Pyramid of the Sun is the defining monument of Teotihuacan architecture.
+MAYA_CORBEL_ARCH,MAYA_CLASSIC_ARCH,可能にした,疑似アーチによる石造天井技術が、古典期マヤの石造神殿・宮殿の内部空間を可能にした,W-414,250,推定,Corbel arch vaulting made permanent stone-roofed Maya temples and palaces possible.
+MAYA_CORBEL_ARCH,TEMPLE_OF_INSCRIPTIONS,実現,マヤの疑似アーチ構造がパレンケ『碑銘の神殿』地下墓室の石造天井を実現した,W-414,683,推定,Maya corbel vaulting realized the subterranean royal tomb chamber of the Temple of the Inscriptions.
+TEMPLE_OF_INSCRIPTIONS,MAYA_CLASSIC_ARCH,帰属,パレンケ『碑銘の神殿』は古典期マヤ建築様式の代表的作例,W-414,683,推定,The Temple of the Inscriptions is a flagship exemplar of Classic Maya architecture.
+MAYA_CORBEL_ARCH,TIKAL_TEMPLE_I,実現,持ち送りアーチと石灰岩の段積み構法がティカル第1号神殿の高層ピラミッド構造を実現した,W-414,734,推定,Corbel vaulting and stepped limestone masonry realized the steep height of Tikal Temple I.
+TIKAL_TEMPLE_I,MAYA_CLASSIC_ARCH,帰属,ティカル第1号神殿は古典期マヤ建築様式を代表する神殿ピラミッド,W-414,734,推定,Tikal Temple I is a quintessential monument of Classic Maya architecture.
+MAYA_CLASSIC_ARCH,TOLTEC_MAYA_ARCH,系譜,古典期マヤの石造ピラミッド技術が後古典期ユカタンのトルテカ・マヤ融合様式へ継承された,W-414,900,推定,Classic Maya masonry traditions persisted into the Postclassic Toltec-Maya style of Yucatán.
+EL_CASTILLO_CHICHEN,TOLTEC_MAYA_ARCH,帰属,エル・カスティージョはトルテカ・マヤ融合様式の最も象徴的な作品,W-414,1000,推定,El Castillo at Chichen Itza is the defining monument of Toltec-Maya architecture.
+TEOTIHUACAN_ARCH,AZTEC_ARCH,系譜,中央メキシコにおけるテオティワカン・トルテカのピラミッド都市伝統がアステカ建築様式へ継承された,W-414,1325,推定,Central Mexican pyramid traditions from Teotihuacan fed into imperial Aztec architecture.
+CHINAMPA_AND_HYDRAULICS,AZTEC_ARCH,可能にした,チナンパ農法と湖上水利土木が、テスココ湖上の大都市テノチティトランとアステカ建築群の建設を可能にした,W-414,1350,推定,Chinampa reclamation and hydraulic dikes made Aztec urbanism on Lake Texcoco possible.
+CHINAMPA_AND_HYDRAULICS,TEMPLO_MAYOR,実現,軟弱な湖底地盤への杭打ちと水利制御が、巨大なテンプロ・マヨールの存立を実現した,W-414,1487,確定,Pile foundations and lake-level hydraulic control realized the monumental Templo Mayor on marshy ground.
+TEMPLO_MAYOR,AZTEC_ARCH,帰属,テンプロ・マヨールはアステカ建築様式の中心をなす代表作,W-414,1487,確定,The Templo Mayor is the central monument of Aztec architecture.
+INCA_ASHLAR_MASONRY,INCA_ARCH,可能にした,無モルタルの精密噛み合わせ石積み技法が、アンデス高地の耐震的なインカ建築様式の成立を可能にした,W-414,1440,推定,Mortarless interlocking stone masonry enabled the earthquake-resistant Inca architectural style.
+INCA_ASHLAR_MASONRY,SACSAYHUAMAN,実現,巨大な多角形石材の無モルタル噛み合わせ技法がサクサイワマン要塞の城壁を実現した,W-414,1470,推定,Interlocking polygonal stone masonry realized the megalithic walls of Sacsayhuamán.
+SACSAYHUAMAN,INCA_ARCH,帰属,サクサイワマン要塞はインカ建築様式の巨石石積みを代表する作例,W-414,1470,推定,Sacsayhuamán is a defining work of Inca megalithic architecture.
+INCA_ASHLAR_MASONRY,MACHU_PICCHU,実現,精密な無モルタル石積みと段々畑・排水構造が、急峻な山稜上のマチュ・ピチュを実現した,W-414,1450,推定,Precision mortarless masonry and terraced drainage realized Machu Picchu on a steep Andean ridge.
+MACHU_PICCHU,INCA_ARCH,帰属,マチュ・ピチュはインカ建築様式を象徴する代表作,W-414,1450,推定,Machu Picchu is the quintessential exemplar of Inca architecture.
