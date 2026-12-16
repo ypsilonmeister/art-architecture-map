@@ -499,3 +499,7 @@ ASHLAR_CYCLOPEAN,MYCENAEAN_CITADEL_ARCH,可能にした,巨石積（サイクロ
 ASHLAR_CYCLOPEAN,LION_GATE_MYCENAE,実現,巨石まぐさと持ち送り軽減三角形の構法がミケーネの獅子門と城壁を実現した。,W-432,-1250,推定,Cyclopean masonry and a corbeled relieving triangle realized the Lion Gate of Mycenae.
 LION_GATE_MYCENAE,MYCENAEAN_CITADEL_ARCH,帰属,ミケーネの獅子門と城壁はミケーネ巨石城塞建築様式を象徴する記念碑である。,W-432,-1250,推定,The Lion Gate is the iconic monument of Mycenaean citadel architecture.
 MYCENAEAN_CITADEL_ARCH,GREEK_ARCHAIC_ARCH,系譜,ミケーネ城塞のメガロン平面と石造技術は、暗黒時代を経てアルカイック期ギリシャ神殿建築へと継承された。,W-432,-700,推定,Mycenaean megaron plans and stone-building traditions carried into Archaic Greek temple architecture.
+ALTAMIRA_CAVE,CAVE_ROCK_ART_STYLE,帰属,アルタミラの野牛の壁画は、氷期ヨーロッパの洞窟壁画を代表する作例である。,手動,-15000,推定,Altamira's painted bison are a defining work of Ice Age European cave art.
+LASCAUX_CAVE,CAVE_ROCK_ART_STYLE,帰属,ラスコーの大壁画群は、洞窟・岩壁美術を代表する作例である。,手動,-15000,推定,The painted halls of Lascaux are a defining work of the cave and rock art tradition.
+NIAUX_CAVE,CAVE_ROCK_ART_STYLE,帰属,ニオーの「黒のサロン」の線画群は、マドレーヌ期の洞窟壁画の作例である。,手動,-12000,推定,The black-outline paintings of Niaux's Salon Noir are a Magdalenian work of cave art.
+TASSILI_NAJJER,CAVE_ROCK_ART_STYLE,帰属,タッシリ・ナジェールの岩絵は、洞窟壁画の伝統が開けた岩壁へ広がった作例である。,手動,-8000,推定,The Tassili n'Ajjer paintings show the cave-art tradition carried onto open rock faces.
