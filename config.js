@@ -4,14 +4,6 @@ export const EDGE_DEFAULT = '系譜';
 export const EDGE_DIMMED = '帰属';
 
 export const GROUP_COLORS = {
-  '数学': 0x4da3ff,
-  '物理': 0xffb84d,
-  '化学': 0x7dd87d,
-  'プロジェクト': 0xff7dd8,
-  'ハブ': 0xd8d8d8,
-  '数秘術': 0xc96f4a,
-  '計測・実験': 0xf2e394,
-  '技術': 0x9d6bff,
   '建築': 0xffa26b,
   '土木': 0x8fb8dd,
   '絵画': 0xf28bb4,
@@ -173,14 +165,6 @@ export const TYPE_LABELS = {
 };
 
 export const GROUP_LABELS = {
-  '数学': { ja: '数学', en: 'Math' },
-  '物理': { ja: '物理', en: 'Physics' },
-  '化学': { ja: '化学', en: 'Chemistry' },
-  'プロジェクト': { ja: 'プロジェクト', en: 'Project' },
-  'ハブ': { ja: 'ハブ', en: 'Hub' },
-  '数秘術': { ja: '数秘術', en: 'Numerology' },
-  '計測・実験': { ja: '計測・実験', en: 'Measurement & Experiment' },
-  '技術': { ja: '技術', en: 'Technology' },
   '建築': { ja: '建築', en: 'Architecture' },
   '土木': { ja: '土木', en: 'Civil Engineering' },
   '絵画': { ja: '絵画', en: 'Painting' },
