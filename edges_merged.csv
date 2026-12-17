@@ -554,3 +554,28 @@ GRAND_COULEE_DAM,MODERN_MEGA_INFRA,帰属,コロンビア川の流れを大規�
 GREAT_BELT_EAST_TUNNEL,MODERN_MEGA_INFRA,帰属,大ベルト海峡の固定連絡路で鉄道を二本の海底トンネルに通した作例。,W-515,1996,確定,The two subsea rail tubes are the eastern railway component of the Great Belt fixed link.
 TOKYO_BAY_AQUA_TUNNEL,MODERN_MEGA_INFRA,帰属,人工島で橋と海底トンネルを接続する東京湾横断道路のトンネル部分に当たる。,W-515,1997,確定,The undersea road tunnel joins a bridge at an artificial island in the Tokyo Bay crossing.
 GREAT_BELT_EAST_BRIDGE,MODERN_MEGA_INFRA,帰属,大ベルト海峡を横断する固定連絡路で長大吊橋に自動車道を載せた作例。,W-515,1998,確定,A long-span road suspension bridge forms the eastern motorway component of the Great Belt fixed link.
+ABSTRACT_EXPRESSIONISM,COLOR_FIELD_PAINTING,系譜,カラーフィールドは抽象表現主義の色面の側から分かれた枝とされる,W-516,1950,推定,Colour field is regarded as the colour-plane branch of Abstract Expressionism
+MARK_ROTHKO,COLOR_FIELD_PAINTING,確立,色面の矩形による大画面でカラーフィールドを代表した,W-516,1950,推定,Defined colour field with large canvases of colour rectangles
+ANDY_WARHOL,POP_ART,確立,アメリカのポップ・アートの中心人物,W-516,1962,推定,A central figure of American Pop art
+ANDY_WARHOL,MARILYN_DIPTYCH,制作,ウォーホルの作,W-516,1962,確定,By Warhol
+MARILYN_DIPTYCH,POP_ART,帰属,ポップ・アートの代表作,W-516,1962,確定,A defining work of Pop art
+POP_ART,CAPITALIST_REALISM,系譜,米英のポップ・アートへの西ドイツでの応答として名乗られた,W-516,1963,確定,Named in West Germany as a response to British and American Pop art
+GERHARD_RICHTER,CAPITALIST_REALISM,確立,1963年デュッセルドルフでの展示で、ポルケらと資本主義リアリズムを名乗った,W-516,1963,確定,Named Capitalist Realism with Polke and others at a 1963 Düsseldorf show
+GERHARD_RICHTER,BIRKENAU_RICHTER,制作,リヒターの作,W-516,2014,確定,By Richter
+ON_KAWARA,TODAY_SERIES,制作,河原温の作,W-516,1966,確定,By On Kawara
+TODAY_SERIES,CONCEPTUAL_ART,帰属,コンセプチュアル・アートの代表的な絵画作例,W-516,1966,推定,A representative painting of conceptual art
+TAKASHI_MURAKAMI,SUPERFLAT,確立,「スーパーフラット」展（2000）を企画し、名と理念を打ち出した,W-516,2000,確定,Curated the Superflat exhibition (2000) and launched the name and idea
+KANO_SCHOOL,NIHONGA,系譜,近代日本画の基礎を据えた芳崖・雅邦はともに狩野派出身,W-516,1887,推定,"Hōgai and Gahō, who laid the base of modern Nihonga, both came from the Kanō school"
+KANO_HOGAI,NIHONGA,確立,フェノロサ・岡倉とともに新しい日本画を試み、その出発点を作った,W-516,1884,推定,"With Fenollosa and Okakura, made the starting point of a new Japanese painting"
+HASHIMOTO_GAHO,NIHONGA,確立,東京美術学校の教授として近代日本画の担い手を育て、その創始者の一人とされる,W-516,1889,推定,Counted among the founders of Nihonga as the teacher of its next generation at the Tokyo School of Fine Arts
+KANO_HOGAI,HIBO_KANNON,制作,芳崖の絶筆,W-516,1888,確定,Hōgai's last work
+HIBO_KANNON,NIHONGA,帰属,近代日本画の出発点とされる作,W-516,1888,確定,Regarded as a starting point of modern Nihonga
+HASHIMOTO_GAHO,YOKOYAMA_TAIKAN,師弟,大観は東京美術学校で雅邦に学んだ,W-516,1889,確定,Taikan studied under Gahō at the Tokyo School of Fine Arts
+YOKOYAMA_TAIKAN,MOROTAI,発明,菱田春草とともに試みた（共同の確立者）,W-516,1900,推定,Developed together with Hishida Shunsō
+MOROTAI,BENGAL_SCHOOL,可能にした,1903年に大観・春草がカルカッタを訪れ、アバニンドラナートらがぼかしの水彩技法（ウォッシュ）を取り入れた,W-516,1903,推定,"Taikan and Shunsō visited Calcutta in 1903, and Abanindranath's circle took up the blended wash technique"
+JIRO_YOSHIHARA,GUTAI,確立,具体美術協会を結成し率いた,W-516,1954,確定,Founded and led the Gutai Art Association
+LITERATI_PAINTING,SHANGHAI_SCHOOL,系譜,文人画の写意の筆法を受け継ぎ、市民向けの色彩へ開いた,W-516,1850,推定,Inherited the literati free-brush manner and opened it to colour for an urban public
+MUGHAL_PAINTING,BENGAL_SCHOOL,系譜,ベンガル派はムガル細密画を手本にインド固有の絵画を立て直そうとした,W-516,1905,推定,The Bengal School modelled its Indian painting on Mughal miniatures
+ABANINDRANATH_TAGORE,BENGAL_SCHOOL,確立,ベンガル派を率いた,W-516,1905,確定,Led the Bengal School
+ABANINDRANATH_TAGORE,BHARAT_MATA,制作,アバニンドラナートの作,W-516,1905,確定,By Abanindranath Tagore
+BHARAT_MATA,BENGAL_SCHOOL,帰属,ベンガル派の代表作,W-516,1905,確定,A defining work of the Bengal School
