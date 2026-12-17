@@ -5,7 +5,7 @@
 
 **公開ページ（GitHub Pages）: https://ypsilonmeister.github.io/art-architecture-map/**
 
-2026-12-16時点で419ノード・500エッジ・エポック59件。第1ラウンド（古代／中世〜ルネサンス／材料と構造）から第3ラウンド（不足領域の補完）、監査反映、先史〜古代文明ラウンドまで取り込み済みです。
+2026-12-17時点で445ノード・524エッジ・エポック59件。第1ラウンド（古代／中世〜ルネサンス／材料と構造）から第3ラウンド（不足領域の補完）、監査反映、先史〜古代文明ラウンド、洞窟・岩壁美術クラスタ、弱点ラウンド1（朝鮮半島と東南アジアの接続）まで取り込み済みです。
 
 シリーズの他の地図：[数と法則の関連地図](https://ypsilonmeister.github.io/number-law-map/)／[音楽の関連地図](https://ypsilonmeister.github.io/music-map/)。描画・再生エンジンは3地図共通の [map-engine](https://github.com/ypsilonmeister/map-engine) を `engine/` に submodule として取り込んでいます。
 

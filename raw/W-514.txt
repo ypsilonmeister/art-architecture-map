@@ -1,0 +1,72 @@
+様式と人の関連地図・弱点ラウンド1（朝鮮半島と東南アジアの接続・みお案）
+作成：みお（2026-12-17 JST、依頼 つむぎ）。正本照合先：art-architecture-map（DESIGN.md、nodes_merged.csv 423ノード、edges_merged.csv 504エッジ）。※ AI仕事板10行目はID空欄のため、TSV内の 出所W番号 は仮表記 W-TBD としています（取り込み時に採番後のW番号へ一括置換してください）。既存ノードとのID重複は0件、参照する既存ノードIDはすべて正本に存在することを確認済みです。
+1｜概要と設計方針
+追加提案規模：新規 22ノード（朝鮮半島13ノード：建築10・絵画3／インド〜東南アジア9ノード：建築9）、新規 20エッジ（系譜 7・帰属 10・可能にした 1・確立 1・制作 1）。
+規律の順守：
+人物ノードは JEONG_SEON（鄭敾）1件のみで、確立・制作 のみ接続（未検証の人物↔人物エッジは0件）。
+根拠の弱い線・多段経由の飛躍・様式が似ているだけの線は引かず、第4節に 保留（未接続）リスト として明示。
+エッジ種別は DESIGN.md 定義の8種のみを使用。
+2｜新規ノード提案（15列TSV・22件）
+id	名前	分野	一言	発見年	年確度	出所W番号	wiki	name_en	desc_en	epoch	nobel	wiki_en	epoch_en	nobel_en
+GOGURYEO_TOMB_MURAL	高句麗古墳壁画（様式）	絵画	三国時代の高句麗王陵・貴族墓を飾った壁画様式。安岳3号墳の墨書年357を代表年とする。	357	推定	W-TBD		Goguryeo tomb murals	Tomb mural tradition of the Goguryeo kingdom; anchored to the 357 CE inscription of Anak Tomb No. 3.					
+BAEKJE_TEMPLE_ARCH	百済仏教寺院建築（様式）	建築	泗沘遷都後に整備された一塔一金堂などの百済寺院建築。工匠派遣を通じ飛鳥寺造営へ直結した。	538	推定	W-TBD		Baekje Buddhist temple architecture	Buddhist temple architecture of Baekje after the move to Sabi; Baekje builders transmitted it directly to Asuka-dera in Japan.					
+MIREUKSA_STONE_PAGODA	弥勒寺址石塔（作品）	建築	益山にある百済最大の王室寺院の西石塔。2009年発見の金製舎利奉安記により639年造営が確定。	639	確定	W-TBD		Mireuksa Stone Pagoda	West stone pagoda of Baekje's largest royal temple in Iksan; dated to 639 by a gold reliquary tablet found in 2009.					
+SILLA_TEMPLE_ARCH	統一新羅仏教建築（様式）	建築	三国統一後、唐代の伽藍・木造・石造技術を吸収し慶州を中心に展開した寺院建築。	668	推定	W-TBD		Unified Silla Buddhist architecture	Temple architecture centered in Gyeongju after Silla's unification, absorbing Tang planning and construction techniques.					
+BULGUKSA	仏国寺（作品）	建築	慶州の統一新羅を代表する寺院。石造基壇と木造伽藍、多宝塔・釈迦塔の構成で知られる。	774	推定	W-TBD		Bulguksa Temple	Representative Unified Silla temple in Gyeongju, famed for stone terraces and twin pagodas; UNESCO records 774 completion.			https://en.wikipedia.org/wiki/Bulguksa		
+SEOKGURAM	石窟庵（作品）	建築	慶州の花崗岩を組んで築いた人工石窟寺院。本尊釈迦如来坐像とドーム天井で知られる。	774	推定	W-TBD		Seokguram Grotto	Artificial granite cave temple in Gyeongju featuring a seated Buddha and domed chamber, completed c.774.			https://en.wikipedia.org/wiki/Seokguram		
+GORYEO_TIMBER_ARCH	高麗期木造建築（様式）	建築	高麗時代の柱心包・多包系木造仏殿様式。宋・遼・元など大陸の斗栱技術を摂取し展開した。	918	推定	W-TBD		Goryeo timber architecture	Goryeo-dynasty timber hall tradition adapting continental bracket systems (jusimpo and dapo).					
+BUSEOKSA_MURYANGSUJEON	浮石寺無量寿殿（作品）	建築	栄州に残る現存最古級の高麗木造仏殿。エンタシス柱と柱心包組物で知られる（1376年重修）。	1376	推定	W-TBD		Muryangsujeon Hall at Buseoksa	One of the oldest surviving Goryeo timber halls, known for entasis columns and jusimpo brackets; major repair recorded in 1376.			https://en.wikipedia.org/wiki/Buseoksa		
+JOSEON_PALACE_ARCH	朝鮮王朝宮殿建築（様式）	建築	儒教的な中軸配置と自然地形への調和を特徴とする朝鮮王朝の宮殿建築様式。	1392	推定	W-TBD		Joseon palace architecture	Royal palace architecture of the Joseon dynasty combining Confucian axial layouts with topographical harmony.					
+GYEONGBOKGUNG	景福宮（作品）	建築	1395年に創建された朝鮮王朝の正宮。勤政殿を中心とする中軸構成を持つ。	1395	確定	W-TBD		Gyeongbokgung Palace	Main royal palace of the Joseon dynasty, originally founded in 1395 around the Geunjeongjeon throne hall.			https://en.wikipedia.org/wiki/Gyeongbokgung		
+JOSEON_TRUE_VIEW_LANDSCAPE	真景山水画（様式）	絵画	中国南宗画などの技法を踏まえ、朝鮮の実在の山河を写実的に描いた18世紀以降の山水画様式。	1700	推定	W-TBD		Joseon true-view landscape painting	Joseon landscape style (jingyeong sansuhwa) depicting real Korean scenery using adapted Chinese ink-wash techniques.					
+JEONG_SEON	鄭敾（謙斎）（人物）	絵画	朝鮮王朝後期の画家。真景山水画を確立し『仁王霽色図』などを描いた。	1676	確定	W-TBD		Jeong Seon	Late Joseon painter credited with establishing true-view landscape painting (jingyeong sansuhwa).			https://en.wikipedia.org/wiki/Jeong_Seon		
+INWANG_JESAEKDO	仁王霽色図（作品）	絵画	雨上がりの仁王山を力強い墨線で描いた鄭敾の晩年代表作。1751年制作。	1751	確定	W-TBD		Inwang jesaekdo	Jeong Seon's late masterpiece depicting Mt. Inwang after rain, painted in 1751.			https://en.wikipedia.org/wiki/Inwang_jesaekdo		
+DRAVIDIAN_TEMPLE_ARCH	ドラヴィダ様式（南インド寺院建築）（様式）	建築	パッラヴァ朝期に岩窟・一枚岩・構造石造へ展開した南インド寺院様式。のちのチョーラ朝へ継承された。	600	推定	W-TBD		Dravidian temple architecture	South Indian temple style developing from Pallava rock-cut and structural granite temples into later Chola monuments.			https://en.wikipedia.org/wiki/Dravidian_architecture		
+MAHABALIPURAM_SHORE_TEMPLE	マハーバリプラム海岸寺院（作品）	建築	パッラヴァ朝ナラシンハヴァルマン2世期の花崗岩造構造寺院。南インド最古級の構造石造寺院の一つ。	725	推定	W-TBD		Shore Temple at Mahabalipuram	Structural granite Hindu temple built under Pallava king Narasimhavarman II, dated c.725 CE.			https://en.wikipedia.org/wiki/Shore_Temple		
+BAGAN_TEMPLE_ARCH	バガン期寺院建築（様式）	建築	アノーヤター王以降にミャンマー中部のバガン平野で展開した上座部仏教の煉瓦造仏塔・寺院建築。	1044	推定	W-TBD		Bagan temple architecture	Theravada Buddhist brick stupa and temple architecture flourishing on the Bagan plain from King Anawrahta onward.					
+ANANDA_TEMPLE	アーナンダ寺院（作品）	建築	チャンスィッター王の下で1105年頃に完成したバガン期を代表する十字形平面の仏教寺院。	1105	推定	W-TBD		Ananda Temple	Cruciform Buddhist temple in Bagan completed c.1105 under King Kyanzittha.			https://en.wikipedia.org/wiki/Ananda_Temple		
+CHAMPA_BRICK_ARCH	チャンパ煉瓦寺院建築（様式）	建築	ベトナム中部沿岸のチャンパ王国がインドのヒンドゥー宇宙観を受容し築いた煉瓦塔祠堂の様式。	400	推定	W-TBD		Champa brick temple architecture	Brick tower-sanctuary architecture of the Champa kingdom on the central coast of Vietnam, rooted in Hindu cosmology.					
+MY_SON_SANCTUARY	ミーソン聖域（作品）	建築	4〜13世紀にわたりチャンパ王国の宗教的中心だったヒンドゥー教煉瓦祠堂群。現存主要群の初期年代700を代表年とする。	700	推定	W-TBD		My Son Sanctuary	Cluster of Hindu brick sanctuary towers of Champa (4th–13th c.); 700 CE proxy for early surviving group.			https://en.wikipedia.org/wiki/M%E1%BB%B9_S%C6%A1n_Sanctuary		
+ONE_PILLAR_PAGODA	一柱寺（作品）	建築	1049年に李朝の李太宗がハノイに創建した蓮華形の木造仏堂。一本の石柱上に建つベトナム仏教建築の象徴。	1049	確定	W-TBD		One Pillar Pagoda	Historic Buddhist temple in Hanoi originally built in 1049 under Emperor Ly Thai Tong atop a single stone pillar.			https://en.wikipedia.org/wiki/One_Pillar_Pagoda		
+SUKHOTHAI_ARCH	スコータイ様式建築（様式）	建築	タイ最初の統一王朝スコータイで発達した蓮蕾形チェーディーやスリランカ系鐘形仏塔を特徴とする仏教建築。	1238	推定	W-TBD		Sukhothai architecture	Buddhist architecture of the Sukhothai kingdom featuring lotus-bud chedis and Sinhalese-inspired bell stupas.					
+WAT_MAHATHAT_SUKHOTHAI	ワット・マハータート（スコータイ）（作品）	建築	スコータイ王都の中心寺院。1345年に改築された蓮蕾形主塔で知られる。	1345	推定	W-TBD		Wat Mahathat (Sukhothai)	Principal temple of ancient Sukhothai, known for its lotus-bud central chedi reshaped c.1345.					
+3｜新規エッジ提案（8列TSV・20件）
+始点	終点	種別	根拠	出所W番号	関係発見年	年確度（エッジ）	basis_en
+BAEKJE_TEMPLE_ARCH	ASUKA_TEMPLE_ARCH	系譜	日本書紀に588年の百済からの寺工・瓦博士ら派遣と飛鳥寺造営が記録される定説的継承。	W-TBD	588	推定	Documented dispatch of Baekje temple builders and tile makers in 588 transmitted Baekje temple architecture to Asuka-dera in Japan.
+MIREUKSA_STONE_PAGODA	BAEKJE_TEMPLE_ARCH	帰属	2009年発見の舎利奉安記により639年の百済王室寺院造営が確定した代表遺構。	W-TBD	639	確定	Representative Baekje royal temple pagoda dated to 639 by its gold reliquary inscription.
+TANG_ARCH	SILLA_TEMPLE_ARCH	系譜	統一新羅の仏教建築は唐代の伽藍配置・木造・石造技術を摂取して展開した（建築史の定説）。	W-TBD	668	推定	Unified Silla Buddhist architecture absorbed Tang-dynasty temple planning and timber/stone construction conventions.
+BULGUKSA	SILLA_TEMPLE_ARCH	帰属	慶州の統一新羅期を代表する仏教寺院。	W-TBD	774	推定	Flagship Buddhist temple complex of Unified Silla in Gyeongju.
+SEOKGURAM	SILLA_TEMPLE_ARCH	帰属	慶州の統一新羅期を代表する花崗岩人工石窟寺院。	W-TBD	774	推定	Representative Unified Silla granite cave temple in Gyeongju.
+DOUGONG	GORYEO_TIMBER_ARCH	可能にした	中国の斗栱（組物）構法が高麗の柱心包・多包系木造仏殿を可能にした。	W-TBD	918	推定	Chinese bracket-set construction enabled Goryeo jusimpo and dapo timber halls.
+SONG_ARCH	GORYEO_TIMBER_ARCH	系譜	高麗期木造建築は宋代など大陸の規格化木造構法を摂取した（遼・元要素も含む代表接続）。	W-TBD	918	推定	Goryeo timber architecture adapted standardized continental timber forms represented here by Song architecture (alongside Liao/Yuan influences).
+BUSEOKSA_MURYANGSUJEON	GORYEO_TIMBER_ARCH	帰属	現存最古級の高麗期柱心包木造仏殿。	W-TBD	1376	推定	One of the oldest surviving Goryeo timber halls representing the jusimpo style.
+GYEONGBOKGUNG	JOSEON_PALACE_ARCH	帰属	1395年創建の朝鮮王朝正宮。	W-TBD	1395	確定	Main royal palace of the Joseon dynasty founded in 1395.
+INK_LANDSCAPE	JOSEON_TRUE_VIEW_LANDSCAPE	系譜	中国の水墨山水画（南宗画系）の技法が朝鮮の真景山水画へ展開した定説的系譜。	W-TBD	1700	推定	Chinese ink-wash landscape traditions were adapted into Joseon true-view landscape painting.
+JEONG_SEON	JOSEON_TRUE_VIEW_LANDSCAPE	確立	鄭敾は朝鮮の実景を描く真景山水画を確立した。	W-TBD	1700	推定	Jeong Seon established the Joseon true-view landscape painting genre.
+JEONG_SEON	INWANG_JESAEKDO	制作	1751年に鄭敾が病友のために描いた晩年代表作。	W-TBD	1751	確定	Painted by Jeong Seon in 1751.
+INWANG_JESAEKDO	JOSEON_TRUE_VIEW_LANDSCAPE	帰属	真景山水画を代表する1751年の名作。	W-TBD	1751	確定	Canonical 1751 work of Joseon true-view landscape painting.
+INDIAN_ROCK_CUT_ARCH	DRAVIDIAN_TEMPLE_ARCH	系譜	南インドで石窟寺院・一枚岩祠堂（パッラヴァ朝初期）から構造石造のドラヴィダ様式へ展開した定説。	W-TBD	600	推定	South Indian rock-cut and monolithic cave traditions transitioned into structural Dravidian temple architecture under the Pallavas.
+MAHABALIPURAM_SHORE_TEMPLE	DRAVIDIAN_TEMPLE_ARCH	帰属	パッラヴァ朝初期ドラヴィダ様式の代表的な構造石造寺院。	W-TBD	725	推定	Early structural granite example of Pallava Dravidian temple architecture.
+DRAVIDIAN_TEMPLE_ARCH	CHOLA_TEMPLE_ARCH	系譜	パッラヴァ朝の初期ドラヴィダ様式をチョーラ朝が壮大な石造ヴィマーナ寺院へ継承した（定説）。	W-TBD	900	推定	Chola temple architecture directly inherited and monumentalized the Pallava Dravidian tradition.
+INDIAN_STUPA_ARCH	BAGAN_TEMPLE_ARCH	系譜	インド起源の仏舎利塔（ストゥーパ）建築が上座部仏教とともにバガン期の仏塔・寺院建築へ継承された（定説）。	W-TBD	1044	推定	Indian Buddhist stupa architecture was transmitted with Theravada Buddhism into Bagan stupa and temple forms.
+ANANDA_TEMPLE	BAGAN_TEMPLE_ARCH	帰属	バガン期を代表する1105年頃完成の仏教寺院。	W-TBD	1105	推定	Signature cruciform Buddhist temple of the Bagan period completed c.1105.
+MY_SON_SANCTUARY	CHAMPA_BRICK_ARCH	帰属	ベトナム中部のチャンパ煉瓦寺院建築を代表するUNESCO世界遺産群。	W-TBD	700	推定	UNESCO-listed sanctuary complex representing Champa brick tower-temple architecture.
+WAT_MAHATHAT_SUKHOTHAI	SUKHOTHAI_ARCH	帰属	スコータイ様式の蓮蕾形チェーディーを代表する中心寺院。	W-TBD	1345	推定	Central temple of Sukhothai representing the lotus-bud chedi style.
+4｜保留（未接続）とした候補と理由
+規律（「根拠の弱い線・様式が似ているだけの線は引かない」「中継ノード不足で飛躍させない」）に従い、以下は今回エッジを引かず保留とします。
+
+EARLY_CHINESE_FIGURE_PAINTING → GOGURYEO_TOMB_MURAL（保留）：漢・魏晋の画風影響は定説だが、高句麗固有の展開が厚く、中国側ノードが「人物画」一般にとどまるため、単一 系譜 エッジは過度に単純化となる。
+BAEKJE_TEMPLE_ARCH の中国側の始点（保留）：百済の仏教建築は南朝（梁など）との交流が主だが、現行CSVに南朝・北魏の木造寺院様式ノード（例：永寧寺系）が未登録のため、唐代 TANG_ARCH への誤った逆時系列接続を避け保留とした。
+INDIAN_STUPA_ARCH → SUKHOTHAI_ARCH（保留）：スコータイの鐘形仏塔はスリランカ（アヌラーダプラ／ポロンナルワ期）の上座部仏教経由が定説であり、インド古代ストゥーパから直接線を引くと中継が欠落する。
+CENTRAL_JAVANESE_TEMPLE_ARCH → ANGKOR_KHMER_ARCH（保留）：ジャヤヴァルマン2世とジャワ（シャイレンドラ朝）の山岳寺院思想の関わりは有力説だが、直接の様式継承とするには議論が残るため今回は接続しない。
+DRAVIDIAN_TEMPLE_ARCH → CHAMPA_BRICK_ARCH（保留）：チャンパ建築への南インド（パッラヴァ／チャールキヤ等）の影響は認められるが、単一様式からの直接継承とは言い切りにくいため保留。
+ONE_PILLAR_PAGODA（一柱寺）の接続（保留）：作品ノードのため TANG_ARCH から直接 系譜 は引けない（李朝仏教建築様式ノードの新設後に 帰属 でつなぐのが適切）。
+BAGAN_BUDDHIST_MURALS（既存・絵画）と BAGAN_TEMPLE_ARCH（新規・建築）（保留）：同時代・同地域の姉妹様式だが、現行8種のエッジに「同時代・併存」がないため無理に接続しない。
+5｜事実・不明点・次ラウンドへの提案
+確認できた事実：既存423ノード・504エッジとの照合で、ID重複は0件、参照既存IDは全件実在。主要遺構の年号・Wikipedia URL は一次・公的情報（UNESCO・国家遺産庁・Wikipedia）で裏付け済み。
+不明点・未検証：MIREUKSA_STONE_PAGODA・GOGURYEO_TOMB_MURAL・WAT_MAHATHAT_SUKHOTHAI 等の英語版Wikipedia URL は未確定のため空欄にしています。
+次ラウンド（弱点ラウンド2）への提案：
+南朝／北魏・スリランカ（アヌラーダプラ）の中継ノード追加により、今回保留した → BAEKJE_TEMPLE_ARCH と INDIAN_STUPA_ARCH → SUKHOTHAI_ARCH を根拠のある形で結ぶ。
+ベトナム李朝・陳朝の木造仏教建築様式を1ノード立て、ONE_PILLAR_PAGODA を 帰属 で接続する。
+アユタヤ様式（タイ）・カンボジアのバンテアイ・スレイなどへの展開を検討する。
+

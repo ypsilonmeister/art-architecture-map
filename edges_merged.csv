@@ -503,3 +503,23 @@ ALTAMIRA_CAVE,CAVE_ROCK_ART_STYLE,帰属,アルタミラの野牛の壁画は、
 LASCAUX_CAVE,CAVE_ROCK_ART_STYLE,帰属,ラスコーの大壁画群は、洞窟・岩壁美術を代表する作例である。,手動,-15000,推定,The painted halls of Lascaux are a defining work of the cave and rock art tradition.
 NIAUX_CAVE,CAVE_ROCK_ART_STYLE,帰属,ニオーの「黒のサロン」の線画群は、マドレーヌ期の洞窟壁画の作例である。,手動,-12000,推定,The black-outline paintings of Niaux's Salon Noir are a Magdalenian work of cave art.
 TASSILI_NAJJER,CAVE_ROCK_ART_STYLE,帰属,タッシリ・ナジェールの岩絵は、洞窟壁画の伝統が開けた岩壁へ広がった作例である。,手動,-8000,推定,The Tassili n'Ajjer paintings show the cave-art tradition carried onto open rock faces.
+BAEKJE_TEMPLE_ARCH,ASUKA_TEMPLE_ARCH,系譜,日本書紀に588年の百済からの寺工・瓦博士ら派遣と飛鳥寺造営が記録される定説的継承。,W-514,588,推定,Documented dispatch of Baekje temple builders and tile makers in 588 transmitted Baekje temple architecture to Asuka-dera in Japan.
+MIREUKSA_STONE_PAGODA,BAEKJE_TEMPLE_ARCH,帰属,2009年発見の舎利奉安記により639年の百済王室寺院造営が確定した代表遺構。,W-514,639,確定,Representative Baekje royal temple pagoda dated to 639 by its gold reliquary inscription.
+TANG_ARCH,SILLA_TEMPLE_ARCH,系譜,統一新羅の仏教建築は唐代の伽藍配置・木造・石造技術を摂取して展開した（建築史の定説）。,W-514,668,推定,Unified Silla Buddhist architecture absorbed Tang-dynasty temple planning and timber/stone construction conventions.
+BULGUKSA,SILLA_TEMPLE_ARCH,帰属,慶州の統一新羅期を代表する仏教寺院。,W-514,774,推定,Flagship Buddhist temple complex of Unified Silla in Gyeongju.
+SEOKGURAM,SILLA_TEMPLE_ARCH,帰属,慶州の統一新羅期を代表する花崗岩人工石窟寺院。,W-514,774,推定,Representative Unified Silla granite cave temple in Gyeongju.
+DOUGONG,GORYEO_TIMBER_ARCH,可能にした,中国の斗栱（組物）構法が高麗の柱心包・多包系木造仏殿を可能にした。,W-514,918,推定,Chinese bracket-set construction enabled Goryeo jusimpo and dapo timber halls.
+SONG_ARCH,GORYEO_TIMBER_ARCH,系譜,高麗期木造建築は宋代など大陸の規格化木造構法を摂取した（遼・元要素も含む代表接続）。,W-514,918,推定,Goryeo timber architecture adapted standardized continental timber forms represented here by Song architecture (alongside Liao/Yuan influences).
+BUSEOKSA_MURYANGSUJEON,GORYEO_TIMBER_ARCH,帰属,現存最古級の高麗期柱心包木造仏殿。,W-514,1376,推定,One of the oldest surviving Goryeo timber halls representing the jusimpo style.
+GYEONGBOKGUNG,JOSEON_PALACE_ARCH,帰属,1395年創建の朝鮮王朝正宮。,W-514,1395,確定,Main royal palace of the Joseon dynasty founded in 1395.
+INK_LANDSCAPE,JOSEON_TRUE_VIEW_LANDSCAPE,系譜,中国の水墨山水画（南宗画系）の技法が朝鮮の真景山水画へ展開した定説的系譜。,W-514,1700,推定,Chinese ink-wash landscape traditions were adapted into Joseon true-view landscape painting.
+JEONG_SEON,JOSEON_TRUE_VIEW_LANDSCAPE,確立,鄭敾は朝鮮の実景を描く真景山水画を確立した。,W-514,1700,推定,Jeong Seon established the Joseon true-view landscape painting genre.
+JEONG_SEON,INWANG_JESAEKDO,制作,1751年に鄭敾が病友のために描いた晩年代表作。,W-514,1751,確定,Painted by Jeong Seon in 1751.
+INWANG_JESAEKDO,JOSEON_TRUE_VIEW_LANDSCAPE,帰属,真景山水画を代表する1751年の名作。,W-514,1751,確定,Canonical 1751 work of Joseon true-view landscape painting.
+INDIAN_ROCK_CUT_ARCH,DRAVIDIAN_TEMPLE_ARCH,系譜,南インドで石窟寺院・一枚岩祠堂（パッラヴァ朝初期）から構造石造のドラヴィダ様式へ展開した定説。,W-514,600,推定,South Indian rock-cut and monolithic cave traditions transitioned into structural Dravidian temple architecture under the Pallavas.
+MAHABALIPURAM_SHORE_TEMPLE,DRAVIDIAN_TEMPLE_ARCH,帰属,パッラヴァ朝初期ドラヴィダ様式の代表的な構造石造寺院。,W-514,725,推定,Early structural granite example of Pallava Dravidian temple architecture.
+DRAVIDIAN_TEMPLE_ARCH,CHOLA_TEMPLE_ARCH,系譜,パッラヴァ朝の初期ドラヴィダ様式をチョーラ朝が壮大な石造ヴィマーナ寺院へ継承した（定説）。,W-514,900,推定,Chola temple architecture directly inherited and monumentalized the Pallava Dravidian tradition.
+INDIAN_STUPA_ARCH,BAGAN_TEMPLE_ARCH,系譜,インド起源の仏舎利塔（ストゥーパ）建築が上座部仏教とともにバガン期の仏塔・寺院建築へ継承された（定説）。,W-514,1044,推定,Indian Buddhist stupa architecture was transmitted with Theravada Buddhism into Bagan stupa and temple forms.
+ANANDA_TEMPLE,BAGAN_TEMPLE_ARCH,帰属,バガン期を代表する1105年頃完成の仏教寺院。,W-514,1105,推定,Signature cruciform Buddhist temple of the Bagan period completed c.1105.
+MY_SON_SANCTUARY,CHAMPA_BRICK_ARCH,帰属,ベトナム中部のチャンパ煉瓦寺院建築を代表するUNESCO世界遺産群。,W-514,700,推定,UNESCO-listed sanctuary complex representing Champa brick tower-temple architecture.
+WAT_MAHATHAT_SUKHOTHAI,SUKHOTHAI_ARCH,帰属,スコータイ様式の蓮蕾形チェーディーを代表する中心寺院。,W-514,1345,推定,Central temple of Sukhothai representing the lotus-bud chedi style.
