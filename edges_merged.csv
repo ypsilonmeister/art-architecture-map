@@ -523,3 +523,34 @@ INDIAN_STUPA_ARCH,BAGAN_TEMPLE_ARCH,系譜,インド起源の仏舎利塔（ス�
 ANANDA_TEMPLE,BAGAN_TEMPLE_ARCH,帰属,バガン期を代表する1105年頃完成の仏教寺院。,W-514,1105,推定,Signature cruciform Buddhist temple of the Bagan period completed c.1105.
 MY_SON_SANCTUARY,CHAMPA_BRICK_ARCH,帰属,ベトナム中部のチャンパ煉瓦寺院建築を代表するUNESCO世界遺産群。,W-514,700,推定,UNESCO-listed sanctuary complex representing Champa brick tower-temple architecture.
 WAT_MAHATHAT_SUKHOTHAI,SUKHOTHAI_ARCH,帰属,スコータイ様式の蓮蕾形チェーディーを代表する中心寺院。,W-514,1345,推定,Central temple of Sukhothai representing the lotus-bud chedi style.
+ROMAN_GRAVITY_CHANNEL,AQUA_APPIA,実現,ローマ最初の水道は地中の水路を主体に、水源と市内の標高差で送水した。,W-515,-312,確定,Rome’s first aqueduct used a mostly underground channel and a fall in elevation to supply the city.
+ROMAN_GRAVITY_CHANNEL,PONT_DU_GARD,実現,ニームへの自然流下を保つため、三層の橋の最上部に緩い勾配の水路を載せた。,W-515,50,推定,A gently graded channel on the uppermost tier maintained gravity flow toward Nîmes.
+ROMAN_GRAVITY_CHANNEL,SEGOVIA_AQUEDUCT,実現,市街の谷を渡る橋の上にも傾斜をつけた水路を通し、貯水槽や噴水に送水した。,W-515,110,推定,The sloping channel carried water over the valley to cisterns and fountains.
+ROMAN_ROUND_ARCH,SEGOVIA_AQUEDUCT,実現,セゴビアでは花崗岩の半円アーチを二段に重ねた区間が水路を支える。,W-515,110,推定,Two tiers of semicircular granite arches carry part of Segovia’s conduit.
+ROMAN_CONCRETE,SEBASTOS_HARBOUR,実現,防波堤の施工に石灰と火山灰を使った水硬性コンクリートを用いた。,W-515,-10,推定,Hydraulic concrete incorporating lime and volcanic ash formed parts of the harbour breakwaters.
+IRRIGATION_CANAL_TECH,DUJIANGYAN_HEADWORKS,実現,岷江の一部を分水し、灌漑水路を通じて成都平原の農地に導いた。,W-515,-250,推定,Diversion works routed part of the Min River into canals serving farmland on the Chengdu Plain.
+IRRIGATION_CANAL_TECH,SHUSHTAR_HYDRAULICS,実現,カールーン川を二つの幹線水路に分け、下流に広がる農地を潤した。,W-515,250,推定,Two diversion canals on the Karun supplied water to farmland downstream.
+DIVERSION_WEIR_OVERFLOW,DUJIANGYAN_HEADWORKS,実現,内江の余水を飛沙堰から外江へ越流させ、取水口に流れ込む量を調節する。,W-515,-250,推定,"Excess water spills over the Flying Sand Weir into the outer channel, regulating the flow to the intake."
+DIVERSION_WEIR_OVERFLOW,TASHAN_WEIR,実現,平水時は取水側に水を導き、増水時は堰頂を越えた水を下流へ逃がす。,W-515,835,推定,The weir diverts ordinary flow for use while floodwater passes over its crest downstream.
+PARALLEL_STONE_ARCH_RIBS,ZHAOZHOU_BRIDGE,実現,趙州橋の主アーチは橋軸に沿う石の拱券を幅方向に28列並べて組んだ。,W-515,605,推定,Twenty-eight longitudinal masonry ribs laid side by side form the main arch at Zhaozhou.
+PARALLEL_STONE_ARCH_RIBS,YONGTONG_ZHAO_BRIDGE,実現,趙県の永通橋は小アーチのある主径間を複数の並列拱券で構成した。,W-515,1193,推定,Parallel arch ribs form the single open-spandrel span of Yongtong Bridge in Zhao County.
+OPEN_SPANDREL_ARCH,YONGTONG_ZHAO_BRIDGE,実現,円弧状の主アーチの肩を小アーチで抜いた石橋として遺産台帳に記録される。,W-515,1193,推定,The heritage inventory identifies a segmental stone bridge with openings in the spandrels.
+INKA_STEPPED_PATHS,MACHU_PICCHU,実現,都市内では斜面に設けた階段道が水場の脇や石切場へ上る通路となった。,W-515,1450,推定,Flights of steps provided uphill circulation beside the fountains and toward the quarry in the settlement.
+INKA_STEPPED_PATHS,QHAPAQ_NAN,実現,アンデスの急斜面を上り下りするため、道の一部を階段と踊り場で構成した。,W-515,1470,推定,Flights of steps and landings carried road sections up and down steep Andean slopes.
+INKA_GRASS_ROPE_BRIDGE,QHAPAQ_NAN,実現,ケスワチャカに伝わるように、草の綱で歩道を吊り、街道を峡谷の対岸へ渡した。,W-515,1470,推定,"Grass-rope suspension bridges carried the road across gorges, a practice preserved at Q’eswachaka."
+DAM_CONCRETE_CABLEWAY,ARROWROCK_DAM,実現,現場の練混ぜ設備から索道二系統を使って打設位置にコンクリートを運んだ。,W-515,1915,確定,Two cableways transferred concrete from the mixing plant to the point of placement.
+DAM_CONCRETE_CABLEWAY,OWYHEE_DAM,実現,堤体の打設にケーブルで吊ったバケットを使い、天端付近では小型のものに替えた。,W-515,1932,確定,"Concrete was carried in cableway buckets, with a smaller bucket substituted near the crest."
+DAM_CONCRETE_CABLEWAY,HOOVER_DAM,実現,峡谷をまたぐケーブル設備でコンクリート入りのバケットを各打設箇所に届けた。,W-515,1936,確定,Cableways spanning the canyon carried buckets of concrete to the individual pours.
+DAM_CONCRETE_CABLEWAY,KUROBE_DAM,実現,両岸から二台のケーブルクレーンでコンクリートを吊り、型枠で区切った打設区画に運んだ。,W-515,1963,確定,Two cable cranes carried concrete in buckets to the blocks defined by steel formwork.
+MASS_CONCRETE_PIPE_COOLING,OWYHEE_DAM,実現,堤体内に埋めた管に通水する冷却試験を施工中の1931年に実施した。,W-515,1932,確定,A 1931 trial during construction tested cooling by circulating water through embedded pipes.
+MASS_CONCRETE_PIPE_COOLING,HOOVER_DAM,実現,堤体のブロック内に鋼管を組み込み、冷却水で硬化時の熱を取り除いた。,W-515,1936,確定,Cooling water circulated through steel pipe loops cast into the blocks to remove heat as the concrete hardened.
+MASS_CONCRETE_PIPE_COOLING,GRAND_COULEE_DAM,実現,"コンクリート内を通る延べ2,000マイル超の冷却管で水和熱を取り除いた。",W-515,1942,確定,"More than 2,000 miles of embedded pipes circulated chilled water to extract heat from the concrete."
+SHIELD_TUNNELING,GREAT_BELT_EAST_TUNNEL,実現,海底の地盤を土圧で支えるシールド機四台で、二本の鉄道トンネルを掘削した。,W-515,1996,確定,Four earth-pressure-balance shields drove the twin rail tubes under the strait.
+SHIELD_TUNNELING,TOKYO_BAY_AQUA_TUNNEL,実現,木更津人工島から川崎方面へ向かう海底区間では泥水式シールドを使用した。,W-515,1997,確定,The drive from Kisarazu’s artificial island toward Kawasaki used slurry shielding.
+SUSPENSION_CABLE,GREAT_BELT_EAST_BRIDGE,実現,二本の主ケーブルを両側のアンカーブロックに定着し、長い中央径間を吊った。,W-515,1998,確定,Two main cables secured at the anchor blocks suspend the long central span.
+AFSLUITDIJK_CLOSURE,MODERN_MEGA_INFRA,帰属,約32kmの堤防で内海を外海から切り離した20世紀の大規模海岸土木の作例。,W-515,1932,確定,This 32 km closure separating an inland basin from the sea exemplifies twentieth-century coastal megaprojects.
+COLORADO_RIVER_AQUEDUCT,MODERN_MEGA_INFRA,帰属,揚水施設と長距離の水路・トンネルを組み合わせて山地を越える広域給水網の作例。,W-515,1941,確定,"Pumping plants, tunnels and canals combine in a large regional system crossing mountain barriers."
+GRAND_COULEE_DAM,MODERN_MEGA_INFRA,帰属,コロンビア川の流れを大規模なコンクリート堤体で制御する多目的河川開発の作例。,W-515,1942,確定,A massive concrete dam on the Columbia exemplifies twentieth-century multipurpose river development.
+GREAT_BELT_EAST_TUNNEL,MODERN_MEGA_INFRA,帰属,大ベルト海峡の固定連絡路で鉄道を二本の海底トンネルに通した作例。,W-515,1996,確定,The two subsea rail tubes are the eastern railway component of the Great Belt fixed link.
+TOKYO_BAY_AQUA_TUNNEL,MODERN_MEGA_INFRA,帰属,人工島で橋と海底トンネルを接続する東京湾横断道路のトンネル部分に当たる。,W-515,1997,確定,The undersea road tunnel joins a bridge at an artificial island in the Tokyo Bay crossing.
+GREAT_BELT_EAST_BRIDGE,MODERN_MEGA_INFRA,帰属,大ベルト海峡を横断する固定連絡路で長大吊橋に自動車道を載せた作例。,W-515,1998,確定,A long-span road suspension bridge forms the eastern motorway component of the Great Belt fixed link.
