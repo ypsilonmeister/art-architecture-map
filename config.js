@@ -4,6 +4,9 @@ export const PLAY_STEP = 25;
 // 背景の質感（map-engine Issue #12 の試行）: 顔料と石と土をテーマに、石の粒子と土のむらを
 // プログラム生成した継ぎ目のないタイル画像。生成手順は tools/gen_bg_texture.py。
 export const BACKGROUND_TEXTURE = { src: 'bg_texture.jpg', opacity: 0.15, tile: 256 };
+
+// 地図側 UI CSS（map-engine Issue #49）: テーマ「顔料と石と土」の配色は ui.css が持つ。
+export const UI_CSS = 'ui.css';
 export const EDGE_DEFAULT = '系譜';
 export const EDGE_DIMMED = '帰属';
 

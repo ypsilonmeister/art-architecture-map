@@ -1,0 +1,31 @@
+/* 様式と人 専用の UI 配色（map-engine Issue #49 の地図側 CSS 上書き）。
+   テーマ「顔料と石と土」: 既定の青い基調を、黄土（オーカー）・赤土（テラコッタ）・
+   石の褐色へ寄せる。この地図は palette.theme を持たないため applyTheme の
+   インライン指定は無く、:root の再定義だけで上書きできる。
+   色を変えたくなったら、このファイルだけを直す。 */
+
+:root {
+  --bg: #100d0a;
+  --bg-rgb: 16, 13, 10;
+  --accent: #d9a441;              /* 黄土 */
+  --accent-rgb: 217, 164, 65;
+  --accent-2: #c65f3d;            /* 赤土 */
+  --accent-2-rgb: 198, 95, 61;
+  --line-rgb: 168, 148, 120;      /* 石の褐色の線 */
+  --line-2-rgb: 182, 160, 128;
+  --surface-rgb: 46, 39, 30;
+  --panel-rgb: 35, 30, 24;
+  --surface-deep-rgb: 27, 23, 18;
+  --sheet-rgb: 27, 23, 18;
+  --field-rgb: 21, 18, 13;
+  --intro-rgb: 25, 21, 15;
+  --tag-rgb: 23, 19, 14;
+  --title-a: #ecc987;             /* 淡い黄土 */
+  --title-b: #e08a5a;             /* 明るい赤土 */
+  --shade-rgb: 8, 6, 4;
+  --on-accent: #201304;
+}
+
+body {
+  color: #ece5d8;                 /* 骨のような温かい白 */
+}
