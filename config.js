@@ -3,7 +3,7 @@ export const PLAY_STEP = 25;
 
 // 背景の質感（map-engine Issue #12 の試行）: 顔料と石と土をテーマに、石の粒子と土のむらを
 // プログラム生成した継ぎ目のないタイル画像。生成手順は tools/gen_bg_texture.py。
-export const BACKGROUND_TEXTURE = { src: 'bg_texture.jpg', opacity: 0.05, tile: 256 };
+export const BACKGROUND_TEXTURE = { src: 'bg_texture.jpg', opacity: 0.15, tile: 256 };
 export const EDGE_DEFAULT = '系譜';
 export const EDGE_DIMMED = '帰属';
 
