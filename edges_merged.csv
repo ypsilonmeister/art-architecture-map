@@ -117,22 +117,22 @@ ROMAN_CONCRETE_DOME,PANTHEON,実現,厚い円筒壁に支持される無筋コ�
 PANTHEON,ROMAN_IMPERIAL_ARCH,帰属,ポルティコと円形ドーム空間を統合したパンテオンは帝政ローマの代表的建築である。,W-396,125,確定,The Pantheon combines a classical portico and domed rotunda as a canonical Imperial Roman building.
 ROMAN_IMPERIAL_ARCH,RENAISSANCE_ARCH,系譜,ブルネレスキやアルベルティはローマ遺構とウィトルウィウスを参照して古典オーダーや神殿正面を再構成した（復興であり無断絶の継承ではない）。,W-396,1419,推定,"Renaissance architects revived Roman architectural orders and temple fronts through study of ruins and Vitruvius; this was a revival, not uninterrupted transmission."
 ROMAN_IMPERIAL_ARCH,ROMANESQUE,系譜,ロマネスクは半円アーチと石造ヴォールトのローマ的構法を中世に継承したとする定説。,W-396/W-397,1000,推定,Consensus: Romanesque inherited Roman construction — round arches and stone vaults — in the medieval West.
-ROMAN_IMPERIAL_ARCH,BYZANTINE_ARCH,系譜,ビザンティンは東ローマとして、帝政ローマの構法とドームの伝統を直接に継承した。,つむぎ,330,推定,Byzantine building directly continued the construction and domed tradition of Imperial Rome in the East.
-PENDENTIVE,HAGIA_SOPHIA,実現,四隅のペンデンティブが直径約31mのドームを支えている。,つむぎ,537,確定,Four pendentives carry the dome of about 31 m.
-HAGIA_SOPHIA,BYZANTINE_ARCH,帰属,ビザンティン建築の代表作であり、以後の教会堂の規範となった。,つむぎ,537,確定,"The canonical Byzantine work, a model for later churches."
-PENDENTIVE,BYZANTINE_ARCH,可能にした,四角い平面にドームを載せる問題の解法が、ドーム教会堂の様式を成立させた。,つむぎ,537,推定,Solving how to set a dome over a square bay made the domed church possible as a style.
-DOME_OF_THE_ROCK,ISLAMIC_ARCH,帰属,イスラーム建築の最古の現存作例。,つむぎ,691,確定,The oldest surviving Islamic work.
-GREAT_MOSQUE_CORDOBA,ISLAMIC_ARCH,帰属,西方イスラーム建築の代表作。,つむぎ,785,推定,A canonical work of western Islamic architecture.
-MUQARNAS,ALHAMBRA,実現,獅子の中庭に面するホールの天井がムカルナスで構成されている。,つむぎ,1362,推定,The halls facing the Court of the Lions have muqarnas ceilings.
-ALHAMBRA,ISLAMIC_ARCH,帰属,ナスル朝イスラーム建築の代表作。,つむぎ,1238,推定,The canonical work of Nasrid Islamic architecture.
-BYZANTINE_ARCH,OTTOMAN_ARCH,系譜,オスマンのドーム・モスクは、征服したコンスタンティノープルのビザンティンの伝統、とくにハギア・ソフィアを参照して発展した。,つむぎ,1453,推定,"Ottoman domed mosques developed in reference to the Byzantine tradition of conquered Constantinople, above all Hagia Sophia."
-SINAN,OTTOMAN_ARCH,確立,シナンのもとでオスマン古典様式が完成したとする定説。,つむぎ,1557,推定,Consensus: the Ottoman classical style was completed under Sinan.
-SINAN,SULEYMANIYE,制作,宮廷建築家シナンの設計。,つむぎ,1557,確定,Designed by the chief royal architect Sinan.
-SINAN,SELIMIYE,制作,シナンの設計で、円熟期の最高作とされる。,つむぎ,1575,確定,Designed by Sinan; regarded as his mature masterpiece.
-PENDENTIVE,SULEYMANIYE,実現,主ドームはペンデンティブに支えられている。,つむぎ,1557,推定,Its main dome is carried on pendentives.
-SULEYMANIYE,OTTOMAN_ARCH,帰属,オスマン古典様式の代表作。,つむぎ,1557,確定,A canonical work of the Ottoman classical style.
-SELIMIYE,OTTOMAN_ARCH,帰属,オスマン古典様式の頂点とされる作。,つむぎ,1575,確定,Seen as the summit of the Ottoman classical style.
-BLUE_MOSQUE,OTTOMAN_ARCH,帰属,古典様式を継ぐ17世紀の代表作。,つむぎ,1616,確定,A 17th-century canonical work continuing the classical style.
+ROMAN_IMPERIAL_ARCH,BYZANTINE_ARCH,系譜,ビザンティンは東ローマとして、帝政ローマの構法とドームの伝統を直接に継承した。,,330,推定,Byzantine building directly continued the construction and domed tradition of Imperial Rome in the East.
+PENDENTIVE,HAGIA_SOPHIA,実現,四隅のペンデンティブが直径約31mのドームを支えている。,,537,確定,Four pendentives carry the dome of about 31 m.
+HAGIA_SOPHIA,BYZANTINE_ARCH,帰属,ビザンティン建築の代表作であり、以後の教会堂の規範となった。,,537,確定,"The canonical Byzantine work, a model for later churches."
+PENDENTIVE,BYZANTINE_ARCH,可能にした,四角い平面にドームを載せる問題の解法が、ドーム教会堂の様式を成立させた。,,537,推定,Solving how to set a dome over a square bay made the domed church possible as a style.
+DOME_OF_THE_ROCK,ISLAMIC_ARCH,帰属,イスラーム建築の最古の現存作例。,,691,確定,The oldest surviving Islamic work.
+GREAT_MOSQUE_CORDOBA,ISLAMIC_ARCH,帰属,西方イスラーム建築の代表作。,,785,推定,A canonical work of western Islamic architecture.
+MUQARNAS,ALHAMBRA,実現,獅子の中庭に面するホールの天井がムカルナスで構成されている。,,1362,推定,The halls facing the Court of the Lions have muqarnas ceilings.
+ALHAMBRA,ISLAMIC_ARCH,帰属,ナスル朝イスラーム建築の代表作。,,1238,推定,The canonical work of Nasrid Islamic architecture.
+BYZANTINE_ARCH,OTTOMAN_ARCH,系譜,オスマンのドーム・モスクは、征服したコンスタンティノープルのビザンティンの伝統、とくにハギア・ソフィアを参照して発展した。,,1453,推定,"Ottoman domed mosques developed in reference to the Byzantine tradition of conquered Constantinople, above all Hagia Sophia."
+SINAN,OTTOMAN_ARCH,確立,シナンのもとでオスマン古典様式が完成したとする定説。,,1557,推定,Consensus: the Ottoman classical style was completed under Sinan.
+SINAN,SULEYMANIYE,制作,宮廷建築家シナンの設計。,,1557,確定,Designed by the chief royal architect Sinan.
+SINAN,SELIMIYE,制作,シナンの設計で、円熟期の最高作とされる。,,1575,確定,Designed by Sinan; regarded as his mature masterpiece.
+PENDENTIVE,SULEYMANIYE,実現,主ドームはペンデンティブに支えられている。,,1557,推定,Its main dome is carried on pendentives.
+SULEYMANIYE,OTTOMAN_ARCH,帰属,オスマン古典様式の代表作。,,1557,確定,A canonical work of the Ottoman classical style.
+SELIMIYE,OTTOMAN_ARCH,帰属,オスマン古典様式の頂点とされる作。,,1575,確定,Seen as the summit of the Ottoman classical style.
+BLUE_MOSQUE,OTTOMAN_ARCH,帰属,古典様式を継ぐ17世紀の代表作。,,1616,確定,A 17th-century canonical work continuing the classical style.
 VIEN,DAVID,師弟,ダヴィッドはヴィアンのもとで学び、ローマ留学にも同行した。,W-400,1766,推定,David studied under Vien and went to Rome with him.
 DAVID,INGRES,師弟,アングルは1797年にダヴィッドのアトリエに入った。,W-400,1797,確定,Ingres entered David's studio in 1797.
 GUERIN,GERICAULT,師弟,ジェリコーは1810年にゲランのアトリエに入った。,W-400,1810,確定,Géricault entered Guérin's studio in 1810.
@@ -172,7 +172,7 @@ IMPRESSIONISM,NEO_IMPRESSIONISM,系譜,印象派の色彩を体系化したも�
 PAINT_TUBE,IMPRESSIONISM,可能にした,絵具を屋外へ持ち出せるようになり、戸外制作が手軽になった（ルノワールの言葉として伝わる）。,W-400,1874,推定,Portable paint made outdoor painting practical (a remark attributed to Renoir).
 POINTILLISM,NEO_IMPRESSIONISM,可能にした,新印象派の中心技法。,W-400,1886,確定,The core technique of Neo-Impressionism.
 POINTILLISM,GRANDE_JATTE,実現,点描で描かれた。,W-400,1886,確定,Painted in pointillist dots.
-BAROQUE_PAINTING,ROCOCO_PAINTING,系譜,ロココは後期バロックの劇性がほどけて軽やかな装飾性へ移った様式とする通説（ロココ→新古典主義は反動のため引かない）。,W-400/統合,1720,推定,"Standard account: Rococo loosened late-Baroque drama into light ornament (no edge onward to Neoclassicism, which was a reaction)."
+BAROQUE_PAINTING,ROCOCO_PAINTING,系譜,ロココは後期バロックの劇性がほどけて軽やかな装飾性へ移った様式とする通説（ロココ→新古典主義は反動のため引かない）。,W-400,1720,推定,"Standard account: Rococo loosened late-Baroque drama into light ornament (no edge onward to Neoclassicism, which was a reaction)."
 HORYUJI_KONDO,ASUKA_TEMPLE_ARCH,帰属,法隆寺金堂は文化庁が飛鳥期に分類する初期木造仏堂である。,W-401,690,推定,The Agency for Cultural Affairs classifies the Golden Hall as an Asuka-period Buddhist building.
 CHOGEN,DAIBUTSUYO,確立,重源は1181年に復興大勧進となり宋の構法を東大寺復興に取り入れた。,W-401,1181,推定,"Appointed reconstruction leader in 1181, Chogen introduced Song building forms into Todai-ji's reconstruction."
 JODOJI_JODODO,DAIBUTSUYO,帰属,文化庁は浄土堂を大仏様の代表的遺構と位置付ける。,W-401,1192,推定,The heritage register identifies Jodo-do as a particularly clear surviving example of Daibutsuyo.
@@ -283,11 +283,11 @@ GIOTTO,SCROVEGNI_CHAPEL,制作,ジョットの作として記録がある,W-402,
 SCROVEGNI_CHAPEL,PROTO_RENAISSANCE_PAINTING,帰属,代表作,W-402,1305,確定,The defining work
 PROTO_RENAISSANCE_PAINTING,RENAISSANCE_PAINTING,系譜,マザッチョはジョットの量感ある人物を受け継ぎ、線遠近法を加えた,W-402,1425,推定,Masaccio inherited Giotto's solid figures and added linear perspective
 BOOK_OF_KELLS,INSULAR_ILLUMINATION,帰属,インシュラー写本装飾の代表作,W-402,800,推定,The defining work of Insular illumination
-SESSHU,SUIBOKU_GA,確立,明で学んだ画法を日本の実景と結びつけ、水墨画の完成形を作った,手動,1495,推定,"Joined the painting methods learned in Ming China to real Japanese scenery, bringing ink painting to its classical form."
-SESSHU,AMANOHASHIDATE_ZU,制作,雪舟晩年の実景山水画,手動,1501,推定,A landscape of an actual place from Sesshū’s late years.
-KANO_EITOKU,KANO_SCHOOL,確立,城郭障壁画の大画面様式によって狩野派の全盛を築いた,手動,1576,推定,Built the Kanō school’s golden age with the monumental style of castle screen painting.
-TAWARAYA_SOTATSU,RINPA,確立,大和絵の再生とたらし込みが琳派の源流となった,手動,1620,推定,His revival of Yamato-e and the tarashikomi technique became the source of Rinpa.
-KATSUSHIKA_HOKUSAI,GREAT_WAVE,制作,『富嶽三十六景』の一枚として制作,手動,1831,確定,Made as one of the Thirty-six Views of Mount Fuji.
+SESSHU,SUIBOKU_GA,確立,明で学んだ画法を日本の実景と結びつけ、水墨画の完成形を作った,,1495,推定,"Joined the painting methods learned in Ming China to real Japanese scenery, bringing ink painting to its classical form."
+SESSHU,AMANOHASHIDATE_ZU,制作,雪舟晩年の実景山水画,,1501,推定,A landscape of an actual place from Sesshū’s late years.
+KANO_EITOKU,KANO_SCHOOL,確立,城郭障壁画の大画面様式によって狩野派の全盛を築いた,,1576,推定,Built the Kanō school’s golden age with the monumental style of castle screen painting.
+TAWARAYA_SOTATSU,RINPA,確立,大和絵の再生とたらし込みが琳派の源流となった,,1620,推定,His revival of Yamato-e and the tarashikomi technique became the source of Rinpa.
+KATSUSHIKA_HOKUSAI,GREAT_WAVE,制作,『富嶽三十六景』の一枚として制作,,1831,確定,Made as one of the Thirty-six Views of Mount Fuji.
 FAN_KUAN,TRAVELERS_MOUNTAINS_STREAMS,制作,故宮が真筆として認める署名作,W-410,1000,推定,The NPM accepts the signed work as authentic.
 GUO_XI,EARLY_SPRING_GUO_XI,制作,署名と1072年の年記あり,W-410,1072,確定,Signed and dated 1072.
 LI_TANG,WIND_IN_PINES_LI_TANG,制作,故宮の1124年の年記作,W-410,1124,確定,The NPM identifies the dated work.
@@ -462,15 +462,15 @@ ISLAMIC_ARCH,SWAHILI_COAST_ARCH,系譜,インド洋交易によるイスラー�
 CORAL_RAG_MASONRY,SWAHILI_COAST_ARCH,可能にした,サンゴ石灰岩と石灰モルタル構法が、東アフリカ沿岸都市の多層石造建築とモスクを可能にした。,W-424,1150,推定,Coral rag and lime mortar masonry enabled multi-story Swahili coastal architecture.
 CORAL_RAG_MASONRY,KILWA_KISIWANI_HUSUNI,実現,サンゴ石灰岩と石灰モルタルの組積構法がフスニ・クブワ宮殿の穹窿群と八角形プールを実現した。,W-424,1320,推定,Coral rag and lime mortar realized the vaults and octagonal pool of Husuni Kubwa.
 KILWA_KISIWANI_HUSUNI,SWAHILI_COAST_ARCH,帰属,フスニ・クブワ宮殿はスワヒリ沿岸サンゴ石建築の最盛期を代表する宮殿遺構である。,W-424,1320,推定,Husuni Kubwa is a premier monument of Swahili coast coral-stone architecture.
-LOUIS_SULLIVAN,FRANK_LLOYD_WRIGHT,師弟,ライトは1887〜1893年アドラー＆サリヴァン事務所で働き、サリヴァンを『親愛なる師（Lieber Meister）』と呼んだ。,手動,1893,推定,Wright worked at the Adler & Sullivan office from 1887 to 1893 and called Sullivan his 'Lieber Meister' (beloved master).
-REINFORCED_CONCRETE,CANTILEVER_RC,可能にした,鉄筋が引張を負担することで、スラブを大きく張り出す片持ち構法が可能になった。,手動,1935,推定,"Because the steel reinforcement carries the tensile forces, slabs could be projected far out as cantilevers."
-CHICAGO_SCHOOL,ORGANIC_ARCH,系譜,サリヴァンの下で育ったライトの有機的建築は、シカゴ派から分かれた流れとして語られる。,手動,1908,推定,"Wright, who grew up under Sullivan, is often described as branching off from the Chicago School into organic architecture."
-SUPREMATISM,DECONSTRUCTIVISM,系譜,1988年MoMA『脱構築主義建築』展は、ロシア・アヴァンギャルド（構成主義・シュプレマティスム）の造形を出展建築の源として示した。ハディドの卒業設計『マレーヴィチのテクトニック』（1976–77）はその代表例。,手動,1988,推定,The 1988 MoMA exhibition 'Deconstructivist Architecture' presented the forms of the Russian avant-garde (Constructivism and Suprematism) as a source for the exhibited works; Hadid's graduation project 'Malevich's Tektonik' (1976-77) is a prime example.
-FRANK_GEHRY,DECONSTRUCTIVISM,確立,ゲーリーは1988年MoMA『脱構築主義建築』展の出展者7人の一人。,手動,1988,推定,Gehry was one of the seven architects exhibited in the 1988 MoMA 'Deconstructivist Architecture' show.
-STRUCTURAL_IRON,INDUSTRIAL_CIVIL_ENG,可能にした,鋳鉄・錬鉄を構造材として使えるようになったことが、運河・港湾・鉄道に代表される産業革命期の土木様式を可能にした。,手動,1779,推定,"The use of cast and wrought iron as structural material made possible the canal, harbor and railway works of the industrial era."
-HYDRAULIC_LIME,INDUSTRIAL_CIVIL_ENG,可能にした,水中で硬化するモルタルの再発明が、港湾や運河など産業革命期の土木工事を可能にした。,手動,1779,推定,The reinvention of mortar that hardens under water made possible the harbor and canal works of the industrial era.
-BROOKLYN_BRIDGE,INDUSTRIAL_CIVIL_ENG,帰属,鋼線ケーブルの吊橋として、産業革命期に発達した鉄と鋼の土木技術の到達点に位置する。,手動,1883,確定,"As a steel-wire suspension bridge, it stands as a culmination of the iron-and-steel civil engineering of the industrial era."
-AKASHI_KAIKYO_BRIDGE,MODERN_MEGA_INFRA,帰属,中央支間長1991mの大海峡を横断する吊橋として、現代大規模インフラ土木の代表作。,手動,1998,確定,"A strait-crossing suspension bridge with a 1991 m main span, it is a representative work of modern mega-infrastructure civil engineering."
+LOUIS_SULLIVAN,FRANK_LLOYD_WRIGHT,師弟,ライトは1887〜1893年アドラー＆サリヴァン事務所で働き、サリヴァンを『親愛なる師（Lieber Meister）』と呼んだ。,,1893,推定,Wright worked at the Adler & Sullivan office from 1887 to 1893 and called Sullivan his 'Lieber Meister' (beloved master).
+REINFORCED_CONCRETE,CANTILEVER_RC,可能にした,鉄筋が引張を負担することで、スラブを大きく張り出す片持ち構法が可能になった。,,1935,推定,"Because the steel reinforcement carries the tensile forces, slabs could be projected far out as cantilevers."
+CHICAGO_SCHOOL,ORGANIC_ARCH,系譜,サリヴァンの下で育ったライトの有機的建築は、シカゴ派から分かれた流れとして語られる。,,1908,推定,"Wright, who grew up under Sullivan, is often described as branching off from the Chicago School into organic architecture."
+SUPREMATISM,DECONSTRUCTIVISM,系譜,1988年MoMA『脱構築主義建築』展は、ロシア・アヴァンギャルド（構成主義・シュプレマティスム）の造形を出展建築の源として示した。ハディドの卒業設計『マレーヴィチのテクトニック』（1976–77）はその代表例。,,1988,推定,The 1988 MoMA exhibition 'Deconstructivist Architecture' presented the forms of the Russian avant-garde (Constructivism and Suprematism) as a source for the exhibited works; Hadid's graduation project 'Malevich's Tektonik' (1976-77) is a prime example.
+FRANK_GEHRY,DECONSTRUCTIVISM,確立,ゲーリーは1988年MoMA『脱構築主義建築』展の出展者7人の一人。,,1988,推定,Gehry was one of the seven architects exhibited in the 1988 MoMA 'Deconstructivist Architecture' show.
+STRUCTURAL_IRON,INDUSTRIAL_CIVIL_ENG,可能にした,鋳鉄・錬鉄を構造材として使えるようになったことが、運河・港湾・鉄道に代表される産業革命期の土木様式を可能にした。,,1779,推定,"The use of cast and wrought iron as structural material made possible the canal, harbor and railway works of the industrial era."
+HYDRAULIC_LIME,INDUSTRIAL_CIVIL_ENG,可能にした,水中で硬化するモルタルの再発明が、港湾や運河など産業革命期の土木工事を可能にした。,,1779,推定,The reinvention of mortar that hardens under water made possible the harbor and canal works of the industrial era.
+BROOKLYN_BRIDGE,INDUSTRIAL_CIVIL_ENG,帰属,鋼線ケーブルの吊橋として、産業革命期に発達した鉄と鋼の土木技術の到達点に位置する。,,1883,確定,"As a steel-wire suspension bridge, it stands as a culmination of the iron-and-steel civil engineering of the industrial era."
+AKASHI_KAIKYO_BRIDGE,MODERN_MEGA_INFRA,帰属,中央支間長1991mの大海峡を横断する吊橋として、現代大規模インフラ土木の代表作。,,1998,確定,"A strait-crossing suspension bridge with a 1991 m main span, it is a representative work of modern mega-infrastructure civil engineering."
 MEGALITHIC_TRILITHON,PREHISTORIC_MEGALITH_STYLE,可能にした,巨石の立柱・横架構法が各地のドルメンや環状列石などの先史巨石記念物建築を可能にした。,W-432,-9000,推定,Megalithic post-and-lintel engineering made prehistoric standing-stone monuments possible.
 GOBEKI_TEPE,PREHISTORIC_MEGALITH_STYLE,帰属,ギョベクリ・テペは先史巨石記念物建築の最初期かつ最古級の遺構である。,W-432,-9500,推定,Göbekli Tepe represents the earliest known monument of prehistoric megalithic architecture.
 MEGALITHIC_TRILITHON,GOBEKI_TEPE,実現,T字型石灰岩柱の彫り出しと立柱構法がギョベクリ・テペの円形聖域を実現した。,W-432,-9500,推定,Carved limestone megalithic pillar erection realized the enclosures of Göbekli Tepe.
@@ -499,10 +499,10 @@ ASHLAR_CYCLOPEAN,MYCENAEAN_CITADEL_ARCH,可能にした,巨石積（サイクロ
 ASHLAR_CYCLOPEAN,LION_GATE_MYCENAE,実現,巨石まぐさと持ち送り軽減三角形の構法がミケーネの獅子門と城壁を実現した。,W-432,-1250,推定,Cyclopean masonry and a corbeled relieving triangle realized the Lion Gate of Mycenae.
 LION_GATE_MYCENAE,MYCENAEAN_CITADEL_ARCH,帰属,ミケーネの獅子門と城壁はミケーネ巨石城塞建築様式を象徴する記念碑である。,W-432,-1250,推定,The Lion Gate is the iconic monument of Mycenaean citadel architecture.
 MYCENAEAN_CITADEL_ARCH,GREEK_ARCHAIC_ARCH,系譜,ミケーネ城塞のメガロン平面と石造技術は、暗黒時代を経てアルカイック期ギリシャ神殿建築へと継承された。,W-432,-700,推定,Mycenaean megaron plans and stone-building traditions carried into Archaic Greek temple architecture.
-ALTAMIRA_CAVE,CAVE_ROCK_ART_STYLE,帰属,アルタミラの野牛の壁画は、氷期ヨーロッパの洞窟壁画を代表する作例である。,手動,-15000,推定,Altamira's painted bison are a defining work of Ice Age European cave art.
-LASCAUX_CAVE,CAVE_ROCK_ART_STYLE,帰属,ラスコーの大壁画群は、洞窟・岩壁美術を代表する作例である。,手動,-15000,推定,The painted halls of Lascaux are a defining work of the cave and rock art tradition.
-NIAUX_CAVE,CAVE_ROCK_ART_STYLE,帰属,ニオーの「黒のサロン」の線画群は、マドレーヌ期の洞窟壁画の作例である。,手動,-12000,推定,The black-outline paintings of Niaux's Salon Noir are a Magdalenian work of cave art.
-TASSILI_NAJJER,CAVE_ROCK_ART_STYLE,帰属,タッシリ・ナジェールの岩絵は、洞窟壁画の伝統が開けた岩壁へ広がった作例である。,手動,-8000,推定,The Tassili n'Ajjer paintings show the cave-art tradition carried onto open rock faces.
+ALTAMIRA_CAVE,CAVE_ROCK_ART_STYLE,帰属,アルタミラの野牛の壁画は、氷期ヨーロッパの洞窟壁画を代表する作例である。,,-15000,推定,Altamira's painted bison are a defining work of Ice Age European cave art.
+LASCAUX_CAVE,CAVE_ROCK_ART_STYLE,帰属,ラスコーの大壁画群は、洞窟・岩壁美術を代表する作例である。,,-15000,推定,The painted halls of Lascaux are a defining work of the cave and rock art tradition.
+NIAUX_CAVE,CAVE_ROCK_ART_STYLE,帰属,ニオーの「黒のサロン」の線画群は、マドレーヌ期の洞窟壁画の作例である。,,-12000,推定,The black-outline paintings of Niaux's Salon Noir are a Magdalenian work of cave art.
+TASSILI_NAJJER,CAVE_ROCK_ART_STYLE,帰属,タッシリ・ナジェールの岩絵は、洞窟壁画の伝統が開けた岩壁へ広がった作例である。,,-8000,推定,The Tassili n'Ajjer paintings show the cave-art tradition carried onto open rock faces.
 BAEKJE_TEMPLE_ARCH,ASUKA_TEMPLE_ARCH,系譜,日本書紀に588年の百済からの寺工・瓦博士ら派遣と飛鳥寺造営が記録される定説的継承。,W-514,588,推定,Documented dispatch of Baekje temple builders and tile makers in 588 transmitted Baekje temple architecture to Asuka-dera in Japan.
 MIREUKSA_STONE_PAGODA,BAEKJE_TEMPLE_ARCH,帰属,2009年発見の舎利奉安記により639年の百済王室寺院造営が確定した代表遺構。,W-514,639,確定,Representative Baekje royal temple pagoda dated to 639 by its gold reliquary inscription.
 TANG_ARCH,SILLA_TEMPLE_ARCH,系譜,統一新羅の仏教建築は唐代の伽藍配置・木造・石造技術を摂取して展開した（建築史の定説）。,W-514,668,推定,Unified Silla Buddhist architecture absorbed Tang-dynasty temple planning and timber/stone construction conventions.
