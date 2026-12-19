@@ -604,3 +604,31 @@ GUR_I_AMIR,TIMURID_ARCH,帰属,サマルカンドの王朝墓廟の初期相。,
 BIBI_KHANYM_MOSQUE,TIMURID_ARCH,帰属,ティムールの集会モスクとして建立された。,W-571,1404,推定,Built as Timur’s congregational mosque.
 PERSIAN_FOUR_IWAN_PLAN,ISFAHAN_JAMEH_SELCUK,実現,中庭を四方のイーワーンで組織した形を、セルジューク期の改修相で確認できる。,W-571,1120,推定,The courtyard organised by four iwans is attested in the Seljuk-phase remodelling.
 ISFAHAN_JAMEH_SELCUK,ISLAMIC_ARCH,帰属,イラン各地のモスクへ展開する四イーワーン構成の代表例。,W-571,1120,推定,A representative example of the four-iwan scheme that spread to mosques across Iran.
+GU_KAIZHI,EARLY_CHINESE_FIGURE_PAINTING,確立,東晋の代表的画家で中国古代人物画の様式を確立した。,W-570,380,推定,"The leading Eastern Jin painter, who established the early Chinese figure-painting manner."
+GU_KAIZHI,ADMONITIONS_SCROLL,制作,顧愷之の原画に基づく伝世作品（現存本は唐代摹本とされる）。,W-570,650,推定,A transmitted work based on Gu Kaizhi’s original; the surviving version is held to be a Tang copy.
+LU_TANWEI,EARLY_CHINESE_FIGURE_PAINTING,帰属,劉宋期における中国古代人物画の代表的継承者。,W-570,450,推定,The representative inheritor of early Chinese figure painting in the Liu-Song period.
+ZHANG_SENGYOU,EARLY_CHINESE_FIGURE_PAINTING,帰属,梁期に活動し南朝人物画・仏画を展開。,W-570,520,推定,"Active under the Liang, he developed Southern-dynasties figure and Buddhist painting."
+AJANTA_BUDDHIST_MURAL,NORTHERN_WEI_GROTTO_MURALS,系譜,西域経由でインドの石窟壁画様式を受容しつつ北朝独自に展開。,W-570,400,推定,The Indian grotto-mural manner was received via Central Asia and developed in a distinctly Northern-dynasties form.
+DUNHUANG_CAVE_257,NORTHERN_WEI_GROTTO_MURALS,帰属,北魏期敦煌壁画の代表作。,W-570,450,推定,A representative Dunhuang mural work of the Northern Wei period.
+EARLY_CHINESE_FIGURE_PAINTING,TANG_FIGURE_PAINTING,系譜,六朝の線描人物画が唐代の古典人物画へと継承・大成された。,W-570,618,推定,Six-dynasties linear figure painting was inherited and brought to maturity in Tang classical figure painting.
+NORTHERN_WEI_GROTTO_MURALS,TANG_FIGURE_PAINTING,系譜,北朝仏画の造形伝統が唐代人物画・仏画に流入。,W-570,618,推定,The modelling tradition of Northern-dynasties Buddhist painting flowed into Tang figure and Buddhist painting.
+GU_KAIZHI,TANG_FIGURE_PAINTING,系譜,唐代の宮廷・画院で顧愷之画が摹本として継承された。,W-570,650,推定,Gu Kaizhi’s paintings were transmitted as copies at the Tang court and academy.
+CHAMPA_BRICK_ARCH,LY_DYNASTY_ARCH,系譜,大越（李朝）は南方のチャンパ建築文化との交流・戦役を通じて煉瓦・装飾造形を受容。,W-570,1009,推定,"Through exchange and campaigns with Champa to the south, Đại Việt received brick construction and decorative forms."
+TANG_ARCH,LY_DYNASTY_ARCH,系譜,唐代都城・仏教寺院建築の系統がベトナム北部（大越）の李朝建築に影響。,W-570,1009,推定,The Tang lineage of capital and Buddhist-temple architecture influenced Ly-dynasty building in northern Vietnam.
+ONE_PILLAR_PAGODA,LY_DYNASTY_ARCH,帰属,李朝建築の代表的仏教建築。,W-570,1049,確定,A representative Buddhist building of Ly-dynasty architecture.
+SILLA_TEMPLE_ARCH,GORYEO_TIMBER_ARCH,系譜,高麗は統一新羅の仏教寺院建築伝統を継承して木造建築を展開。,W-570,918,推定,Goryeo inherited the Unified Silla Buddhist-temple tradition and developed its timber architecture.
+GORYEO_TIMBER_ARCH,JOSEON_PALACE_ARCH,系譜,高麗期の木造架構・斗栱の伝統が朝鮮王朝の宮殿建築に継承された。,W-570,1392,確定,The Goryeo tradition of timber framing and bracketing was inherited by Joseon palace architecture.
+ANGKOR_KHMER_ARCH,SUKHOTHAI_ARCH,系譜,スコータイ王朝は先行するアンコール期クメール支配下の建築様式から独立・継承して展開。,W-570,1238,推定,"Sukhothai emerged from, and inherited, the architecture of the preceding Angkor-period Khmer rule."
+BAGAN_TEMPLE_ARCH,SUKHOTHAI_ARCH,系譜,上座部仏教の伝播とともにビルマ（バガン）の仏塔・寺院建築造形がスコータイへ影響。,W-570,1238,推定,"With the spread of Theravada Buddhism, Bagan’s stupa and temple forms influenced Sukhothai."
+SUKHOTHAI_ARCH,AYUTTHAYA_ARCH,系譜,スコータイの仏塔・礼拝堂様式をアユタヤ王朝が継承。,W-570,1351,推定,The Ayutthaya kingdom inherited Sukhothai’s chedi and viharn styles.
+ANGKOR_KHMER_ARCH,AYUTTHAYA_ARCH,系譜,アユタヤはクメール様式の砲弾形塔（プラーン）を直接継承。,W-570,1351,推定,Ayutthaya directly inherited the Khmer corncob-shaped prang.
+TAWARAYA_SOTATSU,WIND_THUNDER_GODS_SCREEN,制作,俵屋宗達の代表作（建仁寺所蔵）。,W-570,1621,推定,A representative work by Tawaraya Sōtatsu (Kennin-ji collection).
+WIND_THUNDER_GODS_SCREEN,RINPA,帰属,琳派の象徴的構図を確立した作品。,W-570,1621,推定,The work that fixed Rinpa’s emblematic composition.
+HONAMI_KOETSU,RINPA,確立,宗達との協働により琳派の美意識を確立。,W-570,1615,推定,"Through collaboration with Sōtatsu, he established the Rinpa aesthetic."
+HONAMI_KOETSU,TSURUSHITA_WAKA_SCROLL,制作,俵屋宗達の下絵に書を施した共作。,W-570,1615,推定,A collaboration in which he wrote calligraphy over Sōtatsu’s underdrawing.
+TAWARAYA_SOTATSU,TSURUSHITA_WAKA_SCROLL,制作,本阿弥光悦の書と組んだ下絵制作。,W-570,1615,推定,He painted the underdrawing combined with Kōetsu’s calligraphy.
+TARASHIKOMI,RINPA,可能にした,琳派特有の装飾的・有機的な滲み表現を可能にした技法。,W-570,1600,推定,"The technique that enabled Rinpa’s distinctive decorative, organic pooling effects."
+OGATA_KORIN,RINPA,確立,江戸中期に琳派を再興・洗練させた絵師。,W-570,1700,推定,The painter who revived and refined Rinpa in the mid-Edo period.
+OGATA_KORIN,RED_WHITE_PLUM_BLOSSOMS,制作,琳派を代表する晩年の傑作屏風。,W-570,1712,推定,A late masterpiece screen representing Rinpa.
+TARASHIKOMI,RED_WHITE_PLUM_BLOSSOMS,実現,たらし込みと金銀箔対比の到達点。,W-570,1712,推定,The culmination of tarashikomi and the gold-and-silver foil contrast.
+OGATA_KENZAN,RINPA,帰属,光琳と協働し琳派の意匠を陶芸に広げた。,W-570,1700,推定,"Working with Kōrin, he extended Rinpa design into ceramics."

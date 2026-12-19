@@ -9849,7 +9849,7 @@
    "year": 1428,
    "yearConf": "推定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -9869,7 +9869,7 @@
    "year": 1470,
    "yearConf": "確定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -9889,7 +9889,7 @@
    "year": 1508,
    "yearConf": "確定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -9909,7 +9909,7 @@
    "year": 1585,
    "yearConf": "確定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -9929,7 +9929,7 @@
    "year": 1570,
    "yearConf": "推定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -9949,7 +9949,7 @@
    "year": 1599,
    "yearConf": "確定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -9969,7 +9969,7 @@
    "year": 1646,
    "yearConf": "確定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -9989,7 +9989,7 @@
    "year": 1660,
    "yearConf": "確定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -10009,7 +10009,7 @@
    "year": 1667,
    "yearConf": "推定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -10029,7 +10029,7 @@
    "year": 1548,
    "yearConf": "確定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -10049,7 +10049,7 @@
    "year": 1563,
    "yearConf": "推定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -10069,7 +10069,7 @@
    "year": 1580,
    "yearConf": "確定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -10089,7 +10089,7 @@
    "year": 1583,
    "yearConf": "推定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -10109,7 +10109,7 @@
    "year": 1370,
    "yearConf": "推定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -10129,7 +10129,7 @@
    "year": 1405,
    "yearConf": "推定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -10149,7 +10149,7 @@
    "year": 1404,
    "yearConf": "推定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -10169,7 +10169,7 @@
    "year": 1120,
    "yearConf": "推定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -10189,7 +10189,7 @@
    "year": 1120,
    "yearConf": "推定",
    "source": null,
-   "step": 21,
+   "step": 22,
    "wiki": null,
    "wiki_en": null,
    "field_en": null,
@@ -10199,6 +10199,286 @@
    "nobel": null,
    "nobel_en": null,
    "desc_en": "Only the four-iwan phase within a building altered over many centuries."
+  },
+  {
+   "id": "LU_TANWEI",
+   "name": "陸探微（人物）",
+   "field": "絵画",
+   "group": "絵画",
+   "desc": "顧愷之と並び称された劉宋の人物画家。「一筆画」の技法で知られる。",
+   "year": 420,
+   "yearConf": "推定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Lu Tanwei",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A Liu-Song figure painter ranked alongside Gu Kaizhi, known for his one-stroke manner."
+  },
+  {
+   "id": "ZHANG_SENGYOU",
+   "name": "張僧繇（人物）",
+   "field": "絵画",
+   "group": "絵画",
+   "desc": "「画竜点睛」の逸話と凹凸表現（没骨）で知られる梁の画家。",
+   "year": 490,
+   "yearConf": "推定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Zhang Sengyou",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A Liang-dynasty painter known for the “dotting the dragon’s eyes” anecdote and his boneless shading."
+  },
+  {
+   "id": "NORTHERN_WEI_GROTTO_MURALS",
+   "name": "北魏石窟壁画（様式）",
+   "field": "絵画",
+   "group": "絵画",
+   "desc": "敦煌・雲岡・龍門などの石窟に描かれた、西域様式と漢代伝統が融合した仏教壁画。",
+   "year": 400,
+   "yearConf": "推定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Northern Wei grotto murals",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Buddhist murals in the grottoes of Dunhuang, Yungang and Longmen, fusing Central Asian styles with Han traditions."
+  },
+  {
+   "id": "DUNHUANG_CAVE_257",
+   "name": "敦煌莫高窟第257窟（作品）",
+   "field": "絵画",
+   "group": "絵画",
+   "desc": "『鹿王本生図』などの説話壁画が残る北魏期の代表的な石窟作品。",
+   "year": 450,
+   "yearConf": "推定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Mogao Cave 257, Dunhuang",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A representative Northern Wei grotto preserving narrative murals such as the Deer Jataka."
+  },
+  {
+   "id": "TANG_FIGURE_PAINTING",
+   "name": "唐代人物画（様式）",
+   "field": "絵画",
+   "group": "絵画",
+   "desc": "閻立本・呉道子らによって大成された中国人物画の古典期様式。",
+   "year": 618,
+   "yearConf": "推定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Tang figure painting",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "The classical phase of Chinese figure painting, brought to maturity by Yan Liben and Wu Daozi."
+  },
+  {
+   "id": "LY_DYNASTY_ARCH",
+   "name": "李朝建築（様式）",
+   "field": "建築",
+   "group": "建築",
+   "desc": "ベトナム李朝期に仏教寺院・都城を整備した木造・煉瓦・石造の建築様式。",
+   "year": 1009,
+   "yearConf": "推定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Ly dynasty architecture",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Timber, brick and stone architecture of Vietnam’s Ly dynasty, building Buddhist temples and the capital."
+  },
+  {
+   "id": "AYUTTHAYA_ARCH",
+   "name": "アユタヤ様式（様式）",
+   "field": "建築",
+   "group": "建築",
+   "desc": "クメール様式のプラーンとスコータイ様式の仏塔を継承・統合したタイ建築。",
+   "year": 1351,
+   "yearConf": "推定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Ayutthaya architecture",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Thai architecture that inherited and integrated the Khmer prang and the Sukhothai chedi."
+  },
+  {
+   "id": "HONAMI_KOETSU",
+   "name": "本阿弥光悦（人物）",
+   "field": "絵画",
+   "group": "絵画",
+   "desc": "書・陶芸・蒔絵・絵画にわたり俵屋宗達との共作で琳派の源流を築いた芸術家。",
+   "year": 1558,
+   "yearConf": "確定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Hon’ami Kōetsu",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "An artist across calligraphy, ceramics, lacquer and painting who, with Tawaraya Sōtatsu, founded the Rinpa source."
+  },
+  {
+   "id": "TSURUSHITA_WAKA_SCROLL",
+   "name": "鶴下絵三十六歌仙和歌巻（作品）",
+   "field": "絵画",
+   "group": "絵画",
+   "desc": "俵屋宗達の鶴の下絵に本阿弥光悦が和歌を書した琳派初期の共作。",
+   "year": 1615,
+   "yearConf": "推定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Poem sheet with design of cranes",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "An early Rinpa collaboration: Kōetsu’s calligraphy over Sōtatsu’s underdrawing of cranes."
+  },
+  {
+   "id": "OGATA_KORIN",
+   "name": "尾形光琳（人物）",
+   "field": "絵画",
+   "group": "絵画",
+   "desc": "宗達の装飾性を洗練させ「琳派」の名前の由来となった江戸中期の絵師。",
+   "year": 1658,
+   "yearConf": "確定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Ogata Kōrin",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Mid-Edo painter who refined Sōtatsu’s decorativeness and gave the Rinpa school its name."
+  },
+  {
+   "id": "RED_WHITE_PLUM_BLOSSOMS",
+   "name": "紅白梅図屏風（作品）",
+   "field": "絵画",
+   "group": "絵画",
+   "desc": "たらし込みと金銀箔の対比が極まった尾形光琳の最高傑作。",
+   "year": 1712,
+   "yearConf": "推定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Red and White Plum Blossoms",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Kōrin’s masterpiece, where tarashikomi and the contrast of gold and silver reach their peak."
+  },
+  {
+   "id": "OGATA_KENZAN",
+   "name": "尾形乾山（人物）",
+   "field": "絵画",
+   "group": "絵画",
+   "desc": "光琳の弟で、兄の絵付けと連携して琳派の意匠を工芸へ広げた陶工・絵師。",
+   "year": 1663,
+   "yearConf": "確定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Ogata Kenzan",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Kōrin’s younger brother, a potter-painter who carried Rinpa design into craft with his brother’s painting."
+  },
+  {
+   "id": "WIND_THUNDER_GODS_SCREEN",
+   "name": "風神雷神図屏風（作品）",
+   "field": "絵画",
+   "group": "絵画",
+   "desc": "金箔地に神像を対置した俵屋宗達の代表作。光琳ら後世に繰り返し模写・継承。",
+   "year": 1621,
+   "yearConf": "推定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Wind God and Thunder God",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Sōtatsu’s representative screen of paired deities on gold foil, repeatedly copied by Kōrin and later artists."
+  },
+  {
+   "id": "TARASHIKOMI",
+   "name": "たらし込み（技法）",
+   "field": "絵画",
+   "group": "絵画",
+   "desc": "乾かない絵具に別の絵具や墨を垂らして滲ませる琳派特有の彩色技法。",
+   "year": 1600,
+   "yearConf": "推定",
+   "source": null,
+   "step": 21,
+   "wiki": null,
+   "wiki_en": null,
+   "field_en": null,
+   "name_en": "Tarashikomi",
+   "epoch": null,
+   "epoch_en": null,
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "A Rinpa colouring technique of dripping pigment or ink into still-wet paint so it pools and blurs."
   }
  ],
  "edges": [
@@ -16591,7 +16871,7 @@
    "source": null,
    "year": 1428,
    "yearConf": "推定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "OLD_SACRISTY_SAN_LORENZO",
@@ -16602,7 +16882,7 @@
    "source": null,
    "year": 1428,
    "yearConf": "推定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "ALBERTI",
@@ -16613,7 +16893,7 @@
    "source": null,
    "year": 1470,
    "yearConf": "確定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "SANTA_MARIA_NOVELLA_FACADE",
@@ -16624,7 +16904,7 @@
    "source": null,
    "year": 1470,
    "yearConf": "確定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "PALLADIO",
@@ -16635,7 +16915,7 @@
    "source": null,
    "year": 1580,
    "yearConf": "確定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "TEATRO_OLIMPICO_VICENZA",
@@ -16646,7 +16926,7 @@
    "source": null,
    "year": 1585,
    "yearConf": "確定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "PALLADIO",
@@ -16657,7 +16937,7 @@
    "source": null,
    "year": 1570,
    "yearConf": "推定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "RENAISSANCE_ARCH",
@@ -16668,7 +16948,7 @@
    "source": null,
    "year": 1570,
    "yearConf": "推定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "BORROMINI",
@@ -16679,7 +16959,7 @@
    "source": null,
    "year": 1646,
    "yearConf": "確定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "BORROMINI",
@@ -16690,7 +16970,7 @@
    "source": null,
    "year": 1660,
    "yearConf": "確定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "SAN_CARLO_QUATTRO_FONTANE",
@@ -16701,7 +16981,7 @@
    "source": null,
    "year": 1646,
    "yearConf": "確定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "SANT_IVO_SAPIENZA",
@@ -16712,7 +16992,7 @@
    "source": null,
    "year": 1660,
    "yearConf": "確定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "BERNINI",
@@ -16723,7 +17003,7 @@
    "source": null,
    "year": 1656,
    "yearConf": "確定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "ST_PETER_COLONNADE",
@@ -16734,7 +17014,7 @@
    "source": null,
    "year": 1667,
    "yearConf": "推定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "SINAN",
@@ -16745,7 +17025,7 @@
    "source": null,
    "year": 1548,
    "yearConf": "確定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "SINAN",
@@ -16756,7 +17036,7 @@
    "source": null,
    "year": 1563,
    "yearConf": "推定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "SINAN",
@@ -16767,7 +17047,7 @@
    "source": null,
    "year": 1580,
    "yearConf": "確定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "SINAN",
@@ -16778,7 +17058,7 @@
    "source": null,
    "year": 1583,
    "yearConf": "推定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "KILIC_ALI_PASA_MOSQUE",
@@ -16789,7 +17069,7 @@
    "source": null,
    "year": 1580,
    "yearConf": "確定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "HAGIA_SOPHIA",
@@ -16800,7 +17080,7 @@
    "source": null,
    "year": 1580,
    "yearConf": "確定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "ISLAMIC_ARCH",
@@ -16811,7 +17091,7 @@
    "source": null,
    "year": 1370,
    "yearConf": "推定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "GUR_I_AMIR",
@@ -16822,7 +17102,7 @@
    "source": null,
    "year": 1405,
    "yearConf": "推定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "BIBI_KHANYM_MOSQUE",
@@ -16833,7 +17113,7 @@
    "source": null,
    "year": 1404,
    "yearConf": "推定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "PERSIAN_FOUR_IWAN_PLAN",
@@ -16844,7 +17124,7 @@
    "source": null,
    "year": 1120,
    "yearConf": "推定",
-   "step": 21
+   "step": 22
   },
   {
    "s": "ISFAHAN_JAMEH_SELCUK",
@@ -16854,6 +17134,314 @@
    "basis_en": "A representative example of the four-iwan scheme that spread to mosques across Iran.",
    "source": null,
    "year": 1120,
+   "yearConf": "推定",
+   "step": 22
+  },
+  {
+   "s": "GU_KAIZHI",
+   "t": "EARLY_CHINESE_FIGURE_PAINTING",
+   "type": "確立",
+   "basis": "東晋の代表的画家で中国古代人物画の様式を確立した。",
+   "basis_en": "The leading Eastern Jin painter, who established the early Chinese figure-painting manner.",
+   "source": null,
+   "year": 380,
+   "yearConf": "推定",
+   "step": 10
+  },
+  {
+   "s": "GU_KAIZHI",
+   "t": "ADMONITIONS_SCROLL",
+   "type": "制作",
+   "basis": "顧愷之の原画に基づく伝世作品（現存本は唐代摹本とされる）。",
+   "basis_en": "A transmitted work based on Gu Kaizhi’s original; the surviving version is held to be a Tang copy.",
+   "source": null,
+   "year": 650,
+   "yearConf": "推定",
+   "step": 10
+  },
+  {
+   "s": "LU_TANWEI",
+   "t": "EARLY_CHINESE_FIGURE_PAINTING",
+   "type": "帰属",
+   "basis": "劉宋期における中国古代人物画の代表的継承者。",
+   "basis_en": "The representative inheritor of early Chinese figure painting in the Liu-Song period.",
+   "source": null,
+   "year": 450,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "ZHANG_SENGYOU",
+   "t": "EARLY_CHINESE_FIGURE_PAINTING",
+   "type": "帰属",
+   "basis": "梁期に活動し南朝人物画・仏画を展開。",
+   "basis_en": "Active under the Liang, he developed Southern-dynasties figure and Buddhist painting.",
+   "source": null,
+   "year": 520,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "AJANTA_BUDDHIST_MURAL",
+   "t": "NORTHERN_WEI_GROTTO_MURALS",
+   "type": "系譜",
+   "basis": "西域経由でインドの石窟壁画様式を受容しつつ北朝独自に展開。",
+   "basis_en": "The Indian grotto-mural manner was received via Central Asia and developed in a distinctly Northern-dynasties form.",
+   "source": null,
+   "year": 400,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "DUNHUANG_CAVE_257",
+   "t": "NORTHERN_WEI_GROTTO_MURALS",
+   "type": "帰属",
+   "basis": "北魏期敦煌壁画の代表作。",
+   "basis_en": "A representative Dunhuang mural work of the Northern Wei period.",
+   "source": null,
+   "year": 450,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "EARLY_CHINESE_FIGURE_PAINTING",
+   "t": "TANG_FIGURE_PAINTING",
+   "type": "系譜",
+   "basis": "六朝の線描人物画が唐代の古典人物画へと継承・大成された。",
+   "basis_en": "Six-dynasties linear figure painting was inherited and brought to maturity in Tang classical figure painting.",
+   "source": null,
+   "year": 618,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "NORTHERN_WEI_GROTTO_MURALS",
+   "t": "TANG_FIGURE_PAINTING",
+   "type": "系譜",
+   "basis": "北朝仏画の造形伝統が唐代人物画・仏画に流入。",
+   "basis_en": "The modelling tradition of Northern-dynasties Buddhist painting flowed into Tang figure and Buddhist painting.",
+   "source": null,
+   "year": 618,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "GU_KAIZHI",
+   "t": "TANG_FIGURE_PAINTING",
+   "type": "系譜",
+   "basis": "唐代の宮廷・画院で顧愷之画が摹本として継承された。",
+   "basis_en": "Gu Kaizhi’s paintings were transmitted as copies at the Tang court and academy.",
+   "source": null,
+   "year": 650,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "CHAMPA_BRICK_ARCH",
+   "t": "LY_DYNASTY_ARCH",
+   "type": "系譜",
+   "basis": "大越（李朝）は南方のチャンパ建築文化との交流・戦役を通じて煉瓦・装飾造形を受容。",
+   "basis_en": "Through exchange and campaigns with Champa to the south, Đại Việt received brick construction and decorative forms.",
+   "source": null,
+   "year": 1009,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "TANG_ARCH",
+   "t": "LY_DYNASTY_ARCH",
+   "type": "系譜",
+   "basis": "唐代都城・仏教寺院建築の系統がベトナム北部（大越）の李朝建築に影響。",
+   "basis_en": "The Tang lineage of capital and Buddhist-temple architecture influenced Ly-dynasty building in northern Vietnam.",
+   "source": null,
+   "year": 1009,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "ONE_PILLAR_PAGODA",
+   "t": "LY_DYNASTY_ARCH",
+   "type": "帰属",
+   "basis": "李朝建築の代表的仏教建築。",
+   "basis_en": "A representative Buddhist building of Ly-dynasty architecture.",
+   "source": null,
+   "year": 1049,
+   "yearConf": "確定",
+   "step": 21
+  },
+  {
+   "s": "SILLA_TEMPLE_ARCH",
+   "t": "GORYEO_TIMBER_ARCH",
+   "type": "系譜",
+   "basis": "高麗は統一新羅の仏教寺院建築伝統を継承して木造建築を展開。",
+   "basis_en": "Goryeo inherited the Unified Silla Buddhist-temple tradition and developed its timber architecture.",
+   "source": null,
+   "year": 918,
+   "yearConf": "推定",
+   "step": 18
+  },
+  {
+   "s": "GORYEO_TIMBER_ARCH",
+   "t": "JOSEON_PALACE_ARCH",
+   "type": "系譜",
+   "basis": "高麗期の木造架構・斗栱の伝統が朝鮮王朝の宮殿建築に継承された。",
+   "basis_en": "The Goryeo tradition of timber framing and bracketing was inherited by Joseon palace architecture.",
+   "source": null,
+   "year": 1392,
+   "yearConf": "確定",
+   "step": 18
+  },
+  {
+   "s": "ANGKOR_KHMER_ARCH",
+   "t": "SUKHOTHAI_ARCH",
+   "type": "系譜",
+   "basis": "スコータイ王朝は先行するアンコール期クメール支配下の建築様式から独立・継承して展開。",
+   "basis_en": "Sukhothai emerged from, and inherited, the architecture of the preceding Angkor-period Khmer rule.",
+   "source": null,
+   "year": 1238,
+   "yearConf": "推定",
+   "step": 18
+  },
+  {
+   "s": "BAGAN_TEMPLE_ARCH",
+   "t": "SUKHOTHAI_ARCH",
+   "type": "系譜",
+   "basis": "上座部仏教の伝播とともにビルマ（バガン）の仏塔・寺院建築造形がスコータイへ影響。",
+   "basis_en": "With the spread of Theravada Buddhism, Bagan’s stupa and temple forms influenced Sukhothai.",
+   "source": null,
+   "year": 1238,
+   "yearConf": "推定",
+   "step": 18
+  },
+  {
+   "s": "SUKHOTHAI_ARCH",
+   "t": "AYUTTHAYA_ARCH",
+   "type": "系譜",
+   "basis": "スコータイの仏塔・礼拝堂様式をアユタヤ王朝が継承。",
+   "basis_en": "The Ayutthaya kingdom inherited Sukhothai’s chedi and viharn styles.",
+   "source": null,
+   "year": 1351,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "ANGKOR_KHMER_ARCH",
+   "t": "AYUTTHAYA_ARCH",
+   "type": "系譜",
+   "basis": "アユタヤはクメール様式の砲弾形塔（プラーン）を直接継承。",
+   "basis_en": "Ayutthaya directly inherited the Khmer corncob-shaped prang.",
+   "source": null,
+   "year": 1351,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "TAWARAYA_SOTATSU",
+   "t": "WIND_THUNDER_GODS_SCREEN",
+   "type": "制作",
+   "basis": "俵屋宗達の代表作（建仁寺所蔵）。",
+   "basis_en": "A representative work by Tawaraya Sōtatsu (Kennin-ji collection).",
+   "source": null,
+   "year": 1621,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "WIND_THUNDER_GODS_SCREEN",
+   "t": "RINPA",
+   "type": "帰属",
+   "basis": "琳派の象徴的構図を確立した作品。",
+   "basis_en": "The work that fixed Rinpa’s emblematic composition.",
+   "source": null,
+   "year": 1621,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "HONAMI_KOETSU",
+   "t": "RINPA",
+   "type": "確立",
+   "basis": "宗達との協働により琳派の美意識を確立。",
+   "basis_en": "Through collaboration with Sōtatsu, he established the Rinpa aesthetic.",
+   "source": null,
+   "year": 1615,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "HONAMI_KOETSU",
+   "t": "TSURUSHITA_WAKA_SCROLL",
+   "type": "制作",
+   "basis": "俵屋宗達の下絵に書を施した共作。",
+   "basis_en": "A collaboration in which he wrote calligraphy over Sōtatsu’s underdrawing.",
+   "source": null,
+   "year": 1615,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "TAWARAYA_SOTATSU",
+   "t": "TSURUSHITA_WAKA_SCROLL",
+   "type": "制作",
+   "basis": "本阿弥光悦の書と組んだ下絵制作。",
+   "basis_en": "He painted the underdrawing combined with Kōetsu’s calligraphy.",
+   "source": null,
+   "year": 1615,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "TARASHIKOMI",
+   "t": "RINPA",
+   "type": "可能にした",
+   "basis": "琳派特有の装飾的・有機的な滲み表現を可能にした技法。",
+   "basis_en": "The technique that enabled Rinpa’s distinctive decorative, organic pooling effects.",
+   "source": null,
+   "year": 1600,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "OGATA_KORIN",
+   "t": "RINPA",
+   "type": "確立",
+   "basis": "江戸中期に琳派を再興・洗練させた絵師。",
+   "basis_en": "The painter who revived and refined Rinpa in the mid-Edo period.",
+   "source": null,
+   "year": 1700,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "OGATA_KORIN",
+   "t": "RED_WHITE_PLUM_BLOSSOMS",
+   "type": "制作",
+   "basis": "琳派を代表する晩年の傑作屏風。",
+   "basis_en": "A late masterpiece screen representing Rinpa.",
+   "source": null,
+   "year": 1712,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "TARASHIKOMI",
+   "t": "RED_WHITE_PLUM_BLOSSOMS",
+   "type": "実現",
+   "basis": "たらし込みと金銀箔対比の到達点。",
+   "basis_en": "The culmination of tarashikomi and the gold-and-silver foil contrast.",
+   "source": null,
+   "year": 1712,
+   "yearConf": "推定",
+   "step": 21
+  },
+  {
+   "s": "OGATA_KENZAN",
+   "t": "RINPA",
+   "type": "帰属",
+   "basis": "光琳と協働し琳派の意匠を陶芸に広げた。",
+   "basis_en": "Working with Kōrin, he extended Rinpa design into ceramics.",
+   "source": null,
+   "year": 1700,
    "yearConf": "推定",
    "step": 21
   }
