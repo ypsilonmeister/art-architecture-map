@@ -1,0 +1,74 @@
+W-571｜様式と人：1400〜1800年の建築とイスラーム圏
+公開データ492ノード・580エッジを基準にした追加候補18件。人物＝生年、作品＝完成または対象相の完成・供用、様式＝開始期の代理年。段階的に建った作品は説明で相を指定。関係年は成立年と証拠年の意味を分ける。
+ノード候補
+[TABLE]
+ID案 | 名前 | 分野 | 種別 | 年 | 年確度 | 一言
+OLD_SACRISTY_SAN_LORENZO | サン・ロレンツォ聖堂旧聖具室 | 建築 | 作品 | 1428 | 推定 | 初期ルネサンスの幾何学的な室。主要建築相の目安。
+SANTA_MARIA_NOVELLA_FACADE | サンタ・マリア・ノヴェッラ聖堂正面 | 建築 | 作品 | 1470 | 確定 | アルベルティが既存の中世正面を組み込み完成。
+PALLADIO | アンドレーア・パッラーディオ | 建築 | 人物 | 1508 | 確定 | 古典語彙をヴィラや公共建築に展開。
+TEATRO_OLIMPICO_VICENZA | テアトロ・オリンピコ | 建築 | 作品 | 1585 | 確定 | 1585年開場。パッラーディオ没後に完成。
+PALLADIANISM | パッラーディオ主義 | 建築 | 様式 | 1570 | 推定 | 建築書の刊行を普及の基準点とする。欧州各地の受容開始が同年という意味ではない。
+BORROMINI | フランチェスコ・ボッロミーニ | 建築 | 人物 | 1599 | 確定 | ローマのバロック建築家。
+SAN_CARLO_QUATTRO_FONTANE | サン・カルロ・アッレ・クワトロ・フォンターネ聖堂 | 建築 | 作品 | 1646 | 確定 | 聖堂の献堂年。後の正面や修道院の竣工とは別。
+SANT_IVO_SAPIENZA | サンティーヴォ・アッラ・サピエンツァ聖堂 | 建築 | 作品 | 1660 | 確定 | 螺旋形の頂部をもつ大学の聖堂。献堂年。
+ST_PETER_COLONNADE | サン・ピエトロ広場の列柱廊 | 建築 | 作品 | 1667 | 推定 | 現存の両翼の主工事の終期。未建設の第三翼を含めない。
+SEHZADE_MOSQUE | シェフザーデ・モスク | 建築 | 作品 | 1548 | 確定 | 四つの半ドームを配したシナンのモスク。
+RUSTEM_PASA_MOSQUE | リュステム・パシャ・モスク | 建築 | 作品 | 1563 | 推定 | イズニク・タイルの内装で知られる。1560年代初頭。
+KILIC_ALI_PASA_MOSQUE | クルチ・アリ・パシャ・モスク | 建築 | 作品 | 1580 | 確定 | ハギア・ソフィアの平面を具体的に参照したシナン晩年の作。
+ATIK_VALIDE_COMPLEX | アティク・ヴァリデ複合施設 | 建築 | 作品 | 1583 | 推定 | 主要建築相の目安。施設ごとの時期は異なる。
+TIMURID_ARCH | ティムール朝建築 | 建築 | 様式 | 1370 | 推定 | 王朝初期を代理年とする。サマルカンドを中心に大規模な宗教・記念建築を展開。
+GUR_I_AMIR | グーリ・アミール廟 | 建築 | 作品 | 1405 | 推定 | 15世紀初頭の廟の初期相。後の増築は別。
+BIBI_KHANYM_MOSQUE | ビービー・ハーヌム・モスク | 建築 | 作品 | 1404 | 推定 | 1404年前後の主要建築相。修復された現況とは別。
+PERSIAN_FOUR_IWAN_PLAN | 中庭四イーワーン式 | 建築 | 技法 | 1120 | 推定 | イスファハーン金曜モスクのセルジューク期改修を設計技法の代理点とする。初出の断定ではない。
+ISFAHAN_JAMEH_SELCUK | イスファハーン金曜モスクのセルジューク期改修 | 建築 | 作品 | 1120 | 推定 | 長期に増改築された建築の四イーワーン化の相のみ。
+[/TABLE]
+エッジ候補
+[TABLE]
+始点 | 終点 | 種別 | 根拠 | 関係年
+BRUNELLESCHI | OLD_SACRISTY_SAN_LORENZO | 制作 | フィレンツェのサン・ロレンツォで旧聖具室を設計。資料A。 | 1428（推定）
+OLD_SACRISTY_SAN_LORENZO | RENAISSANCE_ARCH | 帰属 | 幾何学的構成と古典的部材を用いた初期ルネサンスの室。資料A。 | 1428（推定）
+ALBERTI | SANTA_MARIA_NOVELLA_FACADE | 制作 | 既存の中世部分を取り込んだ正面を設計。資料B。 | 1470
+SANTA_MARIA_NOVELLA_FACADE | RENAISSANCE_ARCH | 帰属 | 古典的な正面構成と既存部材を統合した例。資料B。 | 1470
+PALLADIO | TEATRO_OLIMPICO_VICENZA | 制作 | 設計はパッラーディオ。完成は没後で、舞台景はスカモッツィ。資料C。 | 1580（設計）
+TEATRO_OLIMPICO_VICENZA | RENAISSANCE_ARCH | 帰属 | ローマ劇場を参照した後期ルネサンスの劇場。資料C。 | 1585
+PALLADIO | PALLADIANISM | 確立 | 建築書と実作を後続が規範として受容。本人が同名流派を組織した意ではない。資料C。 | 1570（代理）
+RENAISSANCE_ARCH | PALLADIANISM | 系譜 | ルネサンス後期の古典建築の体系が、書籍と作品を通じて後代に伝わる。資料C。 | 1570（代理）
+BORROMINI | SAN_CARLO_QUATTRO_FONTANE | 制作 | 聖堂本体を設計。資料D。 | 1646
+BORROMINI | SANT_IVO_SAPIENZA | 制作 | 大学の聖堂を設計。資料D。 | 1660
+SAN_CARLO_QUATTRO_FONTANE | BAROQUE_ARCH | 帰属 | 曲面の壁と楕円を用いたローマ・バロックの作例。資料D。 | 1646
+SANT_IVO_SAPIENZA | BAROQUE_ARCH | 帰属 | 複合幾何学と螺旋状頂部のローマ・バロック。資料D。 | 1660
+BERNINI | ST_PETER_COLONNADE | 制作 | アレクサンデル7世が列柱廊をベルニーニに委嘱。資料E。 | 1656（設計・委嘱）
+ST_PETER_COLONNADE | BAROQUE_ARCH | 帰属 | 大聖堂前を両腕のように囲むローマ・バロックの広場。資料E。 | 1667（推定）
+SINAN | SEHZADE_MOSQUE | 制作 | シナン設計。資料F。 | 1548
+SINAN | RUSTEM_PASA_MOSQUE | 制作 | シナン設計。資料F。 | 1563（推定）
+SINAN | KILIC_ALI_PASA_MOSQUE | 制作 | シナン設計。資料F・G。 | 1580
+SINAN | ATIK_VALIDE_COMPLEX | 制作 | シナンに帰属する複合施設。相が複数。資料F。 | 1583（主相・推定）
+KILIC_ALI_PASA_MOSQUE | OTTOMAN_ARCH | 帰属 | 16世紀後半のイスタンブールのモスク。資料F・G。 | 1580
+HAGIA_SOPHIA | KILIC_ALI_PASA_MOSQUE | 系譜 | 縮尺・用途は同一でないが、中央ドームと軸上の半ドームを含む平面の参照が史料研究で指摘される。見た目だけの線ではない。資料G。 | 1580
+ISLAMIC_ARCH | TIMURID_ARCH | 系譜 | 中央アジアのイスラーム記念建築のなかで形成。王朝名だけによる類似線ではない。資料H。 | 1370（代理）
+GUR_I_AMIR | TIMURID_ARCH | 帰属 | サマルカンドの王朝墓廟の初期相。資料H。 | 1405（推定）
+BIBI_KHANYM_MOSQUE | TIMURID_ARCH | 帰属 | ティムールの集会モスクとして建立された。資料H。 | 1404（推定）
+PERSIAN_FOUR_IWAN_PLAN | ISFAHAN_JAMEH_SELCUK | 実現 | 中庭を四方のイーワーンで組織した形を、セルジューク期の改修相で確認できる。資料I。 | 1120（相・推定）
+ISFAHAN_JAMEH_SELCUK | ISLAMIC_ARCH | 帰属 | イラン各地のモスクへ展開する四イーワーン構成の代表例。資料I。 | 1120（相・推定）
+[/TABLE]
+出典・保留
+資料A（旧聖具室）：https://whc.unesco.org/en/list/174/
+https://www.basilicasanlorenzofirenze.com/
+資料B（正面と1470）：https://www.smn.it/en/artworks/the-facade/
+資料C（テアトロ・オリンピコ、ヴィチェンツァ・ヴィラ）：https://www.teatrolimpicovicenza.it/en/69-english/informations
+https://whc.unesco.org/en/list/712/
+資料D（San Carlo、Sant’Ivo、ボッロミーニ）：https://www.turismoroma.it/en/node/694
+https://www.turismoroma.it/en/places/church-santivo-alla-sapienza
+https://www.turismoroma.it/en/itineraries/i-luoghi-di-borromini
+資料E（バチカン・列柱廊）：https://www.vatican.va/content/vatican/en/ra/colonnato-statue-santi.html
+資料F（各モスクの建築資料）：https://www.archnet.org/sites/2018
+https://www.archnet.org/sites/2017
+https://next.archnet.org/sites/1999
+https://www.archnet.org/sites/1966
+資料G（作品とビザンティンの参照）：https://mcid.mcah.columbia.edu/work/w0001597
+https://scholar.harvard.edu/files/gnecipoglu/files/necipoglu_g._challenging_the_past_sinan_and_the_competitive_discourse_of_early_modern_islamic_architecture.pdf
+資料H（UNESCO・建築史）：https://whc.unesco.org/en/list/603/
+https://next.archnet.org/sites/2127
+https://bop.unibe.ch/manazir/article/download/8808/13399
+資料I（四イーワーン化）：https://whc.unesco.org/en/list/1397/
+保留：中世正面の再利用だけを根拠にゴシック様式からルネサンスへの系譜は引かない。ロマネスクとティムールの直接線も作らない。既存のテンピエット、捨て子養育院、スレイマニエ、セリミエ、人物ブルネレスキ・アルベルティ・ブラマンテ・ベルニーニ・シナンは重複提案しない。初期ティムールおよび12世紀イランは地域補強のため年代枠外。

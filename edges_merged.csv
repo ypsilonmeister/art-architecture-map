@@ -579,3 +579,28 @@ MUGHAL_PAINTING,BENGAL_SCHOOL,系譜,ベンガル派はムガル細密画を手�
 ABANINDRANATH_TAGORE,BENGAL_SCHOOL,確立,ベンガル派を率いた,W-516,1905,確定,Led the Bengal School
 ABANINDRANATH_TAGORE,BHARAT_MATA,制作,アバニンドラナートの作,W-516,1905,確定,By Abanindranath Tagore
 BHARAT_MATA,BENGAL_SCHOOL,帰属,ベンガル派の代表作,W-516,1905,確定,A defining work of the Bengal School
+BRUNELLESCHI,OLD_SACRISTY_SAN_LORENZO,制作,フィレンツェのサン・ロレンツォで旧聖具室を設計。,W-571,1428,推定,Brunelleschi designed the Old Sacristy at San Lorenzo in Florence.
+OLD_SACRISTY_SAN_LORENZO,RENAISSANCE_ARCH,帰属,幾何学的構成と古典的部材を用いた初期ルネサンスの室。,W-571,1428,推定,An early Renaissance interior using geometric composition and classical members.
+ALBERTI,SANTA_MARIA_NOVELLA_FACADE,制作,既存の中世部分を取り込んだ正面を設計。,W-571,1470,確定,Alberti designed the facade incorporating the existing medieval fabric.
+SANTA_MARIA_NOVELLA_FACADE,RENAISSANCE_ARCH,帰属,古典的な正面構成と既存部材を統合した例。,W-571,1470,確定,A classical facade composition integrated with the existing fabric.
+PALLADIO,TEATRO_OLIMPICO_VICENZA,制作,設計はパッラーディオ。完成は没後で、舞台景はスカモッツィ。,W-571,1580,確定,"Designed by Palladio; completed after his death, with stage scenery by Scamozzi."
+TEATRO_OLIMPICO_VICENZA,RENAISSANCE_ARCH,帰属,ローマ劇場を参照した後期ルネサンスの劇場。,W-571,1585,確定,A late Renaissance theatre referencing Roman theatres.
+PALLADIO,PALLADIANISM,確立,建築書と実作を後続が規範として受容。本人が同名流派を組織した意ではない。,W-571,1570,推定,His treatise and built works were received as a canon by successors; he did not found a school of that name himself.
+RENAISSANCE_ARCH,PALLADIANISM,系譜,ルネサンス後期の古典建築の体系が、書籍と作品を通じて後代に伝わる。,W-571,1570,推定,The late Renaissance classical system passed to later generations through books and buildings.
+BORROMINI,SAN_CARLO_QUATTRO_FONTANE,制作,聖堂本体を設計。,W-571,1646,確定,Borromini designed the church itself.
+BORROMINI,SANT_IVO_SAPIENZA,制作,大学の聖堂を設計。,W-571,1660,確定,Borromini designed the university church.
+SAN_CARLO_QUATTRO_FONTANE,BAROQUE_ARCH,帰属,曲面の壁と楕円を用いたローマ・バロックの作例。,W-571,1646,確定,A Roman Baroque work using curved walls and an oval plan.
+SANT_IVO_SAPIENZA,BAROQUE_ARCH,帰属,複合幾何学と螺旋状頂部のローマ・バロック。,W-571,1660,確定,Roman Baroque of complex geometry and a spiral lantern.
+BERNINI,ST_PETER_COLONNADE,制作,アレクサンデル7世が列柱廊をベルニーニに委嘱。,W-571,1656,確定,Alexander VII commissioned the colonnade from Bernini.
+ST_PETER_COLONNADE,BAROQUE_ARCH,帰属,大聖堂前を両腕のように囲むローマ・バロックの広場。,W-571,1667,推定,A Roman Baroque square embracing the space before the basilica like two arms.
+SINAN,SEHZADE_MOSQUE,制作,シナン設計。,W-571,1548,確定,Designed by Sinan.
+SINAN,RUSTEM_PASA_MOSQUE,制作,シナン設計。,W-571,1563,推定,Designed by Sinan.
+SINAN,KILIC_ALI_PASA_MOSQUE,制作,シナン設計。,W-571,1580,確定,Designed by Sinan.
+SINAN,ATIK_VALIDE_COMPLEX,制作,シナンに帰属する複合施設。相が複数。,W-571,1583,推定,"A complex attributed to Sinan, built in several phases."
+KILIC_ALI_PASA_MOSQUE,OTTOMAN_ARCH,帰属,16世紀後半のイスタンブールのモスク。,W-571,1580,確定,An Istanbul mosque of the late 16th century.
+HAGIA_SOPHIA,KILIC_ALI_PASA_MOSQUE,系譜,縮尺・用途は同一でないが、中央ドームと軸上の半ドームを含む平面の参照が史料研究で指摘される。見た目だけの線ではない。,W-571,1580,確定,"Though scale and use differ, scholarship identifies a concrete plan reference: a central dome with axial half-domes. Not a line drawn on looks alone."
+ISLAMIC_ARCH,TIMURID_ARCH,系譜,中央アジアのイスラーム記念建築のなかで形成。王朝名だけによる類似線ではない。,W-571,1370,推定,Formed within Islamic monumental architecture in Central Asia; not a similarity line based on the dynasty name alone.
+GUR_I_AMIR,TIMURID_ARCH,帰属,サマルカンドの王朝墓廟の初期相。,W-571,1405,推定,The early phase of the dynastic mausoleum in Samarkand.
+BIBI_KHANYM_MOSQUE,TIMURID_ARCH,帰属,ティムールの集会モスクとして建立された。,W-571,1404,推定,Built as Timur’s congregational mosque.
+PERSIAN_FOUR_IWAN_PLAN,ISFAHAN_JAMEH_SELCUK,実現,中庭を四方のイーワーンで組織した形を、セルジューク期の改修相で確認できる。,W-571,1120,推定,The courtyard organised by four iwans is attested in the Seljuk-phase remodelling.
+ISFAHAN_JAMEH_SELCUK,ISLAMIC_ARCH,帰属,イラン各地のモスクへ展開する四イーワーン構成の代表例。,W-571,1120,推定,A representative example of the four-iwan scheme that spread to mosques across Iran.
