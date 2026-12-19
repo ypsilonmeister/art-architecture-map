@@ -11499,6 +11499,26 @@
    "nobel": null,
    "nobel_en": null,
    "desc_en": "The planned new capital of Punjab, India: a grid of self-contained sectors with the monumental Capitol Complex of assembly, high court and secretariat."
+  },
+  {
+   "id": "PIERRE_JEANNERET",
+   "name": "ピエール・ジャンヌレ（人物）",
+   "field": "建築",
+   "group": "建築",
+   "desc": "コルビュジエの従弟で、共同経営者として長年アトリエを支えた。チャンディガールでは現地に残り、建築と家具の設計を率いた。",
+   "year": 1896,
+   "yearConf": "確定",
+   "source": null,
+   "step": 1,
+   "wiki": "ピエール・ジャンヌレ",
+   "wiki_en": "https://en.wikipedia.org/wiki/Pierre_Jeanneret",
+   "field_en": null,
+   "name_en": "Pierre Jeanneret",
+   "epoch": "華やかな署名の陰で、現場と量産の側を引き受け続けた建築家。",
+   "epoch_en": "The architect who took the side of the building site and of production, in the shadow of the famous signature.",
+   "nobel": null,
+   "nobel_en": null,
+   "desc_en": "Le Corbusier's cousin and long-time partner in the atelier. At Chandigarh he stayed on site and led the design of buildings and furniture."
   }
  ],
  "edges": [
@@ -19300,6 +19320,17 @@
    "year": 1951,
    "yearConf": "推定",
    "step": 4
+  },
+  {
+   "s": "PIERRE_JEANNERET",
+   "t": "CHANDIGARH_CAPITOL",
+   "type": "制作",
+   "basis": "1951年から現地に常駐し、チャンディガールの建築と家具の設計を率いた。",
+   "basis_en": "Resident on site from 1951, he led the design of buildings and furniture across Chandigarh.",
+   "source": null,
+   "year": 1951,
+   "yearConf": "推定",
+   "step": 1
   }
  ],
  "palette": {
