@@ -8,6 +8,17 @@ export const BACKGROUND_TEXTURE = { src: 'bg_texture.jpg', opacity: 0.15, tile: 
 // 地図側 UI CSS（map-engine Issue #49）: テーマ「顔料と石と土」の配色は ui.css が持つ。
 export const UI_CSS = 'ui.css';
 export const LINEAGE_TYPES = ['系譜', '師弟', '確立', '可能にした']; // 系譜の道でたどる辺の種別
+export const CROSS_MAP_LINKS = {
+  'LE_CORBUSIER': { map: 'design-map', node: 'LE_CORBUSIER' },
+  'PIERRE_JEANNERET': { map: 'design-map', node: 'PIERRE_JEANNERET' },
+  'WALTER_GROPIUS': { map: 'design-map', node: 'WALTER_GROPIUS' },
+  'MIES_VAN_DER_ROHE': { map: 'design-map', node: 'MIES_VAN_DER_ROHE' },
+  'ALVAR_AALTO': { map: 'design-map', node: 'ALVAR_AALTO' },
+  'BAUHAUS_STYLE': { map: 'design-map', node: 'BAUHAUS_STYLE' },
+};
+export const CROSS_MAP_NAMES = {
+  'design-map': { ja: 'デザインと人の関連地図', en: 'Map of Design' },
+};
 export const EDGE_DEFAULT = '系譜';
 export const EDGE_DIMMED = '帰属';
 
