@@ -699,3 +699,12 @@ EUGENE_FREYSSINET,ORLY_AIRSHIP_HANGARS,制作,"フレシネが設計した（en 
 REINFORCED_CONCRETE,ORLY_AIRSHIP_HANGARS,実現,波形の鉄筋コンクリート薄肉シェルのアーチで格納庫を覆った,W-587,1923,確定,The hangars were roofed by corrugated thin-shell reinforced-concrete arches.
 MUGHAL_PAINTING,PAHARI_PAINTING,系譜,"パハーリー絵画はムガル絵画から生まれた（en Wikipedia ""Pahari painting""）。バソーリーの王ブーパト・パールのジャハーンギール宮廷滞在（1613–27）などが接点",W-587,1630,推定,"Pahari painting grew out of Mughal painting, through contacts such as Raja Bhupat Pal's stay at Jahangir's court (1613–27)."
 HORYUJI_GOJUNOTO,ASUKA_TEMPLE_ARCH,帰属,法隆寺西院の五重塔は金堂と並ぶ飛鳥様式の建物（心柱材は594年伐採）,W-587,690,推定,"The five-storey pagoda of Hōryū-ji, like the Kondō, is an Asuka-style building (central pillar felled in 594)."
+LE_CORBUSIER,UNITE_HABITATION,制作,コルビュジエの設計で1952年にマルセイユに完成した。,,1952,確定,Designed by Le Corbusier and completed in Marseille in 1952.
+REINFORCED_CONCRETE,UNITE_HABITATION,実現,打ち放しコンクリート（ベトン・ブリュット）の躯体で建てられた。,,1952,確定,Built as an exposed reinforced-concrete frame — béton brut.
+UNITE_HABITATION,BRUTALISM,帰属,ベトン・ブリュットの表現がブルータリズムの起点の一つとされる。,,1952,推定,Its béton brut expression is regarded as one of the starting points of Brutalism.
+LE_CORBUSIER,RONCHAMP_CHAPEL,制作,コルビュジエの設計で1955年に完成した。,,1955,確定,Designed by Le Corbusier and completed in 1955.
+RONCHAMP_CHAPEL,MODERNISM_ARCH,帰属,モダニズム建築の後期を代表する礼拝堂建築。,,1955,確定,A chapel representing the late phase of modernist architecture.
+LE_CORBUSIER,LA_TOURETTE,制作,コルビュジエの設計で1960年に完成した。,,1960,確定,Designed by Le Corbusier and completed in 1960.
+LA_TOURETTE,BRUTALISM,帰属,打ち放しコンクリートの量塊表現でブルータリズムの代表作とされる。,,1960,推定,A canonical Brutalist work in exposed concrete.
+LE_CORBUSIER,CHANDIGARH_CAPITOL,制作,1951年にコルビュジエが全体計画を引き継ぎ、首都複合施設を設計した。,,1951,推定,Le Corbusier took over the master plan in 1951 and designed the Capitol Complex.
+CHANDIGARH_CAPITOL,MODERNISM_ARCH,帰属,モダニズムの都市計画が都市の規模で実現した代表例。,,1951,推定,A leading case of modernist urban planning realized at the scale of a whole city.
