@@ -632,3 +632,31 @@ OGATA_KORIN,RINPA,確立,江戸中期に琳派を再興・洗練させた絵師�
 OGATA_KORIN,RED_WHITE_PLUM_BLOSSOMS,制作,琳派を代表する晩年の傑作屏風。,W-570,1712,推定,A late masterpiece screen representing Rinpa.
 TARASHIKOMI,RED_WHITE_PLUM_BLOSSOMS,実現,たらし込みと金銀箔対比の到達点。,W-570,1712,推定,The culmination of tarashikomi and the gold-and-silver foil contrast.
 OGATA_KENZAN,RINPA,帰属,光琳と協働し琳派の意匠を陶芸に広げた。,W-570,1700,推定,"Working with Kōrin, he extended Rinpa design into ceramics."
+MARCEL_DUCHAMP,NUDE_DESCENDING_2,制作,デュシャンが描いた。,W-572,1912,確定,Painted by Duchamp.
+NUDE_DESCENDING_2,CUBISM,帰属,1912年バルセロナのダルマウ画廊「キュビスム展」に出品、アポリネール『キュビスムの画家たち』（1913）に図版掲載。未来派の要素もあると併記されるため、帰属はキュビスム一本とした。,W-572,1912,確定,"Exhibited in the 1912 Cubist exhibition at Galeries Dalmau, Barcelona, and reproduced in Apollinaire’s The Cubist Painters (1913); Futurist elements are also noted, but the attribution is kept to Cubism alone."
+MARCEL_DUCHAMP,READYMADE,発明,《自転車の車輪》（1913）、本人が「レディメイド」と呼んだ最初は1915年の雪かきシャベル。,W-572,1913,推定,Bicycle Wheel (1913); the first object Duchamp himself called a readymade was the 1915 snow shovel.
+READYMADE,FOUNTAIN_DUCHAMP,実現,既製の小便器に署名して出品したレディメイド。,W-572,1917,確定,"A readymade: a standard urinal, signed and submitted."
+MARCEL_DUCHAMP,FOUNTAIN_DUCHAMP,制作,デュシャンに帰される作品（R. Mutt名義）。,W-572,1917,確定,"A work attributed to Duchamp, under the name R. Mutt."
+FOUNTAIN_DUCHAMP,DADA,帰属,写真がダダの雑誌『ザ・ブラインド・マン』に載り、ピカビア、マン・レイらのニューヨークの反芸術の動きの中で出された。,W-572,1917,確定,Its photograph appeared in the Dada journal The Blind Man; it was submitted amid the New York anti-art circle of Picabia and Man Ray.
+READYMADE,CONCEPTUAL_ART,可能にした,コスース「哲学以後の芸術」（1969）:「見かけから観念への転換はデュシャンの最初の手を加えないレディメイドに始まり、それがコンセプチュアル・アートの始まり」。,W-572,1969,確定,"Kosuth, “Art after Philosophy” (1969): the turn from appearance to conception began with Duchamp’s first unassisted readymade, and that was the beginning of conceptual art."
+NORMAN_FOSTER,HIGH_TECH_ARCH,確立,ハイテク建築の先駆者とされる（1967年Foster Associates設立）。,W-572,1971,推定,Regarded as a pioneer of high-tech architecture (Foster Associates founded in 1967).
+RENZO_PIANO,CENTRE_POMPIDOU,制作,ロジャースと共同設計。,W-572,1977,確定,Designed jointly with Rogers.
+RICHARD_ROGERS,CENTRE_POMPIDOU,制作,1971年にピアノ、アラップの技術者チームと設計競技に勝った。,W-572,1977,確定,In 1971 he won the design competition with Piano and the Arup engineering team.
+NORMAN_FOSTER,MILLAU_VIADUCT,制作,ヴィルロジュー、フォスター、アルカディスの共同体の案で建設（建築設計）。,W-572,2004,確定,"Built from the consortium design of Virlogeux, Foster and Arcadis (architectural design)."
+CABLE_STAYED_BRIDGE,MILLAU_VIADUCT,実現,多径間の斜張橋。,W-572,2004,確定,A multi-span cable-stayed bridge.
+MILLAU_VIADUCT,MODERN_MEGA_INFRA,帰属,国の幹線道路の長大橋。,W-572,2004,確定,A long-span bridge on a national trunk road.
+REM_KOOLHAAS,ZAHA_HADID,師弟,ハディドはロンドンのAAスクールでのコールハースの教え子で、のちにOMAに加わった。,W-572,1977,確定,Hadid was Koolhaas’s student at the AA School in London and later joined OMA.
+REM_KOOLHAAS,DECONSTRUCTIVISM,確立,1988年MoMA「脱構築主義建築」展の出展者（ゲーリー、リベスキンド、アイゼンマン、ハディド、コープ・ヒンメルブラウ、チュミとともに）。,W-572,1988,確定,"An exhibitor in MoMA’s 1988 Deconstructivist Architecture show, with Gehry, Libeskind, Eisenman, Hadid, Coop Himmelblau and Tschumi."
+DANIEL_LIBESKIND,DECONSTRUCTIVISM,確立,1988年MoMA「脱構築主義建築」展の出展者。,W-572,1988,確定,An exhibitor in MoMA’s 1988 Deconstructivist Architecture show.
+DANIEL_LIBESKIND,JEWISH_MUSEUM_BERLIN,制作,リベスキンド設計。,W-572,1999,確定,Designed by Libeskind.
+JEWISH_MUSEUM_BERLIN,DECONSTRUCTIVISM,帰属,脱構築主義建築の代表作として挙げられる。,W-572,1999,確定,Cited as a representative work of deconstructivist architecture.
+KIYONORI_KIKUTAKE,TOYO_ITO,師弟,伊東は1965〜69年に菊竹清訓建築設計事務所に勤めた（菊竹の記事も「伊東の師であり雇い主」と記す）。,W-572,1965,確定,Ito worked at Kiyonori Kikutake’s office from 1965 to 1969; Kikutake’s article also describes him as Ito’s mentor and employer.
+TOYO_ITO,KAZUYO_SEJIMA,師弟,妹島は1981年から伊東豊雄の事務所で働き、そこから独立した。,W-572,1981,確定,Sejima worked in Toyo Ito’s office from 1981 before setting up independently.
+KAZUYO_SEJIMA,KANAZAWA_21C,制作,SANAA（妹島・西沢）設計。,W-572,2004,確定,Designed by SANAA (Sejima and Nishizawa).
+THREE_GORGES_DAM,MODERN_MEGA_INFRA,帰属,国家規模の水力発電・治水ダム。,W-572,2006,確定,A national-scale hydroelectric and flood-control dam.
+GOTTHARD_BASE_TUNNEL,MODERN_MEGA_INFRA,帰属,国際幹線鉄道の長大トンネル。,W-572,2016,確定,A long tunnel on an international trunk railway.
+VLADIMIR_TATLIN,CONSTRUCTIVISM,確立,構成主義は1915年にタトリンが始めた運動とされる。,W-572,1915,推定,Constructivism is held to have been begun by Tatlin in 1915.
+VLADIMIR_TATLIN,TATLIN_TOWER,制作,タトリンの計画・模型。,W-572,1920,確定,Tatlin’s design and model.
+TATLIN_TOWER,CONSTRUCTIVISM,帰属,構成主義の鍵となる作品とされる。,W-572,1920,確定,Regarded as the key work of Constructivism.
+CUBISM,CONSTRUCTIVISM,系譜,タトリンは1913年のパリ旅行でピカソの作品に触れ、その後カウンター・レリーフを作った。,W-572,1913,確定,Tatlin encountered Picasso’s work on his 1913 Paris trip and afterwards made the counter-reliefs.
+CONSTRUCTIVISM,DECONSTRUCTIVISM,系譜,名称が構成主義と脱構築の合成語で、1988年MoMA展はロシア構成主義との関係で運動を位置づけた。,W-572,1988,確定,"The very name compounds Constructivism and deconstruction, and the 1988 MoMA show positioned the movement in relation to Russian Constructivism."
