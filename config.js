@@ -7,6 +7,7 @@ export const BACKGROUND_TEXTURE = { src: 'bg_texture.jpg', opacity: 0.15, tile: 
 
 // 地図側 UI CSS（map-engine Issue #49）: テーマ「顔料と石と土」の配色は ui.css が持つ。
 export const UI_CSS = 'ui.css';
+export const LINEAGE_TYPES = ['系譜', '師弟', '確立', '可能にした']; // 系譜の道でたどる辺の種別
 export const EDGE_DEFAULT = '系譜';
 export const EDGE_DIMMED = '帰属';
 
