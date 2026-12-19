@@ -1,0 +1,60 @@
+W-586 様式マップ｜中世土木の補強案
+候補12ノード・14エッジ（500〜999年 2件、1000〜1399年 10件）。12件すべてが既存IDに直接接続。盧溝橋の構法確認エッジ1件は中世に遡らせず1698年を代理年とするため、既存の再生規則では中世時点の盧溝橋は一時孤立する。公開データ・リポジトリは未変更。
+取り込み上の注意
+出所W番号のみ空欄。— は文書受け渡し用の非空の明示値（Wikipedia未同定／受賞該当なし）。実装時には wiki／wiki_en／nobel／nobel_en の「—」を null に正規化すること。Wiki欄は説明を探すための候補であり、年代・構法の根拠は下記資料。作品全体ではなく年代が確認できる建設・改修段階を分けた。関係年はそれが実装された年代で、資料公開年ではない。
+ノードTSV（一行15列）
+id	名前	分野	一言	発見年	年確度	出所W番号	wiki	name_en	desc_en	epoch	nobel	wiki_en	epoch_en	nobel_en
+SAYAMAIKE_ORIGINAL_EMBANKMENT	狭山池の築造期堤体・東樋（作品）	土木	農業用水を確保するため谷を堰き止め、木樋で放流した。616は築造期材の年輪年代。［S1］	616	推定		狭山池 (大阪府)	Early Sayamaike embankment and eastern conduit	An agricultural reservoir retained by an embankment, with a timber outlet. The date comes from construction-period timbers.	出土した木樋は、ため池の水をどう田へ渡したかを伝える。	—	Sayama Pond	The excavated timber outlet shows how the reservoir released irrigation water.	—
+BYEOKGOLJE_SILLA_REBUILD	碧骨堤の新羅期改修（作品）	土木	金堤の灌漑堤で文献に伝わる統一新羅期の改修。現存する水門を790年の遺物とはしない。［S2］	790	推定		—	Silla-period rebuilding of Byeokgolje	A recorded Silla-period repair of Gimje's irrigation embankment. The surviving gates are not assigned to 790.	農地へ水を渡す堤は、一度造って終わる設備ではなかった。	—	Byeokgolje	Irrigation embankments needed rebuilding long after their initial construction.	—
+HERAULT_DEVILS_BRIDGE	エロー峡谷の悪魔の橋（作品）	土木	石造半円アーチ2径間。小さな開口から増水を逃がす。1031は施工年代幅の末年。［S3］	1031	推定		—	Pont du Diable over the Hérault	Two round stone arches and smaller flood openings. 1031 is the end of the reported building range.	人が渡る上の道と、増水が抜ける下の小さな道を一つの橋に組み込んだ。	—	Pont du Diable, Saint-Jean-de-Fos	The bridge gives people a crossing above and floodwater smaller passages below.	—
+REGENSBURG_STONE_BRIDGE	レーゲンスブルクの石橋（作品）	土木	ドナウ川を越える石造半円アーチの連続橋。1135着工、1146完成。［S4］	1146	確定		—	Stone Bridge of Regensburg	A sequence of round stone arches crossing the Danube; begun in 1135 and completed in 1146.	大河の幅を一つのアーチではなく、橋脚と繰り返すアーチで渡った。	—	Stone Bridge (Regensburg)	Repeated arches and piers made a fixed crossing over the broad Danube.	—
+LUGOU_JIN_BRIDGE	盧溝橋・金代初代橋（作品）	土木	永定河の多径間石造橋。現橋で分節した並列拱券が確認されるが、1698年の再建を経る。［S5］	1192	確定		盧溝橋	Lugou Bridge, Jin-period crossing	The original multi-span stone crossing opened in 1192. The surviving bridge, rebuilt in 1698, has segmental parallel arch bands.	金代に生まれた渡河地点と、後の再建を経た現橋の構法は年代を分けて読む。	—	Marco Polo Bridge	Separate the medieval crossing from the construction details of the rebuilt bridge.	—
+SAYAMAIKE_CHOGEN_REPAIR	狭山池の重源改修・中樋石樋（作品）	土木	重源が堤と樋を修復し、中樋筋に石樋を伏せた。改修碑と出土部材が残る。［S1］	1202	確定		狭山池 (大阪府)	Chogen's Sayamaike repair and stone outlet	Chogen repaired the dam and outlet and installed stonework in the central conduit. An inscription and excavated parts survive.	水を蓄える堤だけでなく、水を取り出す樋も改修の中心だった。	—	Sayama Pond	The repair addressed not just water retention but also controlled release.	—
+DARRO_ROYAL_INTAKE_WEIR	ダロ川の王家水路取水堰（作品）	土木	ムハンマド1世期にダロ川から王家水路へ水を引いた取水堰。1238は導水事業の代表年。［S6］	1238	推定		—	Darro diversion weir for the Royal Canal	A diversion weir fed the Royal Canal from the Darro under Muhammad I; 1238 dates the associated water project.	高台の宮殿の給水は、宮殿から離れた川の取水点に始まった。	—	—	Water for the hilltop complex entered the system at a distant river weir.	—
+ALHAMBRA_ACEQUIA_REAL	アルハンブラの王家水路（作品）	土木	ダロ川から宮殿域と耕作地へ導水した運河。宮殿の造営と水供給の接点。［S6］	1238	確定		—	Royal Canal of the Alhambra	A canal carrying Darro water to the palatine enclosure and irrigated land.	宮殿の水景を成立させたのは、川から高台へ水を運ぶ長い土木施設だった。	—	—	The palace's water features depended on a long channel diverting river water to the hill.	—
+MARTORELL_GOTHIC_BRIDGE	マルトレルの悪魔の橋・ゴシック再建（作品）	土木	ローマ時代の橋跡を利用し1283〜1295年に再建した尖頭石造アーチ橋。現橋は内戦後の復旧を含む。［S7］	1295	確定		—	Pont del Diable, Martorell, Gothic rebuild	A pointed stone arch bridge rebuilt in 1283–1295 at a Roman crossing. The current bridge includes post-Civil War reconstruction.	同じ渡河地点でも、中世に架け直した橋のアーチは古代のままではない。	—	Pont del Diable	The medieval rebuild gave a historic crossing a new arch geometry.	—
+VALENTRE_MEDIEVAL_BRIDGE	ヴァラントレ橋・中世初期完成段階（作品）	土木	ロット川の尖頭石造アーチ橋。橋面通行は1345年、塔を含む完成は1380年頃。［S8］	1380	推定		ヴァラントレ橋	Pont Valentré, medieval completion phase	A pointed stone arch bridge over the Lot. The deck was passable in 1345; the towers were probably completed around 1380.	荷車を通せるようになった年と、塔までそろった年を区別する。	—	Pont Valentré	The deck became usable before the fortified towers were finished.	—
+HAMA_MUHAMMADIYYA_NORIA	ハマーのムハンマディーヤ揚水水車（作品）	土木	オロンテス川の流れで回転し、容器で水を高架水路へ持ち上げる水車。1361は碑文年代。［S9］	1361	確定		—	Noria al-Muhammadiyya, Hama	A current-driven wheel that raises Orontes water in containers and empties it into an elevated channel; dated by inscription.	水車は粉を挽くだけでなく、水そのものを川面から持ち上げた。	—	Norias of Hama	This wheel lifts water itself, rather than using its motion to grind grain.	—
+TURIA_MEDIEVAL_ACEQUIA_TECH	トゥリア川の中世アセキア分水（技法）	土木	バレンシア平野の河川灌漑。堰・幹線水路・分水施設を組み合わせる。1000は9〜13世紀の代理値。［S10］	1000	推定		—	Medieval Turia acequia distribution	Turia River irrigation combined diversion weirs, main canals and flow dividers; 1000 is a proxy within the ninth to thirteenth centuries.	同じ川から取った水を、分水施設と管理の取り決めで複数の農地へ渡した。	—	—	Weirs, dividers and water management distributed one river's flow among multiple farms.	—
+エッジTSV（一行8列）
+始点	終点	種別	根拠	出所W番号	関係発見年	年確度	basis_en
+IRRIGATION_CANAL_TECH	SAYAMAIKE_ORIGINAL_EMBANKMENT	実現	堤で水を保持し取水樋から下流の農地へ供給。川の規模や発祥伝播ではなく、取水・灌漑の実装に限定。		616	推定	An embankment and outlet supplied fields downstream. This is functional implementation, not a claim of transmission or river scale.
+IRRIGATION_CANAL_TECH	BYEOKGOLJE_SILLA_REBUILD	実現	農業用の堤の改修記録に基づく類型上の実装。現存水門の施工年代はこの線に含めない。		790	推定	A recorded rebuilding of an irrigation embankment, classified by function; the surviving gates are not dated by this edge.
+ROMAN_ROUND_ARCH	HERAULT_DEVILS_BRIDGE	実現	半円形の主アーチ2径間を採用。ローマから施工者への直接伝承を示さない。		1031	推定	Two round masonry arches embody the construction principle; no direct Roman transmission is claimed.
+ROMAN_ROUND_ARCH	REGENSBURG_STONE_BRIDGE	実現	ドナウを横断する石造半円アーチの反復。工法の実装であって古代からの直接系譜ではない。		1146	確定	Repeated round masonry arches cross the Danube; this is an implementation, not a documented lineage from Rome.
+PARALLEL_STONE_ARCH_RIBS	LUGOU_JIN_BRIDGE	実現	同じ並列系でも現橋は横連分節型。趙州橋の独立拱券と同一仕様ではなく、1192年初代の仕様は未確定。実装線は現橋再建段階に留保して1698とする。		1698	推定	The surviving rebuilding uses transversely linked, segmented parallel arch bands, not Zhaozhou's exact rib arrangement. The original Jin specification is unproven.
+CHOGEN	SAYAMAIKE_CHOGEN_REPAIR	制作	建仁2年の改修碑が重源の関与と改修年を伝える。築造者とはしない。		1202	確定	The 1202 repair inscription records Chogen's role; it does not credit him with the original reservoir.
+SAYAMAIKE_ORIGINAL_EMBANKMENT	SAYAMAIKE_CHOGEN_REPAIR	系譜	同じ池の堤・樋への後代改修。初代材をそのまま再利用したとの意味ではない。		1202	確定	A later intervention on the same reservoir and waterworks, not necessarily reuse of the original materials.
+DARRO_ROYAL_INTAKE_WEIR	ALHAMBRA	可能にした	ダロ川の堰から王家水路を経由して城壁内へ給水した。堰から宮殿への直接導管を意味しない。		1238	推定	The weir enabled water supply to the walled enclosure through the Royal Canal, not through a direct pipe.
+DARRO_ROYAL_INTAKE_WEIR	ALHAMBRA_ACEQUIA_REAL	可能にした	取水堰でダロ川の水を王家水路へ導いた。堰単独の完成年でなく給水事業の年を使う。		1238	推定	The weir diverted Darro water into the canal; the date represents the water project rather than a separately documented weir completion.
+ALHAMBRA_ACEQUIA_REAL	ALHAMBRA	可能にした	1238年の王家水路が城壁内へ生活・庭園用水を送ったとの管理機関の記録。		1238	確定	The documented 1238 Royal Canal supplied water to the palatine enclosure and gardens.
+POINTED_ARCH	MARTORELL_GOTHIC_BRIDGE	実現	中世再建の橋に尖頭アーチを実装。古代基礎と近代復旧部分は別段階。		1295	確定	Pointed masonry arches characterize the medieval rebuilding, distinct from the Roman foundations and later reconstruction.
+POINTED_ARCH	VALENTRE_MEDIEVAL_BRIDGE	実現	主径間の緩い尖頭アーチ。1380は塔を含む完成の代理年で、橋面は1345年通行可能。		1380	推定	Slightly pointed main arches; 1380 approximates completion including towers, although the deck was usable in 1345.
+IRRIGATION_CANAL_TECH	HAMA_MUHAMMADIYYA_NORIA	実現	オロンテス川の水を上げて高架水路に流す。ハマーの用途に生活・灌漑があるが、この個体の灌漑専用・最初の発明を主張しない。		1361	推定	The wheel feeds an elevated channel from the Orontes. Hama's network served domestic and irrigation uses; this is not an irrigation-only or invention claim.
+IRRIGATION_CANAL_TECH	TURIA_MEDIEVAL_ACEQUIA_TECH	実現	トゥリア川の水を取水・分水して潅漑する地域実装。メソポタミアからの直接伝播は示さない。		1000	推定	A regional implementation of river diversion and irrigation, not a claim of direct transfer from Mesopotamia.
+既存ID照合
+公開data.json：https://ypsilonmeister.github.io/art-architecture-map/data.json
+スナップショット：544ノード／661エッジ。SHA-256：20b5ac44407bc1fe6e9b66c228d194ae31def7bac024d08dd61dccb6f1ada2ef
+IRRIGATION_CANAL_TECH：大河灌漑運河・治水土木（技法）
+ROMAN_ROUND_ARCH：ローマの石造半円アーチ（技法）
+PARALLEL_STONE_ARCH_RIBS：石造アーチ橋の並列拱券（技法）
+CHOGEN：重源（人物）
+ALHAMBRA：アルハンブラ宮殿（作品）
+POINTED_ARCH：尖頭アーチ（技法）
+保留した線・採否の境界
+中国大運河：984年の喬維嶽の閘室、1022・1025年の淮河接続閘門は研究文献で確認。公開データに中国大運河の独立ノードはなく、LOCK_CANALは代表年1681。984→1681を伝播・系譜とする根拠がなく、時間表示も歪むため保留。採るなら別枠で既存技法の粒度と年の定義を議論する。
+趙州橋の島：PARALLEL_STONE_ARCH_RIBSからは現橋の構法だけをつなぎ、趙州橋／永通橋からの直接伝承線は引かない。盧溝橋を敞肩式とも扱わない。1698年に全ての拱券が新造されたとの意味でもない。中国石梁橋の洛陽橋・安平橋間は泉州市資料に具体的な工法継承があるが、既存アンカーを欠くため保留。
+オマーンのアフラージュ、ペルシアのカナート：自然流下であってもローマ水道の伝播の根拠にならない。特定の中世完成年と既存アンカーを同時に確定できず保留。
+既存IRRIGATION_CANAL_TECHへの実現線は取水・灌漑技法の分類で、発祥地・規模・用途の同一性や伝播ではない。とくに狭山池と碧骨堤について、既存ノードを「メソポタミア大河のみに限定」と解釈する場合は、この2本を採用せず、東アジアの灌漑堤アンカーの追加を先行する。水門を航行用閘門と同一視しない。
+根拠資料（Wikiとは別）
+S1 大阪狭山市・年輪年代と改修碑：https://www.city.osakasayama.osaka.jp/gyutto/wakuwaku/6449.html ／ https://www.city.osakasayama.osaka.jp/material/files/group/52/Capter3.pdf
+S2 金堤市・修理記録：https://www.gimje.go.kr/eng/index.gimje?menuCd=DOM_000000502003006000 ／ ICID：https://icid-ciid.org/award/his_details/56
+S3 エロー峡谷観光局・年代幅と半円形状：https://www.saintguilhem-valleeherault.fr/mes-inspirations/legendaires/le-site-du-pont-du-diable/le-pont-du-diable
+S4 レーゲンスブルク市・年代：https://www.regensburg.de/fm/121/steinerne-bruecke-ausstellungstafeln.pdf ／ 観光局・半円：https://tourismus.regensburg.de/en/experience-discover/sightseeing-unesco-world-heritage/stone-bridge
+S5 北京市豊台区・1192年：https://www.bjft.gov.cn/ftq/Visiting/202111/b5f0c53ed6264a799edd5d26b597c046.shtml ／ 北京市観光当局・再建：https://english.visitbeijing.com.cn/article/47ONOzhlBFr ／ 茅以升科技教育基金会 古橋委員会・拱券分類：https://www.mysf.org.cn/filespath/files/XiangYou/diwuqi.pdf#page=10
+S6 Patronato de la Alhambra y Generalife・取水堰と給水：https://www.alhambra-patronato.es/alhambra-verde/la-almunia-del-generalife ／ García-Pulido 2016：https://doi.org/10.1093/jis/etw016
+S7 バルセロナ県文化財台帳・再建と構法：https://patrimonicultural.diba.cat/element/pont-del-diable-0 ／ https://patrimonicultural.diba.cat/element/pont-del-diable
+S8 カオール観光局・橋面と塔の年代：https://www.cahorsvalleedulot.com/en/explorer/visitez-la-vallee-du-lot/une-journee-a-cahors/pont-valentre/ ／ 仏文化省の写真：https://www.culture.gouv.fr/content/download/220710/pdf_file/Duo_Ponts_en_Occitanie_2019_08.pdf#page=9
+S9 ASME・年代と水車の仕組み：https://www.asme.org/about-asme/engineering-history/landmarks/241-noria-al-muhammadiyya ／ デンマーク国立博物館・灌漑用途：https://en.natmus.dk/historical-knowledge/historical-knowledge-the-world/the-lands-of-the-mediterranean/the-far-east/digital-hama-a-window-on-syrias-past/the-water-wheels-of-hama/
+S10 UNESCO・中世の灌漑、堰・分水：https://ich.unesco.org/en/RL/water-tribunal-of-the-plain-of-valencia-00171 ／ バレンシア市・トゥリア川からの取水：https://www.valencia.es/documents/20142/594727/temario%20grupo%20v%20temas%2044%20a%2047.pdf/3db6297f-7557-e950-0496-d3e40de44f70#page=19
+保留の参考：大運河 https://whc.unesco.org/en/list/1443/ ／ 閘室の研究 https://pure.mpg.de/rest/items/item_3474148_8/component/file_3527804/content#page=173 ／ 安平橋の技術継承 https://www.quanzhou.gov.cn/gastronomy/en/about/unesco-heritage/202412/t20241228_3124010.htm ／ アフラージュ https://whc.unesco.org/en/list/1207/
