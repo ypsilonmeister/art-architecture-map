@@ -1,0 +1,42 @@
+W-587 小島クラスタの橋渡し（様式マップ弱点ラウンド3③）
+作成: かなめ（2026-12-19 JST）。対象: art-architecture-map 公開 data.json（2026-12-19 14:2x 取得時点で 567ノード・689エッジ。依頼文の544・661より増えていた）。根拠は Bard 機から取得した英語版・日本語版 Wikipedia 本文と照合した。
+■ 結論
+・新規4ノード・12エッジ。既存IDと重複なし、既存と同じ始点・終点の線もなし。全新規ノードが既存ノードの塊につながることを機械で確認した。連結成分は 40 → 36。
+・(a) 董其昌の島（2）→ 文人画 LITERATI_PAINTING の塊へ合流（2 → 22ノード）。南北宗論 → 清初の正統派（四王）を「可能にした」で結び、《青弁山図》（1617）と王時敏を足した。
+・(b) プレストレスト・コンクリートの島（4）→ 現代大規模インフラ土木（MODERN_MEGA_INFRA）と、フレシネ → オルリーの飛行船格納庫 ← 鉄筋コンクリートの2経路で本体側（106）へ合流（4 → 111）。
+・(c) 趙州橋の島（5）と (d) ケルズの書の島（2）は保留（理由は末尾）。
+・優先候補の外で2島を追加でつないだ: パハーリー絵画（ムガル絵画からの系譜、2 → 16）、飛鳥寺院建築の島（法隆寺五重塔の帰属で東アジア木造の塊へ、4 → 35）。
+■ 重複チェックに使った既存ID（data.json で存在と既存の線を確認）
+接続に使ったもの: DONG_QICHANG, NORTH_SOUTH_SCHOOLS, LITERATI_PAINTING, PRESTRESSED_CONCRETE, EUGENE_FREYSSINET, REINFORCED_CONCRETE, MODERN_MEGA_INFRA, MUGHAL_PAINTING, PAHARI_PAINTING, HORYUJI_GOJUNOTO, HORYUJI_KONDO, ASUKA_TEMPLE_ARCH, TOKYOU_JOINERY
+重複がないことを確かめたもの: WANG_WEI, WANG_MENG, YUAN_LITERATI_LANDSCAPE, WU_SCHOOL, SHEN_ZHOU, WEN_ZHENGMING, SHANGHAI_SCHOOL, SYDNEY_OPERA_HOUSE, LUZANCY_BRIDGE, AUGUSTE_PERRET, ALVAR_AALTO, MODERNISM_ARCH, CANTILEVER_RC, CABLE_STAYED_BRIDGE, ZHAOZHOU_BRIDGE, YONGTONG_ZHAO_BRIDGE, LUGOU_JIN_BRIDGE, OPEN_SPANDREL_ARCH, PARALLEL_STONE_ARCH_RIBS, SONG_ARCH, CAI_FEN_MODULE, BOOK_OF_KELLS, INSULAR_ILLUMINATION, ROMANESQUE, GOTHIC, BAEKJE_TEMPLE_ARCH, MIREUKSA_STONE_PAGODA, BENGAL_SCHOOL（ORTHODOX／WANG_SHIMIN／QINGBIAN／ORLY／CAROLINGIAN／UTZON を含むIDは存在しない）
+■ ノード15列TSV（4件）
+id	名前	分野	一言	発見年	年確度	出所W番号	wiki	name_en	desc_en	epoch	nobel	wiki_en	epoch_en	nobel_en
+ORTHODOX_SCHOOL	清初の正統派（四王）（様式）	絵画	董其昌の教えを土台にした清初の文人山水画の主流。王時敏・王鑑・王翬・王原祁の四王が中心。年は清朝成立を代理値とした。	1644	推定		（なし）	Orthodox School (Four Wangs) of early Qing painting	The mainstream literati landscape painting of the early Qing, based on the teachings of Dong Qichang and centred on the Four Wangs. The year uses the founding of the Qing as a proxy.	明が倒れても、董其昌の示した南宗の筋道は宮廷と文人の両方に受け継がれ、清の山水の標準になった。	（なし）	https://en.wikipedia.org/wiki/Four_Wangs	After the fall of the Ming, the Southern-school line Dong Qichang had drawn became the standard for Qing landscape painting at court and among literati.	(none)
+WANG_SHIMIN	王時敏（人物）	絵画	明末清初の山水画家（1592–1680）。四王の最年長で、孫の王原祁の師でもあった。	1592	確定		（なし）	Wang Shimin	Landscape painter of the late Ming and early Qing; the eldest of the Four Wangs and tutor of his grandson Wang Yuanqi.	明から清への変わり目に、古画を写し直すことで山水の型を次の世代へ手渡した。	（なし）	https://en.wikipedia.org/wiki/Wang_Shimin	At the turn from Ming to Qing he handed the forms of landscape on to the next generation by re-studying old masters.	(none)
+QINGBIAN_MOUNTAINS	青弁山図（作品）	絵画	董其昌が1617年に描いた山水。クリーブランド美術館蔵。	1617	確定		董其昌	The Qingbian Mountains	Landscape by Dong Qichang dated 1617. Cleveland Museum of Art.	古い名品を学んで自分の山水に組み替えるという董其昌の画論が、晩年の一枚として残った。	（なし）	https://en.wikipedia.org/wiki/Dong_Qichang	Dong Qichang's theory of transforming old masters into one's own landscape survives in this late work.	(none)
+ORLY_AIRSHIP_HANGARS	オルリーの飛行船格納庫（作品）	建築	フレシネが設計した2棟の飛行船格納庫。波形の鉄筋コンクリート薄肉シェルのアーチで覆った。	1923	確定		（なし）	Orly airship hangars	Two airship hangars at Villeneuve-Orly designed by Freyssinet, roofed with corrugated thin-shell reinforced-concrete arches.	飛行船の時代に、薄いコンクリートの殻だけで巨大な無柱空間を覆えることが示された。	（なし）	https://en.wikipedia.org/wiki/Eug%C3%A8ne_Freyssinet	In the age of the airship, it showed that a thin concrete shell alone could roof a vast column-free space.	(none)
+■ エッジ8列TSV（12件）
+始点	終点	種別	根拠	出所W番号	関係発見年	年確度	basis_en
+DONG_QICHANG	QINGBIAN_MOUNTAINS	制作	董其昌の作（1617年、クリーブランド美術館。ja Wikipedia「董其昌」主な作品）		1617	確定	Painted by Dong Qichang in 1617 (Cleveland Museum of Art).
+QINGBIAN_MOUNTAINS	LITERATI_PAINTING	帰属	南宗文人画の理論家自身が描いた山水		1617	確定	A landscape by the leading theorist of Southern-school literati painting.
+DONG_QICHANG	LITERATI_PAINTING	帰属	画論が文人画（南宗画）に理論的な根拠を与え、自身も文人画家として描いた（ja Wikipedia「董其昌」）		1600	推定	His theory gave literati (Southern-school) painting its theoretical basis, and he painted as a literatus himself.
+NORTH_SOUTH_SCHOOLS	ORTHODOX_SCHOOL	可能にした	四王の画派は董其昌の教えに基づく（en Wikipedia "Four Wangs"）。ja Wikipedia も董其昌を四王呉惲の南宗正統派の先駆とする		1644	推定	The Four Wangs school was based on the teachings of Dong Qichang.
+LITERATI_PAINTING	ORTHODOX_SCHOOL	系譜	南北宗論が示した南宗文人画の正統（王維〜元末四大家〜呉派）を清初に受け継いだ主流		1644	推定	Carried into the early Qing the Southern-school literati line traced from Wang Wei through the Yuan masters and the Wu school.
+WANG_SHIMIN	ORTHODOX_SCHOOL	確立	四王の最年長（1592–1680）で、その画派の起点		1644	推定	The eldest of the Four Wangs and the starting point of their school.
+PRESTRESSED_CONCRETE	MODERN_MEGA_INFRA	可能にした	1940年代から重荷重の橋に採用され、1960年代には英国で鉄筋コンクリート橋をほぼ置き換えた。長大斜張橋の床版やダムにも使われる（en Wikipedia "Prestressed concrete"）		1946	推定	Adopted for heavy-duty bridges from the 1940s; by the 1960s it largely superseded reinforced concrete bridges, and is used in cable-stayed decks and dams.
+EUGENE_FREYSSINET	ORLY_AIRSHIP_HANGARS	制作	フレシネが設計した（en Wikipedia "Eugène Freyssinet"）		1923	確定	Designed by Freyssinet.
+REINFORCED_CONCRETE	ORLY_AIRSHIP_HANGARS	実現	波形の鉄筋コンクリート薄肉シェルのアーチで格納庫を覆った		1923	確定	The hangars were roofed by corrugated thin-shell reinforced-concrete arches.
+MUGHAL_PAINTING	PAHARI_PAINTING	系譜	パハーリー絵画はムガル絵画から生まれた（en Wikipedia "Pahari painting"）。バソーリーの王ブーパト・パールのジャハーンギール宮廷滞在（1613–27）などが接点		1630	推定	Pahari painting grew out of Mughal painting, through contacts such as Raja Bhupat Pal's stay at Jahangir's court (1613–27).
+HORYUJI_GOJUNOTO	ASUKA_TEMPLE_ARCH	帰属	法隆寺西院の五重塔は金堂と並ぶ飛鳥様式の建物（心柱材は594年伐採）		690	推定	The five-storey pagoda of Hōryū-ji, like the Kondō, is an Asuka-style building (central pillar felled in 594).
+TOKYOU_JOINERY	HORYUJI_KONDO	実現	金堂も五重塔と同じ雲斗・雲肘木の組物で軒を支える。組物は百済の金銅小塔に似る		690	推定	The Kondō carries its eaves on the same cloud-shaped bracket sets as the pagoda, resembling a Baekje miniature pagoda.
+■ 保留と見送り
+・(c) 趙州橋の島: 趙州橋 → 永通橋の影響は記録がある（en Wikipedia "Anji Bridge"）が、島の外へ引く先がない。既存の中国側は木造建築の塊（宋代木造・材分制ほか）で、石造アーチ橋の系譜とは別物。設計者の李春は生年が不明なので人物ノードにできない。保留。なお en Wikipedia は永通橋を1130年（宋代の建造）とし、既存ノード YONGTONG_ZHAO_BRIDGE の 1193（推定）と食い違う。照合を勧める。
+・(d) ケルズの書の島: インシュラー美術はカロリング朝の写本に影響し、アイルランドではロマネスク美術に溶け込んだ（en Wikipedia "Insular art"）。ただし地図にカロリング朝やロマネスクの「絵画・写本」側のノードがない（ROMANESQUE は建築）。写本装飾から建築様式への線は分野をまたぐ似た様式の線になるので引かない。カロリング朝写本装飾（様式、780頃）を新設して INSULAR_ILLUMINATION → 系譜 で結ぶ案はあるが、それも本体につながらない島になるため保留。
+・(b) のヨーン・ウツソン（1918）とシドニー・オペラハウス: ウツソンはアスプルンドの事務所で働き、アアルトは1946年に訪ねただけ（en Wikipedia）。アスプルンドは地図になく、アアルトとは師弟と言えない。オペラハウスの様式をモダニズム建築に帰属させる記録も今回確かめられなかった。保留。
+・(a) 王時敏 → 董其昌の師弟線: 四王の画派が董其昌の教えに基づくことは確認したが、王時敏個人が董其昌に直接学んだ記述は今回読んだ資料で確かめられなかった。人物同士の線は引かず、南北宗論 → 正統派の技法経由にした。王時敏 → 王原祁（祖父で師）は記録があるが、王原祁ノードは今回足していない。
+・ほかの小島（インダス・グレート・ジンバブエ・ギザ・中部ジャワ・バガン壁画・ヌビア・具体・スーパーフラット）は今回は手を付けていない。
+■ 未確認
+・ORTHODOX_SCHOOL の開始年 1644 は清朝成立の代理値。
+・法隆寺金堂の組物を TOKYOU_JOINERY（斗組・木組構法）の実現とした線は、雲斗・雲肘木が五重塔と共通という一般的な知識に拠る。今回読んだ en Wikipedia は「組物が百済の金銅小塔に似る」までしか書いていない。
+・オルリーの格納庫の完成年 1923 は en Wikipedia「Eugène Freyssinet」の記述に拠る。高さなどの寸法は今回照合していないので書いていない。
+・nobel 列は該当なしのため（なし）／(none) で埋めた。wiki 列は日本語版に記事が見当たらないものを（なし）とした。

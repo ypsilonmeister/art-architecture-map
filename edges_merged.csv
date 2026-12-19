@@ -688,3 +688,14 @@ KANGSEO_GREAT_TOMB,GOGURYEO_TOMB_MURAL,帰属,四神図を直接石壁に描い�
 GOGURYEO_TOMB_MURAL,ASUKA_TOMB_MURAL_STYLE,系譜,高句麗古墳壁画の四神・星宿・人物群像の伝統が飛鳥末期の終末期古墳壁画へ受け継がれた。,W-585,690,推定,"Goguryeo tomb mural traditions of the Four Symbols, star charts, and court figures influenced late-7th-century Asuka tomb murals."
 TAKAMATSUZUKA_TOMB,ASUKA_TOMB_MURAL_STYLE,帰属,高松塚古墳壁画は飛鳥・終末期古墳壁画様式を代表する作品である。,W-585,700,推定,The Takamatsuzuka Tomb murals are a flagship work of the Asuka-period painted tomb style.
 KITORA_TOMB,ASUKA_TOMB_MURAL_STYLE,帰属,キトラ古墳壁画は四神・天文図を備える飛鳥・終末期古墳壁画様式の代表作である。,W-585,700,推定,The Kitora Tomb murals belong to the Asuka-period painted tomb style with their Four Symbols and ceiling star chart.
+DONG_QICHANG,QINGBIAN_MOUNTAINS,制作,董其昌の作（1617年、クリーブランド美術館。ja Wikipedia「董其昌」主な作品）,W-587,1617,確定,Painted by Dong Qichang in 1617 (Cleveland Museum of Art).
+QINGBIAN_MOUNTAINS,LITERATI_PAINTING,帰属,南宗文人画の理論家自身が描いた山水,W-587,1617,確定,A landscape by the leading theorist of Southern-school literati painting.
+DONG_QICHANG,LITERATI_PAINTING,帰属,画論が文人画（南宗画）に理論的な根拠を与え、自身も文人画家として描いた（ja Wikipedia「董其昌」）,W-587,1600,推定,"His theory gave literati (Southern-school) painting its theoretical basis, and he painted as a literatus himself."
+NORTH_SOUTH_SCHOOLS,ORTHODOX_SCHOOL,可能にした,"四王の画派は董其昌の教えに基づく（en Wikipedia ""Four Wangs""）。ja Wikipedia も董其昌を四王呉惲の南宗正統派の先駆とする",W-587,1644,推定,The Four Wangs school was based on the teachings of Dong Qichang.
+LITERATI_PAINTING,ORTHODOX_SCHOOL,系譜,南北宗論が示した南宗文人画の正統（王維〜元末四大家〜呉派）を清初に受け継いだ主流,W-587,1644,推定,Carried into the early Qing the Southern-school literati line traced from Wang Wei through the Yuan masters and the Wu school.
+WANG_SHIMIN,ORTHODOX_SCHOOL,確立,四王の最年長（1592–1680）で、その画派の起点,W-587,1644,推定,The eldest of the Four Wangs and the starting point of their school.
+PRESTRESSED_CONCRETE,MODERN_MEGA_INFRA,可能にした,"1940年代から重荷重の橋に採用され、1960年代には英国で鉄筋コンクリート橋をほぼ置き換えた。長大斜張橋の床版やダムにも使われる（en Wikipedia ""Prestressed concrete""）",W-587,1946,推定,"Adopted for heavy-duty bridges from the 1940s; by the 1960s it largely superseded reinforced concrete bridges, and is used in cable-stayed decks and dams."
+EUGENE_FREYSSINET,ORLY_AIRSHIP_HANGARS,制作,"フレシネが設計した（en Wikipedia ""Eugène Freyssinet""）",W-587,1923,確定,Designed by Freyssinet.
+REINFORCED_CONCRETE,ORLY_AIRSHIP_HANGARS,実現,波形の鉄筋コンクリート薄肉シェルのアーチで格納庫を覆った,W-587,1923,確定,The hangars were roofed by corrugated thin-shell reinforced-concrete arches.
+MUGHAL_PAINTING,PAHARI_PAINTING,系譜,"パハーリー絵画はムガル絵画から生まれた（en Wikipedia ""Pahari painting""）。バソーリーの王ブーパト・パールのジャハーンギール宮廷滞在（1613–27）などが接点",W-587,1630,推定,"Pahari painting grew out of Mughal painting, through contacts such as Raja Bhupat Pal's stay at Jahangir's court (1613–27)."
+HORYUJI_GOJUNOTO,ASUKA_TEMPLE_ARCH,帰属,法隆寺西院の五重塔は金堂と並ぶ飛鳥様式の建物（心柱材は594年伐採）,W-587,690,推定,"The five-storey pagoda of Hōryū-ji, like the Kondō, is an Asuka-style building (central pillar felled in 594)."
