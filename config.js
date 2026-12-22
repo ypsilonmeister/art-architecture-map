@@ -183,6 +183,18 @@ export const TYPE_LABELS = {
   '可能にした': { ja: '可能にした', en: 'Enabled' },
 };
 
+// ノード種別ごとの形状（map-engine Issue #27）。種別は名前の接尾辞から読む。接尾辞なしは作品として扱う（既存慣行）
+export const TYPE_SHAPES = {
+  '人物': { shape: 'sphere', ja: '人物', en: 'Person' },
+  '作品': { shape: 'plate', ja: '作品', en: 'Work' },
+  '技法': { shape: 'octahedron', ja: '技法', en: 'Technique' },
+  '様式': { shape: 'ring', ja: '様式', en: 'Style' },
+};
+export const NODE_TYPE_OF = node => {
+  const m = /（(人物|作品|技法|様式)）$/.exec(node.name || '');
+  return m ? m[1] : '作品';
+};
+
 export const GROUP_LABELS = {
   '建築': { ja: '建築', en: 'Architecture' },
   '土木': { ja: '土木', en: 'Civil Engineering' },
